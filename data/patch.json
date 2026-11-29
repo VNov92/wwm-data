@@ -2,14 +2,20 @@
   "schema_version": 1,
   "health": {
     "status": "ok",
-    "last_attempt_at": "2026-11-28T01:52:20Z",
-    "last_success_at": "2026-11-28T01:52:20Z",
+    "last_attempt_at": "2026-11-29T00:25:56Z",
+    "last_success_at": "2026-11-29T00:25:56Z",
     "sources": [
       {
         "name": "wherewindsmeetgame.com",
         "tier": "html",
-        "result": "ok",
-        "message": "897 chars"
+        "result": "error",
+        "message": "empty patch text"
+      },
+      {
+        "name": "wherewindsmeetgame.com",
+        "tier": "dynamic",
+        "result": "error",
+        "message": "empty patch text"
       },
       {
         "name": "store.steampowered.com",
@@ -28,37 +34,37 @@
   "patch": {
     "version": "2.4",
     "releaseDate": "2026-11-27",
-    "title": "Bản cập nhật Version 2.4",
-    "summary": "Bản cập nhật ngày 27 tháng 11 năm 2026 tập trung khắc phục một số lỗi quan trọng liên quan đến trang phục, kỹ năng, tính năng trong thế giới mở và thiết bị di động. Ngoài ra, trò chơi cũng tiến hành điều chỉnh giá vật phẩm do biến động tỷ giá ngoại tệ.",
+    "title": "Bản Cập Nhật Phiên Bản 2.4",
+    "summary": "Bản cập nhật ngày 27 tháng 11 năm 2026 tập trung khắc phục các lỗi liên quan đến hiệu ứng trang phục, hiển thị nhân vật và tính năng trong trò chơi. Đồng thời, nhà phát triển cũng thực hiện điều chỉnh giá cả một số vật phẩm do biến động tỷ giá hối đoái.",
     "highlights": [
-      "Sửa lỗi hiệu ứng hình ảnh và khuôn mặt khi trang bị bộ trang phục Ebon Scales.",
-      "Khắc phục sự cố đóng băng hướng dẫn chiến thuật trên thiết bị di động.",
-      "Giải quyết lỗi các trò chơi cờ bàn trong thế giới mở không thể chơi được.",
-      "Điều chỉnh giá vật phẩm phù hợp với biến động tỷ giá ngoại tệ."
+      "Khắc phục lỗi vòng lặp hiệu ứng hình ảnh của trang phục [Ebon Scales].",
+      "Sửa lỗi không kích hoạt được Thiên phú cơ bản khi đạt Cấp độ 19 Chế độ Đơn.",
+      "Khắc phục lỗi đơ màn hình hướng dẫn Chiến thuật Giang hồ trên thiết bị di động.",
+      "Điều chỉnh giá bán một số vật phẩm do biến động tỷ giá tiền tệ."
     ],
     "sections": [
       {
         "title": "Sửa lỗi và tối ưu hóa",
         "items": [
-          "Đã sửa lỗi hiệu ứng hình ảnh cổ tay của bộ trang phục [Ebon Scales] lặp lại bất thường khi trang bị.",
-          "Đã sửa lỗi khiến khuôn mặt nhân vật bị mờ trong hoạt cảnh chiến thắng của bộ trang phục [Ebon Scales].",
-          "Đã sửa lỗi Tài năng cơ bản không kích hoạt sau khi đạt Cấp độ 19 Chế độ Đơn.",
-          "Đã sửa lỗi hướng dẫn Chiến thuật Giang Hồ bị đóng băng trên thiết bị di động.",
-          "Đã sửa lỗi ngăn cản Đồ chơi [Embearor Throne] được sử dụng trong Căn cứ Bang hội.",
-          "Đã sửa lỗi cờ vua và các trò chơi trên bàn khác trong thế giới mở không thể chơi được."
+          "Khắc phục lỗi hiệu ứng cổ tay của Bộ trang phục: [Ebon Scales] lặp lại bất thường khi trang bị.",
+          "Khắc phục lỗi khuôn mặt nhân vật bị mờ trong Hoạt cảnh Chiến thắng của Bộ trang phục: [Ebon Scales].",
+          "Khắc phục lỗi Thiên phú cơ bản không kích hoạt sau khi đạt Cấp độ 19 Chế độ Đơn.",
+          "Khắc phục lỗi hướng dẫn Chiến thuật Giang hồ bị đóng băng trên thiết bị di động.",
+          "Khắc phục lỗi không thể sử dụng Đồ chơi: [Embearor Throne] tại Căn cứ Bang hội.",
+          "Khắc phục lỗi các trò chơi cờ và trò chơi bàn khác trong thế giới mở không thể chơi được."
         ]
       },
       {
-        "title": "Điều chỉnh giá cả",
+        "title": "Điều chỉnh khác",
         "items": [
-          "Do biến động tỷ giá gần đây của đồng Bolivian Boliviano (BOB), chúng tôi sẽ điều chỉnh giá của một số mặt hàng trên các nền tảng nhất định cho phù hợp."
+          "Do biến động tỷ giá hối đoái gần đây của đồng Bolivian Boliviano (BOB), giá của một số vật phẩm trên một số nền tảng nhất định sẽ được điều chỉnh cho phù hợp."
         ]
       }
     ],
     "sources": [
       {
         "title": "Version 2.4 Patch Notes: Optimizations and Bug Fixes (November 27)",
-        "url": "https://www.wherewindsmeetgame.com/news/official/1127patchnotes.html"
+        "url": "https://store.steampowered.com/news/app/3564740/view/1850460852989719"
       }
     ]
   }

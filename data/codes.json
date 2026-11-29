@@ -2,8 +2,8 @@
   "schema_version": 1,
   "health": {
     "status": "ok",
-    "last_attempt_at": "2026-11-28T01:52:20Z",
-    "last_success_at": "2026-11-28T01:52:20Z",
+    "last_attempt_at": "2026-11-29T00:25:56Z",
+    "last_success_at": "2026-11-29T00:25:56Z",
     "sources": [
       {
         "name": "codes.yar.gg",
