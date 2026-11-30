@@ -2,8 +2,8 @@
   "schema_version": 1,
   "health": {
     "status": "ok",
-    "last_attempt_at": "2026-11-29T00:25:56Z",
-    "last_success_at": "2026-11-29T00:25:56Z",
+    "last_attempt_at": "2026-11-30T01:14:44Z",
+    "last_success_at": "2026-11-30T01:14:44Z",
     "sources": [
       {
         "name": "wherewindsmeetgame.com",
@@ -22,12 +22,6 @@
         "tier": "steam",
         "result": "ok",
         "message": "897 chars"
-      },
-      {
-        "name": "gemini",
-        "tier": "translate",
-        "result": "ok",
-        "message": "v2.4"
       }
     ]
   },
