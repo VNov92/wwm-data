@@ -127,5 +127,8 @@ def validate_patch(patch: dict, prev: dict | None) -> tuple[bool, str]:
                 False,
                 f"version regression: {patch['version']} < {prev['version']}",
             )
+        previous_date = prev.get("releaseDate")
+        if isinstance(previous_date, str) and _DATE_RE.fullmatch(previous_date) and release_date < previous_date:
+            return False, f"release date regression: {release_date} < {previous_date}"
 
     return True, "ok"

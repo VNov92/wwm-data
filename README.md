@@ -17,9 +17,8 @@ Mỗi nguồn dữ liệu chạy tuần tự các tầng từ nhẹ đến nặn
 4. **`text`**: Trích xuất mã quà tặng từ văn bản hiển thị bằng regex gần từ khóa `code`, hoặc gọi **Gemini** (`gemini-3.5-flash-lite` → `gemini-3.1-flash-lite`) nếu có `GEMINI_API_KEY`.
 
 ### 2. Patch Notes (`wherewindsmeetgame.com` + Steam)
-1. **`html`**: Quét trang tin chính thức `wherewindsmeetgame.com/news/`, tìm bài viết patch notes mới nhất (kèm adaptive selector).
-2. **`dynamic`**: Fallback sang `StealthyFetcher` khi trang chính thức yêu cầu render JS hoặc gặp challenge.
-3. **`steam`**: Fallback sang Steam News API (`ISteamNews/GetNewsForApp`, App ID `3564740`) nếu trang chính thức không truy cập được.
+1. **Nguồn:** Kiểm tra Steam News API (App ID `3564740`) và danh sách tin chính thức trong mỗi lượt. Xếp bài cập nhật Global theo ngày đăng và ưu tiên bản văn Steam khi hai nguồn có cùng bài.
+2. **OCR:** Nếu bài mới chỉ có ảnh, dùng công cụ Rust `wwm-patch-ocr` với `oar-ocr` 0.11.1 và PP-OCRv6 Small trên CPU. Lượt chạy ghi kết quả trong tổng kết GitHub Actions. Giữ bản vá đã công bố nếu ảnh thiếu nội dung, OCR không đạt kiểm định hoặc bản dịch gặp lỗi.
 
 Nếu phát hiện URL bài viết mới chưa có trong `patch.sources`, crawler dùng Gemini dịch và chuẩn hóa nội dung sang tiếng Việt; nếu `GEMINI_API_KEY` thiếu hoặc kiểm định thất bại, dữ liệu cũ được giữ nguyên an toàn.
 
@@ -78,7 +77,7 @@ Lưu ý: Tệp `data/adaptive.db` được theo dõi và commit cùng `data/code
 
 ## Thiết lập GitHub & Tự động hóa
 
-Workflow `.github/workflows/crawl.yml` chạy theo lịch `cron: "0 */6 * * *"` (mỗi 6 giờ) hoặc kích hoạt thủ công qua `workflow_dispatch`, tự động commit & push các thay đổi trong `data/` dưới tên `github-actions[bot]`.
+Workflow `.github/workflows/crawl.yml` chạy mỗi 24 giờ vào lúc 02:00 giờ Việt Nam (`0 19 * * *`, UTC) hoặc kích hoạt thủ công qua `workflow_dispatch`. Workflow kiểm thử `verify.yml` chạy OCR trên các ảnh thật ở runner Linux và chỉ báo kết quả; quyền của workflow là đọc repo.
 
 **Các bước thiết lập thủ công lần đầu trên GitHub:**
 1. Tạo repository public **`VNov92/wwm-data`** trên GitHub.

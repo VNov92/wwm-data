@@ -4,3 +4,6 @@ __pycache__/
 data/adaptive.db-wal
 data/adaptive.db-shm
 data/adaptive.db-journal
+patch-ocr/target/
+.ocr-models/
+.local-qa/

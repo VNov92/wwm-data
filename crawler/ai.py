@@ -7,6 +7,7 @@ import requests
 
 from crawler.constants import DEFAULT_PATCH_SOURCE_TITLE, GEMINI_MODELS
 from crawler.models import RawPatch
+from crawler.patch_constants import MAX_PATCH_TRANSLATION_CHARS, VERSION_LABEL
 
 _GEMINI_ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 _HTTP_TIMEOUT = 30
@@ -124,7 +125,8 @@ def _build_patch_prompt(raw: RawPatch) -> str:
         f"Dưới đây là thông báo cập nhật chính thức ({raw.url}):\n"
         f"Tiêu đề: {raw.title.strip() or DEFAULT_PATCH_SOURCE_TITLE}\n"
         f"Ngày đăng: {raw.published_at or 'chưa rõ'}\n"
-        f"Nội dung: {raw.text[:_MAX_INPUT_CHARS]}\n\n"
+        f"Ngày áp dụng theo nguồn: {raw.effective_at or 'chưa rõ'}\n"
+        f"Nội dung: {raw.text[:MAX_PATCH_TRANSLATION_CHARS]}\n\n"
         "Quy tắc:\n"
         "1. Chỉ coi ghi chú vá lỗi, cập nhật nội dung hoặc bảo trì có thay đổi game là thông tin bản vá. "
         "Không nhầm bài giới thiệu vật phẩm, trang phục, giftcode, thư nhà phát triển hay lịch sự kiện với phiên bản mới.\n"
@@ -150,10 +152,11 @@ def _normalize_patch(data: dict, raw: RawPatch) -> dict:
 
     title = str(data.get("title") or "").strip()
     source_title = raw.title.strip() or title or DEFAULT_PATCH_SOURCE_TITLE
+    version = VERSION_LABEL.search(raw.title)
 
     return {
-        "version": str(data.get("version") or "").strip(),
-        "releaseDate": release_date,
+        "version": version[1] if version else str(data.get("version") or "").strip(),
+        "releaseDate": raw.effective_at or release_date,
         "title": title,
         "summary": str(data.get("summary") or "").strip(),
         "highlights": highlights,

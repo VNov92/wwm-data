@@ -1,0 +1,26 @@
+name: Build the patch OCR helper
+description: Build the locked Rust CPU helper and cache Cargo outputs and versioned models
+outputs:
+  binary:
+    description: Absolute path to the built helper
+    value: ${{ steps.build.outputs.binary }}
+runs:
+  using: composite
+  steps:
+    - name: Set up Rust
+      shell: bash
+      run: rustup toolchain install 1.95.0 --profile minimal --no-self-update
+    - name: Cache Rust dependencies and OCR models
+      uses: actions/cache@v4
+      with:
+        path: |
+          ~/.cargo/registry
+          patch-ocr/target
+          ${{ env.OAR_HOME }}
+        key: patch-ocr-${{ runner.os }}-${{ runner.arch }}-rust1.95-${{ hashFiles('patch-ocr/Cargo.lock') }}
+    - name: Build wwm-patch-ocr
+      id: build
+      shell: bash
+      run: |
+        cargo +1.95.0 build --release --locked --manifest-path patch-ocr/Cargo.toml
+        echo "binary=$GITHUB_WORKSPACE/patch-ocr/target/release/wwm-patch-ocr" >> "$GITHUB_OUTPUT"

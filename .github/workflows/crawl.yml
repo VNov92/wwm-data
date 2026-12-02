@@ -9,8 +9,10 @@ on:
       - main
     paths:
       - "crawler/**"
+      - "patch-ocr/**"
       - "requirements.txt"
       - ".github/workflows/crawl.yml"
+      - ".github/actions/build-ocr/action.yml"
 
 permissions:
   contents: write
@@ -22,6 +24,9 @@ concurrency:
 jobs:
   crawl:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OAR_HOME: ${{ github.workspace }}/.ocr-models
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -38,9 +43,18 @@ jobs:
           scrapling install
           python -m patchright install chromium
 
+      - name: Build patch OCR
+        id: ocr
+        uses: ./.github/actions/build-ocr
+        continue-on-error: true
+
+      - name: Test crawler
+        run: python -m pytest -q
+
       - name: Run crawler
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PATCH_OCR_BINARY: ${{ steps.ocr.outputs.binary }}
         run: python -m crawler.main
 
       - name: Commit and push updated data

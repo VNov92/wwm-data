@@ -20,6 +20,13 @@ def _log_results(label: str, results: list[TierResult]) -> None:
     """Log every tier attempt outcome for diagnostics."""
     for res in results:
         logger.info("[%s] tier=%s name=%s result=%s message=%s", label, res.tier, res.name, res.result, res.message)
+    if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
+        with Path(summary).open("a", encoding="utf-8") as stream:
+            stream.write(f"### Feed {label}\n\n")
+            for res in results:
+                message = " ".join(res.message.split()).replace("`", "'")
+                stream.write(f"- {res.name} / {res.tier} / {res.result} · `{message}`\n")
+            stream.write("\n")
 
 
 def _prev_list(doc: dict | None, key: str) -> list:

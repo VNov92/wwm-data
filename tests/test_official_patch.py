@@ -51,7 +51,7 @@ def test_find_patch_article_prefers_patch_notes():
 
 def test_find_patch_article_fixture_and_update_fallback():
     news_html = (FIXTURES / "official_news.html").read_text(encoding="utf-8")
-    assert find_patch_article(news_html) == _OFFICIAL_PATCH_URL
+    assert find_patch_article(news_html).endswith("/1122update.html")
 
     update_only = '<ul class="news_list"><li><a href="official/1122update.html">Update</a></li></ul>'
     assert find_patch_article(update_only) == "https://www.wherewindsmeetgame.com/news/official/1122update.html"
@@ -100,7 +100,8 @@ def test_steam_filters_non_patch_posts():
 def test_steam_raw_patches_real_fixture_strips_bbcode():
     payload = json.loads((FIXTURES / "steam_news.json").read_text(encoding="utf-8"))
     patches = steam_raw_patches(payload)
-    assert len(patches) == 9
+    assert len(patches) == 8
+    assert not any("anniversay update" in p.title for p in patches)
     assert any(p.url.endswith("/1849192144183200") for p in patches)
     assert all(p.url.startswith(f"https://store.steampowered.com/news/app/{STEAM_APP_ID}/view/") for p in patches)
     v23 = next(p for p in patches if p.url.endswith("/1847920302233930"))
@@ -109,7 +110,7 @@ def test_steam_raw_patches_real_fixture_strips_bbcode():
 
 
 def test_collect_uses_official_html_first(monkeypatch):
-    news_html = (FIXTURES / "official_news.html").read_text(encoding="utf-8")
+    news_html = f'<ul class="news_list"><li><a href="{_OFFICIAL_PATCH_URL}">Patch Notes</a></li></ul>'
     article_html = (FIXTURES / "official_article.html").read_text(encoding="utf-8")
     save_calls = []
 
@@ -132,7 +133,7 @@ def test_collect_uses_official_html_first(monkeypatch):
 
 
 def test_collect_falls_back_to_dynamic_before_steam(monkeypatch):
-    news_html = (FIXTURES / "official_news.html").read_text(encoding="utf-8")
+    news_html = f'<ul class="news_list"><li><a href="{_OFFICIAL_PATCH_URL}">Patch Notes</a></li></ul>'
     article_html = (FIXTURES / "official_article.html").read_text(encoding="utf-8")
     stealth_calls = []
 
@@ -189,7 +190,9 @@ def test_collect_falls_back_to_steam_only_when_official_fails(monkeypatch):
     monkeypatch.setattr("crawler.sources.official_patch.StealthyFetcher.fetch", _DOWN)
     raw2, results2 = collect()
     assert raw2 is not None and raw2.url.endswith("/1849192144183200")
-    assert [(r.tier, r.result) for r in results2] == [("html", "error"), ("dynamic", "error"), ("steam", "ok")]
+    assert [(r.tier, r.result) for r in results2] == [
+        ("html", "empty"), ("dynamic", "error"), ("steam", "ok"), ("article", "empty"),
+    ]
 
     monkeypatch.setattr("crawler.sources.official_patch.Fetcher.get", _DOWN)
     monkeypatch.setattr("crawler.sources.official_patch.requests.get", _DOWN)

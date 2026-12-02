@@ -22,3 +22,5 @@ class RawPatch:
     title: str
     text: str
     published_at: str | None = None
+    effective_at: str | None = None
+    images: tuple[str, ...] = ()
