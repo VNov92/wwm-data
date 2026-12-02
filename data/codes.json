@@ -2,8 +2,8 @@
   "schema_version": 1,
   "health": {
     "status": "ok",
-    "last_attempt_at": "2026-12-01T08:56:03Z",
-    "last_success_at": "2026-12-01T08:56:03Z",
+    "last_attempt_at": "2026-12-02T15:37:36Z",
+    "last_success_at": "2026-12-02T15:37:36Z",
     "sources": [
       {
         "name": "codes.yar.gg",
@@ -14,6 +14,11 @@
     ]
   },
   "items": [
+    {
+      "code": "ANN68DAEPAP",
+      "reward_text": null,
+      "added_at": "2026-12-01T13:30:14.943Z"
+    },
     {
       "code": "ANN3J8NKYXD",
       "reward_text": null,

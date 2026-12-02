@@ -2,63 +2,68 @@
   "schema_version": 1,
   "health": {
     "status": "ok",
-    "last_attempt_at": "2026-12-01T08:56:03Z",
-    "last_success_at": "2026-12-01T08:56:03Z",
+    "last_attempt_at": "2026-12-02T15:37:36Z",
+    "last_success_at": "2026-12-02T15:37:36Z",
     "sources": [
       {
         "name": "wherewindsmeetgame.com",
         "tier": "html",
-        "result": "error",
-        "message": "empty patch text"
-      },
-      {
-        "name": "wherewindsmeetgame.com",
-        "tier": "dynamic",
-        "result": "error",
-        "message": "empty patch text"
+        "result": "ok",
+        "message": "3 qualified articles"
       },
       {
         "name": "store.steampowered.com",
         "tier": "steam",
         "result": "ok",
-        "message": "897 chars"
+        "message": "25 qualified articles"
+      },
+      {
+        "name": "wherewindsmeetgame.com",
+        "tier": "ocr",
+        "result": "ok",
+        "message": "https://www.wherewindsmeetgame.com/news/official/1206update.html: 1906 characters"
+      },
+      {
+        "name": "gemini",
+        "tier": "translate",
+        "result": "ok",
+        "message": "v2.4"
       }
     ]
   },
   "patch": {
     "version": "2.4",
-    "releaseDate": "2026-11-27",
-    "title": "Bản Cập Nhật Phiên Bản 2.4",
-    "summary": "Bản cập nhật ngày 27 tháng 11 năm 2026 tập trung khắc phục các lỗi liên quan đến hiệu ứng trang phục, hiển thị nhân vật và tính năng trong trò chơi. Đồng thời, nhà phát triển cũng thực hiện điều chỉnh giá cả một số vật phẩm do biến động tỷ giá hối đoái.",
+    "releaseDate": "2026-12-06",
+    "title": "Bản cập nhật Version 2.4: Across Autumn Waters",
+    "summary": "Bản cập nhật Version 2.4 của Where Winds Meet mang đến nhiều trang phục và vật phẩm mới trong Cửa hàng như bộ trang phục Scholar's Legacy, trang phục đồng hành Inked Quill và giao diện cung tên Moonfall Swan. Cùng với đó, tính năng dọn dẹp bộ nhớ di động cũng chính thức ra mắt giúp tiết kiệm đến 10 GB dung lượng.",
     "highlights": [
-      "Khắc phục lỗi vòng lặp hiệu ứng hình ảnh của trang phục [Ebon Scales].",
-      "Sửa lỗi không kích hoạt được Thiên phú cơ bản khi đạt Cấp độ 19 Chế độ Đơn.",
-      "Khắc phục lỗi đơ màn hình hướng dẫn Chiến thuật Giang hồ trên thiết bị di động.",
-      "Điều chỉnh giá bán một số vật phẩm do biến động tỷ giá tiền tệ."
+      "Ra mắt bộ trang phục mới Scholar's Legacy với giá 1.280 Echo Beads.",
+      "Giới thiệu trang phục đồng hành mới Inked Quill với giá 680 Echo Beads.",
+      "Ưu đãi giảm giá 300 Echo Beads khi mua kết hợp cả hai bộ trang phục.",
+      "Bổ sung giao diện vũ khí cung Moonfall Swan và tính năng dọn dẹp bộ nhớ trên di động."
     ],
     "sections": [
       {
-        "title": "Sửa lỗi và tối ưu hóa",
+        "title": "Trang phục và Ngoại trang mới",
         "items": [
-          "Khắc phục lỗi hiệu ứng cổ tay của Bộ trang phục: [Ebon Scales] lặp lại bất thường khi trang bị.",
-          "Khắc phục lỗi khuôn mặt nhân vật bị mờ trong Hoạt cảnh Chiến thắng của Bộ trang phục: [Ebon Scales].",
-          "Khắc phục lỗi Thiên phú cơ bản không kích hoạt sau khi đạt Cấp độ 19 Chế độ Đơn.",
-          "Khắc phục lỗi hướng dẫn Chiến thuật Giang hồ bị đóng băng trên thiết bị di động.",
-          "Khắc phục lỗi không thể sử dụng Đồ chơi: [Embearor Throne] tại Căn cứ Bang hội.",
-          "Khắc phục lỗi các trò chơi cờ và trò chơi bàn khác trong thế giới mở không thể chơi được."
+          "Bộ trang phục Scholar's Legacy thuộc series Fourfold Ingenuity có giá 1.280 Echo Beads, bao gồm ảnh đại diện người chơi, hỗ trợ tùy chỉnh tách áo/quần và nhuộm màu.",
+          "Trang phục đồng hành Inked Quill (Goose) có giá 680 Echo Beads, bao gồm trang phục, mũ và phụ kiện đồng hành.",
+          "Ưu đãi giảm giá 300 Echo Beads khi mua cả hai bộ trang phục Scholar's Legacy và Inked Quill.",
+          "Giao diện vũ khí cung mới Moonfall Swan có giá 60 Echo Beads trong Cửa hàng."
         ]
       },
       {
-        "title": "Điều chỉnh khác",
+        "title": "Tính năng hệ thống",
         "items": [
-          "Do biến động tỷ giá hối đoái gần đây của đồng Bolivian Boliviano (BOB), giá của một số vật phẩm trên một số nền tảng nhất định sẽ được điều chỉnh cho phù hợp."
+          "Tính năng dọn dẹp bộ nhớ lưu trữ trên thiết bị di động chính thức ra mắt.",
+          "Cho phép người chơi giải phóng an toàn tới khoảng 10 GB dung lượng lưu trữ."
         ]
       }
     ],
     "sources": [
       {
-        "title": "Version 2.4 Patch Notes: Optimizations and Bug Fixes (November 27)",
-        "url": "https://store.steampowered.com/news/app/3564740/view/1850460852989719"
+        "title": "[Across Autumn Waters] Version 2.4 Update Overview - December 6",
+        "url": "https://www.wherewindsmeetgame.com/news/official/1206update.html"
       }
     ]
   }
