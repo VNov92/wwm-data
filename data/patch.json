@@ -2,8 +2,8 @@
   "schema_version": 1,
   "health": {
     "status": "ok",
-    "last_attempt_at": "2026-12-02T15:37:36Z",
-    "last_success_at": "2026-12-02T15:37:36Z",
+    "last_attempt_at": "2026-12-03T20:09:33Z",
+    "last_success_at": "2026-12-03T20:09:33Z",
     "sources": [
       {
         "name": "wherewindsmeetgame.com",
@@ -22,12 +22,6 @@
         "tier": "ocr",
         "result": "ok",
         "message": "https://www.wherewindsmeetgame.com/news/official/1206update.html: 1906 characters"
-      },
-      {
-        "name": "gemini",
-        "tier": "translate",
-        "result": "ok",
-        "message": "v2.4"
       }
     ]
   },
