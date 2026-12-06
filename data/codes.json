@@ -2,8 +2,8 @@
   "schema_version": 1,
   "health": {
     "status": "ok",
-    "last_attempt_at": "2026-12-05T01:42:19Z",
-    "last_success_at": "2026-12-05T01:42:19Z",
+    "last_attempt_at": "2026-12-06T00:52:59Z",
+    "last_success_at": "2026-12-06T00:52:59Z",
     "sources": [
       {
         "name": "codes.yar.gg",
@@ -18,11 +18,6 @@
       "code": "WWMBEYOND",
       "reward_text": null,
       "added_at": "2026-12-04T14:32:19.143Z"
-    },
-    {
-      "code": "WWM1114PARTY",
-      "reward_text": null,
-      "added_at": "2026-11-15T22:52:16.566Z"
     },
     {
       "code": "11GOOSE14GIFT",
@@ -76,6 +71,7 @@
     }
   ],
   "expired": [
+    "WWM1114PARTY",
     "WWM26ANNIBASH",
     "ANNI26GATHER",
     "ANN7P66XMC4",
