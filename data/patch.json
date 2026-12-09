@@ -2,8 +2,8 @@
   "schema_version": 1,
   "health": {
     "status": "ok",
-    "last_attempt_at": "2026-12-08T06:25:30Z",
-    "last_success_at": "2026-12-08T06:25:30Z",
+    "last_attempt_at": "2026-12-09T04:05:13Z",
+    "last_success_at": "2026-12-09T04:05:13Z",
     "sources": [
       {
         "name": "wherewindsmeetgame.com",
