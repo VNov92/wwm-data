@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "health": {
-    "status": "ok",
-    "last_attempt_at": "2026-12-09T04:05:13Z",
+    "status": "failing",
+    "last_attempt_at": "2026-12-10T08:11:11Z",
     "last_success_at": "2026-12-09T04:05:13Z",
     "sources": [
       {
         "name": "wherewindsmeetgame.com",
         "tier": "html",
         "result": "ok",
-        "message": "3 qualified articles"
+        "message": "2 qualified articles"
       },
       {
         "name": "store.steampowered.com",
@@ -19,9 +19,15 @@
       },
       {
         "name": "wherewindsmeetgame.com",
-        "tier": "ocr",
-        "result": "ok",
-        "message": "https://www.wherewindsmeetgame.com/news/official/1206update.html: 1906 characters"
+        "tier": "selection",
+        "result": "empty",
+        "message": "Missing text or images: https://www.wherewindsmeetgame.com/news/official/BlossomsinBloom.html"
+      },
+      {
+        "name": "wherewindsmeetgame.com",
+        "tier": "article",
+        "result": "empty",
+        "message": "Missing body: https://www.wherewindsmeetgame.com/news/official/BlossomsinBloom.html"
       }
     ]
   },
