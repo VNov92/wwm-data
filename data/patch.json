@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "health": {
-    "status": "failing",
-    "last_attempt_at": "2026-12-11T09:40:32Z",
-    "last_success_at": "2026-12-09T04:05:13Z",
+    "status": "ok",
+    "last_attempt_at": "2026-12-11T14:41:19Z",
+    "last_success_at": "2026-12-11T14:41:19Z",
     "sources": [
       {
         "name": "wherewindsmeetgame.com",
         "tier": "html",
         "result": "ok",
-        "message": "2 qualified articles"
+        "message": "4 qualified articles"
       },
       {
         "name": "store.steampowered.com",
@@ -19,51 +19,60 @@
       },
       {
         "name": "wherewindsmeetgame.com",
-        "tier": "selection",
-        "result": "empty",
-        "message": "Missing text or images: https://www.wherewindsmeetgame.com/news/official/BlossomsinBloom.html"
+        "tier": "ocr",
+        "result": "ok",
+        "message": "https://www.wherewindsmeetgame.com/news/official/BlossomsinBloom.html: 24823 characters"
       },
       {
-        "name": "wherewindsmeetgame.com",
-        "tier": "article",
-        "result": "empty",
-        "message": "Missing body: https://www.wherewindsmeetgame.com/news/official/BlossomsinBloom.html"
+        "name": "gemini",
+        "tier": "translate",
+        "result": "ok",
+        "message": "v2.5"
       }
     ]
   },
   "patch": {
-    "version": "2.4",
-    "releaseDate": "2026-12-06",
-    "title": "Bản cập nhật Version 2.4: Across Autumn Waters",
-    "summary": "Bản cập nhật Version 2.4 của Where Winds Meet mang đến nhiều trang phục và vật phẩm mới trong Cửa hàng như bộ trang phục Scholar's Legacy, trang phục đồng hành Inked Quill và giao diện cung tên Moonfall Swan. Cùng với đó, tính năng dọn dẹp bộ nhớ di động cũng chính thức ra mắt giúp tiết kiệm đến 10 GB dung lượng.",
+    "version": "2.5",
+    "releaseDate": "2026-12-10",
+    "title": "Cập nhật Blossoms in Bloom",
+    "summary": "Phiên bản 2.5 mang đến sự kiện Sheathbound mới, dungeon Divinecraft và boss thế giới Tiger of Fury. Hệ thống bang hội cũng được nâng cấp lớn với tính năng Gilded Foliage và Fortune Tree Cultivation.",
     "highlights": [
-      "Ra mắt bộ trang phục mới Scholar's Legacy với giá 1.280 Echo Beads.",
-      "Giới thiệu trang phục đồng hành mới Inked Quill với giá 680 Echo Beads.",
-      "Ưu đãi giảm giá 300 Echo Beads khi mua kết hợp cả hai bộ trang phục.",
-      "Bổ sung giao diện vũ khí cung Moonfall Swan và tính năng dọn dẹp bộ nhớ trên di động."
+      "Giới thiệu sự kiện Sheathbound với cơ chế Tome of Heroes và Edge Honing.",
+      "Bổ sung Divinecraft Dungeon mới: Spiritbond tại vùng Qingzhou.",
+      "Cập nhật hệ thống Bang hội toàn diện với Fortune Tree và Wall of Glory.",
+      "Thêm các nhiệm vụ phụ và cuộc gặp gỡ (Encounters) mới tại khu vực Qinghe và Qingzhou."
     ],
     "sections": [
       {
-        "title": "Trang phục và Ngoại trang mới",
+        "title": "Cập nhật tính năng chính",
         "items": [
-          "Bộ trang phục Scholar's Legacy thuộc series Fourfold Ingenuity có giá 1.280 Echo Beads, bao gồm ảnh đại diện người chơi, hỗ trợ tùy chỉnh tách áo/quần và nhuộm màu.",
-          "Trang phục đồng hành Inked Quill (Goose) có giá 680 Echo Beads, bao gồm trang phục, mũ và phụ kiện đồng hành.",
-          "Ưu đãi giảm giá 300 Echo Beads khi mua cả hai bộ trang phục Scholar's Legacy và Inked Quill.",
-          "Giao diện vũ khí cung mới Moonfall Swan có giá 60 Echo Beads trong Cửa hàng."
+          "Sự kiện Sheathbound: Thử thách kỹ năng cá nhân hoặc tổ đội 3 người với 6 tập sách khó.",
+          "Dungeon Divinecraft - Spiritbond: Khám phá khu hang động bí ẩn tại vùng ven biển Qingzhou.",
+          "World Boss - Tiger of Fury: Thử thách mới tại Penglai dành cho người chơi đã hoàn thành chuỗi nhiệm vụ boss trước đó."
         ]
       },
       {
-        "title": "Tính năng hệ thống",
+        "title": "Cập nhật Bang hội",
         "items": [
-          "Tính năng dọn dẹp bộ nhớ lưu trữ trên thiết bị di động chính thức ra mắt.",
-          "Cho phép người chơi giải phóng an toàn tới khoảng 10 GB dung lượng lưu trữ."
+          "Fortune Tree Cultivation: Thay thế hệ thống Guild Prosperity cũ bằng cơ chế trồng cây nhận thưởng.",
+          "Wall of Glory: Bảng vinh danh thành viên ưu tú xuất hiện trong căn cứ bang hội.",
+          "Cửa hàng Guild mới: Bổ sung Golden Leaf Shop và Silver Leaf Shop với nhiều vật phẩm độc quyền.",
+          "Tối ưu hóa: Thêm vị trí quản lý Guild Steward, tính năng Quick Join và bảo vệ thành viên mới khi đổi bang."
+        ]
+      },
+      {
+        "title": "Nhiệm vụ và Nội dung mới",
+        "items": [
+          "Qinghe Side Quest - Karmic Reflections: Giải mã bí ẩn về bông hoa mặt người tại Blissful Retreat.",
+          "Hutuo Encounter - What We Bear: Chuỗi sự kiện gắn liền với truyền thuyết về thanh kiếm huyền thoại.",
+          "Thêm các cuộc gặp gỡ mới tại Qingzhou như Teacher for a Day, Dreams Beneath the Pines, Reader of Beasts, v.v."
         ]
       }
     ],
     "sources": [
       {
-        "title": "[Across Autumn Waters] Version 2.4 Update Overview - December 6",
-        "url": "https://www.wherewindsmeetgame.com/news/official/1206update.html"
+        "title": "[Blossoms in Bloom] Version 2.5 Update Overview - December 10",
+        "url": "https://www.wherewindsmeetgame.com/news/official/BlossomsinBloom.html"
       }
     ]
   }
