@@ -49,3 +49,51 @@ def test_new_release_beats_later_post_of_an_older_version():
     new = RawPatch(SITE + NOTES, "Version 2.5 Patch Notes", "New content", "2026-12-09", "2026-12-10")
     old = RawPatch(SITE + OVERVIEW, "Version 2.4 Patch Notes", "Old content", "2026-12-11", "2026-12-11")
     assert select_patch([old, new])[0] == new
+
+
+def test_newer_unversioned_maintenance_is_still_eligible():
+    patch = RawPatch(SITE + NOTES, "Version 2.5 Patch Notes", "Current notes", "2026-12-09", "2026-12-10")
+    maintenance = RawPatch(SITE + "maintenance.html", "Maintenance Notes", "New notes",
+                           "2026-12-11", "2026-12-12")
+    assert select_patch([patch, maintenance])[0] == maintenance
+
+
+def test_fallback_normalizes_optional_zero_version_component():
+    overview = RawPatch(SITE + OVERVIEW, "Version 2.5.0 Update Overview", "", "2026-12-09", "2026-12-10")
+    notes = RawPatch(SITE + NOTES, "Version 2.5 Patch Notes", "Current notes", "2026-12-09", "2026-12-10")
+    assert select_patch([overview, notes])[0] == notes
+
+
+def test_unknown_labels_do_not_exhaust_the_ocr_budget():
+    from crawler.patch_constants import MAX_IMAGES
+
+    images = "".join(
+        f'<img alt="detail {index}" src="{IMAGE_CDN}{index}.png">' for index in range(MAX_IMAGES)
+    )
+    raw = article_to_raw(
+        SITE + OVERVIEW,
+        f'<div class="artText">{images}<img alt="English" src="{IMAGE_CDN}english.png"></div>',
+    )
+    assert len(raw.images) == MAX_IMAGES
+    assert raw.images[0] == IMAGE_CDN + "english.png"
+
+
+def test_already_published_overview_survives_a_later_ocr_failure(monkeypatch):
+    from datetime import datetime, timezone
+    from crawler.main import _process_patch
+
+    overview = RawPatch(SITE + OVERVIEW, "Version 2.5 Update Overview", "", "2026-12-09", "2026-12-10")
+    notes = RawPatch(SITE + NOTES, "Version 2.5 Patch Notes", "Current notes", "2026-12-09", "2026-12-10")
+    previous = {"version": "2.5", "releaseDate": "2026-12-10", "sources": [{"url": overview.url}]}
+
+    def reject_translation(*args):
+        raise AssertionError("Already published overview should be retained")
+
+    monkeypatch.setattr("crawler.main.translate_patch", reject_translation)
+    result = _process_patch(
+        {"patch": previous}, datetime(2026, 12, 11, tzinfo=timezone.utc),
+        lambda: select_patch([overview, notes]), "key",
+    )
+    assert result["patch"] == previous
+    assert result["health"]["status"] == "ok"
+    assert any(entry["tier"] == "retained" for entry in result["health"]["sources"])

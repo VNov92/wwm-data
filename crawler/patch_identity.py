@@ -5,6 +5,7 @@ from urllib.parse import urlparse
 
 from crawler.models import RawPatch
 from crawler.patch_constants import MONTH_DAY, NON_PATCH_TITLE, PATCH_TITLE, STEAM_HOST, VERSION
+from crawler.validate import pad_version, parse_version
 
 
 def iso_date(value: str | None) -> str | None:
@@ -53,6 +54,12 @@ def has_steam_source(raw: RawPatch) -> bool:
     return urlparse(raw.url).hostname == STEAM_HOST
 
 
+def patch_version(title: str) -> tuple[int, ...]:
+    match = VERSION.search(title)
+    parts = parse_version(match[1]) if match else None
+    return pad_version(parts) if parts else ()
+
+
 def equivalent(first: RawPatch, second: RawPatch) -> bool:
     if first.url == second.url:
         return True
@@ -60,8 +67,8 @@ def equivalent(first: RawPatch, second: RawPatch) -> bool:
         return False
     if abs((date.fromisoformat(first.published_at) - date.fromisoformat(second.published_at)).days) > 2:
         return False
-    versions = [VERSION.search(raw.title) for raw in (first, second)]
-    same_version = all(versions) and versions[0][1] == versions[1][1]
+    version = patch_version(first.title)
+    same_version = bool(version and version == patch_version(second.title))
     first_kind, second_kind = (patch_kind(raw.title) for raw in (first, second))
     return bool(
         same_version and first_kind == second_kind

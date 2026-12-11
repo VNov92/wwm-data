@@ -8,7 +8,7 @@ from pathlib import Path
 from crawler.ai import should_translate, translate_patch
 from crawler.constants import SCHEMA_VERSION
 from crawler.health import build_health
-from crawler.models import TierResult
+from crawler.models import RawPatch, TierResult
 from crawler.sources import official_patch, yar_codes
 from crawler.store import load, save_atomic
 from crawler.validate import validate_codes, validate_patch
@@ -69,6 +69,17 @@ def _process_codes(prev_doc: dict | None, now: datetime, codes_source, api_key: 
     }
 
 
+def _published_preferred_patch(results: list[TierResult], previous: dict | None) -> RawPatch | None:
+    if previous:
+        for outcome in results:
+            raw = outcome.data
+            if (outcome.tier == "fallback" and isinstance(raw, RawPatch)
+                    and (raw.effective_at or raw.published_at) == previous.get("releaseDate")
+                    and not should_translate(raw, previous)):
+                return raw
+    return None
+
+
 def _process_patch(prev_doc: dict | None, now: datetime, patch_source, api_key: str | None) -> dict:
     """Collect, optionally translate, validate, and package patch metadata."""
     prev_patch = _prev_dict(prev_doc, "patch")
@@ -79,7 +90,11 @@ def _process_patch(prev_doc: dict | None, now: datetime, patch_source, api_key: 
     patch, success = prev_patch, False
 
     if raw is not None:
-        if not should_translate(raw, prev_patch):
+        retained = _published_preferred_patch(results, prev_patch)
+        if retained:
+            success = True
+            results.append(TierResult("patch", "retained", "ok", retained.url))
+        elif not should_translate(raw, prev_patch):
             success = True
         else:
             key = api_key.strip() if isinstance(api_key, str) else ""

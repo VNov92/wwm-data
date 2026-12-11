@@ -8,7 +8,7 @@ from scrapling.parser import Selector
 from crawler.constants import OFFICIAL_NEWS_URL, STEAM_APP_ID
 from crawler.models import RawPatch
 from crawler.patch_constants import (
-    ENGLISH_IMAGE_LABEL, IMAGE_HOSTS, MAX_ARTICLE_CHARS, NON_ENGLISH_IMAGE_LABEL, NON_PATCH_TITLE,
+    ENGLISH_IMAGE_LABEL, IMAGE_HOSTS, MAX_ARTICLE_CHARS, MAX_IMAGES, NON_ENGLISH_IMAGE_LABEL, NON_PATCH_TITLE,
     OFFICIAL_HOST, PATCH_PATH, SITE_CANDIDATES, STEAM_CLAN_IMAGE, STEAM_FEED,
     STEAM_HOST,
 )
@@ -74,7 +74,9 @@ def html_images(node, base: str) -> tuple[str, ...]:
             preferred.append(url)
         elif not NON_ENGLISH_IMAGE_LABEL.fullmatch(label):
             unclassified.append(url)
-    return tuple(dict.fromkeys([*preferred, *unclassified]))
+    known = dict.fromkeys(preferred)
+    other = [url for url in dict.fromkeys(unclassified) if url not in known]
+    return (*known, *other[:max(0, MAX_IMAGES - len(known))])
 
 
 def article_to_raw(url: str, html: str) -> RawPatch:

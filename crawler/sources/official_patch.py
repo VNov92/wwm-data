@@ -9,12 +9,11 @@ from scrapling.parser import Selector
 
 from crawler.constants import ADAPTIVE_DB_PATH, OFFICIAL_NEWS_URL, STEAM_APP_ID, STEAM_NEWS_API
 from crawler.models import RawPatch, TierResult
-from crawler.patch_constants import HTTP_TIMEOUT, MIN_OCR_WORDS, OFFICIAL_HOST, STEAM_COUNT, STEAM_FEED, STEAM_HOST, VERSION
-from crawler.patch_identity import effective_date, equivalent, has_steam_source, patch_kind
+from crawler.patch_constants import HTTP_TIMEOUT, MIN_OCR_WORDS, OFFICIAL_HOST, STEAM_COUNT, STEAM_FEED, STEAM_HOST
+from crawler.patch_identity import effective_date, equivalent, has_steam_source, patch_kind, patch_version
 from crawler.patch_ocr import recognize_patch
 from crawler.sources.patch_parsers import article_to_raw, official_links, steam_raw_patches
 from crawler.tiers import BlockedError, detect_block, run_tiers
-from crawler.validate import parse_version
 
 
 def _candidate_links(page, adaptive=False):
@@ -93,13 +92,20 @@ def _has_text(candidate: RawPatch) -> bool:
 
 
 def _release_key(raw: RawPatch) -> tuple[tuple[int, ...], str]:
-    match = VERSION.search(raw.title)
-    parts = parse_version(match[1]) if match else None
-    return (parts or (), raw.effective_at or raw.published_at or "")
+    return patch_version(raw.title), raw.effective_at or raw.published_at or ""
 
 
 def _selection_key(raw: RawPatch) -> tuple:
     return (*_release_key(raw), patch_kind(raw.title) == "overview", raw.published_at or "", has_steam_source(raw))
+
+
+def _latest_patch(candidates: list[RawPatch]) -> RawPatch:
+    latest_numbered = max(candidates, key=_selection_key)
+    latest_date = _release_key(latest_numbered)[1]
+    newer_unversioned = (
+        raw for raw in candidates if not patch_version(raw.title) and _release_key(raw)[1] > latest_date
+    )
+    return max(newer_unversioned, key=_selection_key, default=latest_numbered)
 
 
 def _read_group(group, recognize, results):
@@ -125,7 +131,7 @@ def select_patch(candidates: list[RawPatch], recognize=None) -> tuple[RawPatch |
     if not candidates:
         return None, []
     recognize = recognize or recognize_patch
-    newest = max(candidates, key=_selection_key)
+    newest = _latest_patch(candidates)
     release = _release_key(newest)
     remaining = sorted(
         (raw for raw in candidates if (release[0] and _release_key(raw) == release) or equivalent(newest, raw)),
@@ -139,7 +145,7 @@ def select_patch(candidates: list[RawPatch], recognize=None) -> tuple[RawPatch |
         if selected := _read_group(group, recognize, results):
             if anchor is not newest:
                 source = STEAM_HOST if has_steam_source(selected) else OFFICIAL_HOST
-                results.append(TierResult(source, "fallback", "ok", f"{selected.url} instead of {newest.url}"))
+                results.append(TierResult(source, "fallback", "ok", f"{selected.url} instead of {newest.url}", newest))
             return selected, results
         if len(results) == previous_result_count:
             results.append(TierResult(OFFICIAL_HOST, "selection", "empty", f"Missing text or images: {anchor.url}"))

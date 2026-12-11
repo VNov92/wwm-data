@@ -27,7 +27,7 @@ def parse_version(version: str) -> tuple[int, ...] | None:
     return parts
 
 
-def _pad_version(parts: tuple[int, ...]) -> tuple[int, int, int]:
+def pad_version(parts: tuple[int, ...]) -> tuple[int, int, int]:
     """Pad a parsed version tuple to 3 components for comparison."""
     padded = parts + (0, 0, 0)
     return padded[0], padded[1], padded[2]
@@ -122,7 +122,7 @@ def validate_patch(patch: dict, prev: dict | None) -> tuple[bool, str]:
 
     if isinstance(prev, dict) and isinstance(prev.get("version"), str):
         prev_ver = parse_version(prev["version"])
-        if prev_ver is not None and _pad_version(parsed_ver) < _pad_version(prev_ver):
+        if prev_ver is not None and pad_version(parsed_ver) < pad_version(prev_ver):
             return (
                 False,
                 f"version regression: {patch['version']} < {prev['version']}",
