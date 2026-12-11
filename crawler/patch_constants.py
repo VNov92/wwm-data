@@ -10,7 +10,10 @@ IMAGE_HOSTS = frozenset({
     "r.res.easebar.com", "clan.fastly.steamstatic.com", "clan.akamai.steamstatic.com",
     "clan.cloudflare.steamstatic.com", "shared.fastly.steamstatic.com",
 })
-ENGLISH_IMAGE_LABELS = frozenset({"en", "eng", "english", "英文", "英文更新", "英语"})
+ENGLISH_IMAGE_LABEL = re.compile(r"(?:en|eng|english|英(?:文(?:更新)?|语)?)[ _-]*[0-9]*$", re.I)
+NON_ENGLISH_IMAGE_LABEL = re.compile(
+    r"(?:zh(?:-cn|-tw)?|chinese|中文|简体|繁體|日本語|한국어)[ _-]*[0-9]*$", re.I,
+)
 STEAM_COUNT = 30
 SITE_CANDIDATES = 4
 HTTP_TIMEOUT = 15
@@ -28,7 +31,7 @@ OCR_BINARY_ENV = "PATCH_OCR_BINARY"
 
 PATCH_TITLE = re.compile(
     r"patch\s*(?:[\d.]+\s*)?(?:notes?|update)|update overview|"
-    r"maintenance notes|balance adjustment|bug fixes", re.I,
+    r"maintenance notes|balance adjustment|bug fixes|version\s+\d+(?:\.\d+)+\s+optimization and fixes", re.I,
 )
 NON_PATCH_TITLE = re.compile(
     r"terms of use|privacy policy|appearances? overview|outfit showcase|anniversary update|"

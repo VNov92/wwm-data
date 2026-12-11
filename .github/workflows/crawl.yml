@@ -58,6 +58,7 @@ jobs:
         run: python -m crawler.main
 
       - name: Commit and push updated data
+        id: publish
         run: |
           if [ -n "$(git status --porcelain data/)" ]; then
             git config user.name "github-actions[bot]"
@@ -66,3 +67,11 @@ jobs:
             git commit -m "chore: update crawled data"
             git push
           fi
+
+      - name: Check published patch feed
+        if: ${{ !cancelled() && steps.publish.outcome == 'success' }}
+        run: python -m crawler.check_feed patch
+
+      - name: Check published giftcode feed
+        if: ${{ !cancelled() && steps.publish.outcome == 'success' }}
+        run: python -m crawler.check_feed codes
