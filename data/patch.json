@@ -2,8 +2,8 @@
   "schema_version": 1,
   "health": {
     "status": "ok",
-    "last_attempt_at": "2026-12-11T14:41:19Z",
-    "last_success_at": "2026-12-11T14:41:19Z",
+    "last_attempt_at": "2026-12-11T14:47:30Z",
+    "last_success_at": "2026-12-11T14:47:30Z",
     "sources": [
       {
         "name": "wherewindsmeetgame.com",
@@ -22,12 +22,6 @@
         "tier": "ocr",
         "result": "ok",
         "message": "https://www.wherewindsmeetgame.com/news/official/BlossomsinBloom.html: 24823 characters"
-      },
-      {
-        "name": "gemini",
-        "tier": "translate",
-        "result": "ok",
-        "message": "v2.5"
       }
     ]
   },
