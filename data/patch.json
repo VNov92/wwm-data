@@ -2,7 +2,7 @@
   "schema_version": 1,
   "health": {
     "status": "failing",
-    "last_attempt_at": "2026-12-10T08:11:11Z",
+    "last_attempt_at": "2026-12-11T09:40:32Z",
     "last_success_at": "2026-12-09T04:05:13Z",
     "sources": [
       {
