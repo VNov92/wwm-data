@@ -2,14 +2,14 @@
   "schema_version": 1,
   "health": {
     "status": "ok",
-    "last_attempt_at": "2026-12-11T14:47:30Z",
-    "last_success_at": "2026-12-11T14:47:30Z",
+    "last_attempt_at": "2026-12-12T10:05:19Z",
+    "last_success_at": "2026-12-12T10:05:19Z",
     "sources": [
       {
         "name": "wherewindsmeetgame.com",
         "tier": "html",
         "result": "ok",
-        "message": "4 qualified articles"
+        "message": "Text: https://www.wherewindsmeetgame.com/news/official/1211patchnotes.html"
       },
       {
         "name": "store.steampowered.com",
@@ -18,55 +18,51 @@
         "message": "25 qualified articles"
       },
       {
-        "name": "wherewindsmeetgame.com",
-        "tier": "ocr",
+        "name": "gemini",
+        "tier": "translate",
         "result": "ok",
-        "message": "https://www.wherewindsmeetgame.com/news/official/BlossomsinBloom.html: 24823 characters"
+        "message": "v2.5"
       }
     ]
   },
   "patch": {
     "version": "2.5",
-    "releaseDate": "2026-12-10",
-    "title": "Cập nhật Blossoms in Bloom",
-    "summary": "Phiên bản 2.5 mang đến sự kiện Sheathbound mới, dungeon Divinecraft và boss thế giới Tiger of Fury. Hệ thống bang hội cũng được nâng cấp lớn với tính năng Gilded Foliage và Fortune Tree Cultivation.",
+    "releaseDate": "2026-12-11",
+    "title": "Bản cập nhật Version 2.5: Tối ưu hóa và Sửa lỗi",
+    "summary": "Bản cập nhật Version 2.5 của Where Winds Meet mang đến các cải tiến về võ công cho Willowbend Fan và Skystrike Gauntlets, đồng thời khắc phục nhiều lỗi liên quan đến kết nối trận đấu, hiển thị mô hình nhân vật và trang phục. Nhà phát triển cũng quyết định khôi phục tùy chọn phối đồ cho trang phục Phantom-shift theo mong muốn của cộng đồng.",
     "highlights": [
-      "Giới thiệu sự kiện Sheathbound với cơ chế Tome of Heroes và Edge Honing.",
-      "Bổ sung Divinecraft Dungeon mới: Spiritbond tại vùng Qingzhou.",
-      "Cập nhật hệ thống Bang hội toàn diện với Fortune Tree và Wall of Glory.",
-      "Thêm các nhiệm vụ phụ và cuộc gặp gỡ (Encounters) mới tại khu vực Qinghe và Qingzhou."
+      "Tinh chỉnh thời điểm ngắt chiêu và thời gian choáng của võ công Willowbend Fan và Skystrike Gauntlets.",
+      "Khắc phục sự cố không thể bắt đầu trận đấu sau khi ghép cặp thành công trong Jianghu Tactics.",
+      "Khôi phục lại tùy chọn phối đồ ban đầu cho trang phục Phantom-shift dựa trên phản hồi của người chơi.",
+      "Sửa nhiều lỗi hiển thị mô hình nhân vật, kiểu tóc Alms Pilgrim và các vấn đề về trang phục, vật phẩm."
     ],
     "sections": [
       {
-        "title": "Cập nhật tính năng chính",
+        "title": "Điều chỉnh Võ công",
         "items": [
-          "Sự kiện Sheathbound: Thử thách kỹ năng cá nhân hoặc tổ đội 3 người với 6 tập sách khó.",
-          "Dungeon Divinecraft - Spiritbond: Khám phá khu hang động bí ẩn tại vùng ven biển Qingzhou.",
-          "World Boss - Tiger of Fury: Thử thách mới tại Penglai dành cho người chơi đã hoàn thành chuỗi nhiệm vụ boss trước đó."
+          "Đối với võ công [Willowbend Fan], thời điểm ngắt chiêu của Kỹ năng Võ công [Verdant Gust] được chuyển lên sớm hơn và thời gian choáng của Kỹ năng Võ công cường hóa [Boundless Bloom] được tăng lên để combo mượt mà hơn.",
+          "Đối với võ công [Skystrike Gauntlets], thời điểm ngắt chiêu của đòn đánh thứ hai trong đòn Đánh Thường Tửu Kịch [Bloombreak] được chuyển lên sớm hơn để kết nối tốt hơn với đòn thứ ba, đồng thời giảm thời gian choáng của đòn thứ ba."
         ]
       },
       {
-        "title": "Cập nhật Bang hội",
+        "title": "Sửa lỗi và Cải tiến khác",
         "items": [
-          "Fortune Tree Cultivation: Thay thế hệ thống Guild Prosperity cũ bằng cơ chế trồng cây nhận thưởng.",
-          "Wall of Glory: Bảng vinh danh thành viên ưu tú xuất hiện trong căn cứ bang hội.",
-          "Cửa hàng Guild mới: Bổ sung Golden Leaf Shop và Silver Leaf Shop với nhiều vật phẩm độc quyền.",
-          "Tối ưu hóa: Thêm vị trí quản lý Guild Steward, tính năng Quick Join và bảo vệ thành viên mới khi đổi bang."
-        ]
-      },
-      {
-        "title": "Nhiệm vụ và Nội dung mới",
-        "items": [
-          "Qinghe Side Quest - Karmic Reflections: Giải mã bí ẩn về bông hoa mặt người tại Blissful Retreat.",
-          "Hutuo Encounter - What We Bear: Chuỗi sự kiện gắn liền với truyền thuyết về thanh kiếm huyền thoại.",
-          "Thêm các cuộc gặp gỡ mới tại Qingzhou như Teacher for a Day, Dreams Beneath the Pines, Reader of Beasts, v.v."
+          "Khắc phục sự cố trận đấu không bắt đầu sau khi ghép cặp thành công trong [Jianghu Tactics].",
+          "Khắc phục sự cố cài đặt trang điểm nhân vật hoạt động bất thường sau bản cập nhật.",
+          "Sửa lỗi hiển thị mô hình của kiểu tóc [Alms Pilgrim].",
+          "Khôi phục các tùy chọn phối áo [Phantom-shift] với một số quần/váy theo phản hồi nhiệt tình từ người chơi.",
+          "Khắc phục sự cố mất mô hình trang phục nhân vật khi ở [Qingzhou Outpost: Murkwave Isle].",
+          "Khắc phục sự cố với lối chơi [Ruffled Up] trong [Wildtrail Journal].",
+          "Sửa lỗi hiển thị mô hình kỹ năng liên quan đến ô dù của boss [Wayfarer] trong [Hero's Realm: Horizon's Chart].",
+          "Khắc phục sự cố mất mô hình chiếc cốc trong Tư thế Kịch bản [Cosmos in a Cup].",
+          "Sửa lỗi hiển thị hình ảnh với phần mái che của skin vũ khí ô [Duskgem: Cosmic Canopy]."
         ]
       }
     ],
     "sources": [
       {
-        "title": "[Blossoms in Bloom] Version 2.5 Update Overview - December 10",
-        "url": "https://www.wherewindsmeetgame.com/news/official/BlossomsinBloom.html"
+        "title": "Version 2.5 Patch Notes: Optimizations and Bug Fixes (December 11)",
+        "url": "https://www.wherewindsmeetgame.com/news/official/1211patchnotes.html"
       }
     ]
   }
