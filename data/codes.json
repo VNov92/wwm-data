@@ -1,15 +1,33 @@
 {
   "schema_version": 1,
   "health": {
-    "status": "ok",
-    "last_attempt_at": "2026-12-14T08:34:43Z",
+    "status": "failing",
+    "last_attempt_at": "2026-12-15T12:53:40Z",
     "last_success_at": "2026-12-14T08:34:43Z",
     "sources": [
       {
         "name": "codes.yar.gg",
         "tier": "api",
-        "result": "ok",
-        "message": "ok"
+        "result": "error",
+        "message": "unexplained code shrink: retained 0.21 < 0.5"
+      },
+      {
+        "name": "codes.yar.gg",
+        "tier": "html",
+        "result": "blocked",
+        "message": "Blocked on html tier (HTTP 200)"
+      },
+      {
+        "name": "codes.yar.gg",
+        "tier": "dynamic",
+        "result": "blocked",
+        "message": "Blocked on dynamic tier (HTTP 200)"
+      },
+      {
+        "name": "codes.yar.gg",
+        "tier": "text",
+        "result": "blocked",
+        "message": "Blocked on text tier (HTTP 200)"
       }
     ]
   },
