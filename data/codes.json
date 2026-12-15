@@ -1,37 +1,44 @@
 {
   "schema_version": 1,
   "health": {
-    "status": "failing",
-    "last_attempt_at": "2026-12-15T12:53:40Z",
-    "last_success_at": "2026-12-14T08:34:43Z",
+    "status": "ok",
+    "last_attempt_at": "2026-12-15T12:56:45Z",
+    "last_success_at": "2026-12-15T12:56:45Z",
     "sources": [
       {
         "name": "codes.yar.gg",
         "tier": "api",
-        "result": "error",
-        "message": "unexplained code shrink: retained 0.21 < 0.5"
-      },
-      {
-        "name": "codes.yar.gg",
-        "tier": "html",
-        "result": "blocked",
-        "message": "Blocked on html tier (HTTP 200)"
-      },
-      {
-        "name": "codes.yar.gg",
-        "tier": "dynamic",
-        "result": "blocked",
-        "message": "Blocked on dynamic tier (HTTP 200)"
-      },
-      {
-        "name": "codes.yar.gg",
-        "tier": "text",
-        "result": "blocked",
-        "message": "Blocked on text tier (HTTP 200)"
+        "result": "ok",
+        "message": "ok"
       }
     ]
   },
   "items": [
+    {
+      "code": "ESWAQTKQXF",
+      "reward_text": null,
+      "added_at": "2026-12-15T07:54:23.598Z"
+    },
+    {
+      "code": "CNTJWEP37H",
+      "reward_text": null,
+      "added_at": "2026-12-14T20:35:17.942Z"
+    },
+    {
+      "code": "XKW8CPPJ4J",
+      "reward_text": null,
+      "added_at": "2026-12-14T20:35:17.769Z"
+    },
+    {
+      "code": "DTXRT3JKH8",
+      "reward_text": null,
+      "added_at": "2026-12-14T17:21:57.849Z"
+    },
+    {
+      "code": "ASF3M3Q7TH",
+      "reward_text": null,
+      "added_at": "2026-12-14T09:29:15.396Z"
+    },
     {
       "code": "HJ6FQXCJ36",
       "reward_text": null,
