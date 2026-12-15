@@ -2,7 +2,6 @@
 
 YAR_API_URLS = [
     "https://codes.yar.gg/api/codes",
-    "https://codes-backend.wwmcodes.workers.dev/v1/codes",
     "https://codes-backend-prod.wwmcodes.workers.dev/v1/codes",
 ]
 YAR_HOME_URL = "https://codes.yar.gg/"

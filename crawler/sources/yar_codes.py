@@ -149,19 +149,21 @@ def collect(
     dynamic_text: str | None = None
 
     def tier_api() -> dict | None:
-        any_ok, last_err = False, None
+        last_err = None
         for url in YAR_API_URLS:
             try:
                 resp = requests.get(url, timeout=_HTTP_TIMEOUT)
                 _raise_if_blocked(resp.status_code, resp.text, "api")
                 if resp.status_code >= 400:
                     raise RuntimeError(f"HTTP {resp.status_code} from {url}")
-                any_ok = True
-                if (parsed := parse_codes_json(resp.json()))[0]:
-                    return {"items": parsed[0], "expired": parsed[1]}
+                items, expired = parse_codes_json(resp.json())
+                valid, reason = validate_codes(items, prev_items or [], expired)
+                if valid:
+                    return {"items": items, "expired": expired}
+                last_err = ValueError(f"{url}: {reason}")
             except Exception as exc:
                 last_err = exc
-        if not any_ok and last_err is not None:
+        if last_err is not None:
             raise last_err
         return None
 

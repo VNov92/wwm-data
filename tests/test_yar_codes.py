@@ -176,3 +176,14 @@ def test_collect_api_url_fallback_and_dynamic_text_reuse(monkeypatch):
     data_dyn, results_dyn = collect()
     assert data_dyn["items"][0]["code"] == "WWMSPA999"
     assert [(r.tier, r.result) for r in results_dyn] == [("api", "error"), ("html", "empty"), ("dynamic", "empty"), ("text", "ok")]
+
+
+def test_reject_partial_api_before_trying_next_endpoint(monkeypatch):
+    responses = iter([["OLD123"], ["ACTIVE1", "ACTIVE2", "NEW123"]])
+    monkeypatch.setattr("crawler.sources.yar_codes.requests.get",
+                        lambda *args, **kwargs: _JsonResp(200, {"active": next(responses)}))
+    monkeypatch.setattr("crawler.sources.yar_codes.Fetcher.get", lambda *a, **kw: None)
+    monkeypatch.setattr("crawler.sources.yar_codes.StealthyFetcher.fetch", lambda *a, **kw: None)
+    data, results = collect(prev_items=[{"code": "ACTIVE1"}, {"code": "ACTIVE2"}])
+    assert data and data["items"][-1]["code"] == "NEW123"
+    assert results[0].result == "ok"
