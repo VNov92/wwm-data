@@ -2,61 +2,70 @@
   "schema_version": 1,
   "health": {
     "status": "ok",
-    "last_attempt_at": "2026-12-16T08:55:39Z",
-    "last_success_at": "2026-12-16T08:55:39Z",
+    "last_attempt_at": "2026-12-17T00:52:26Z",
+    "last_success_at": "2026-12-17T00:52:26Z",
     "sources": [
       {
         "name": "wherewindsmeetgame.com",
         "tier": "html",
         "result": "ok",
-        "message": "Text: https://www.wherewindsmeetgame.com/news/official/1211patchnotes.html"
+        "message": "4 qualified articles"
       },
       {
         "name": "store.steampowered.com",
         "tier": "steam",
         "result": "ok",
         "message": "25 qualified articles"
+      },
+      {
+        "name": "wherewindsmeetgame.com",
+        "tier": "ocr",
+        "result": "ok",
+        "message": "https://www.wherewindsmeetgame.com/news/official/1218update.html: 3826 characters"
+      },
+      {
+        "name": "gemini",
+        "tier": "translate",
+        "result": "ok",
+        "message": "v2.5"
       }
     ]
   },
   "patch": {
     "version": "2.5",
-    "releaseDate": "2026-12-11",
-    "title": "Bản cập nhật Version 2.5: Tối ưu hóa và Sửa lỗi",
-    "summary": "Bản cập nhật Version 2.5 của Where Winds Meet mang đến các cải tiến về võ công cho Willowbend Fan và Skystrike Gauntlets, đồng thời khắc phục nhiều lỗi liên quan đến kết nối trận đấu, hiển thị mô hình nhân vật và trang phục. Nhà phát triển cũng quyết định khôi phục tùy chọn phối đồ cho trang phục Phantom-shift theo mong muốn của cộng đồng.",
+    "releaseDate": "2026-12-18",
+    "title": "Bản cập nhật Version 2.5: Blossoms in Bloom",
+    "summary": "Where Winds Meet ra mắt phiên bản cập nhật 2.5 với chuỗi sự kiện mừng năm mới Echoes of New Year, mang đến nhiều trang phục mới, vật phẩm độc quyền và tính năng tối ưu hóa kho lưu trữ trên di động. Người chơi có thể tham gia các nhiệm vụ để nhận phần thưởng giá trị và ưu đãi khi mua sắm trong cửa hàng.",
     "highlights": [
-      "Tinh chỉnh thời điểm ngắt chiêu và thời gian choáng của võ công Willowbend Fan và Skystrike Gauntlets.",
-      "Khắc phục sự cố không thể bắt đầu trận đấu sau khi ghép cặp thành công trong Jianghu Tactics.",
-      "Khôi phục lại tùy chọn phối đồ ban đầu cho trang phục Phantom-shift dựa trên phản hồi của người chơi.",
-      "Sửa nhiều lỗi hiển thị mô hình nhân vật, kiểu tóc Alms Pilgrim và các vấn đề về trang phục, vật phẩm."
+      "Khởi động sự kiện [Echoes of New Year] với nhiều phần thưởng phong phú và đặc quyền Elite Tribute.",
+      "Ra mắt các trang phục và ngoại trang mới như Set [Galloping Fortune], Hair [Whisper of Spring] và Set [Layered Twilight].",
+      "Cập nhật hiệu ứng kỹ năng Huyền Môn Mystic Skill VFX cùng cơ chế hoàn trả Sound Jade hấp dẫn.",
+      "Tính năng dọn dẹp bộ nhớ di động Mobile Storage Cleanup chính thức ra mắt giúp giải phóng tới 10 GB dung lượng."
     ],
     "sections": [
       {
-        "title": "Điều chỉnh Võ công",
+        "title": "Ngoại trang và sự kiện mới",
         "items": [
-          "Đối với võ công [Willowbend Fan], thời điểm ngắt chiêu của Kỹ năng Võ công [Verdant Gust] được chuyển lên sớm hơn và thời gian choáng của Kỹ năng Võ công cường hóa [Boundless Bloom] được tăng lên để combo mượt mà hơn.",
-          "Đối với võ công [Skystrike Gauntlets], thời điểm ngắt chiêu của đòn đánh thứ hai trong đòn Đánh Thường Tửu Kịch [Bloombreak] được chuyển lên sớm hơn để kết nối tốt hơn với đòn thứ ba, đồng thời giảm thời gian choáng của đòn thứ ba."
+          "Sự kiện [Echoes of New Year] diễn ra từ 18/12/2026 đến 25/01/2027 giúp người chơi nhận Tribute EXP và các phần thưởng như Draw Item [Felicitous Melody], coupon giảm giá và Inscription [Guiding Carp].",
+          "Mở khóa Elite Tribute với giá $0.99 để nhận ngay Set [Stalwart Virtue] cùng nhiều phần thưởng cấp độ khác.",
+          "Bộ trang phục mới Set [Galloping Fortune] có giá 2,580 Echo Bead, hỗ trợ tách rời áo/quần và nhuộm màu.",
+          "Tóc mới Hair [Whisper of Spring] có sẵn trong Draw Shop trong vòng 90 ngày với giá 1 Harmonic Core.",
+          "Set [Layered Twilight] mở bán với giá ưu đãi 300 Echo Bead từ ngày 20/12/2026."
         ]
       },
       {
-        "title": "Sửa lỗi và Cải tiến khác",
+        "title": "Cải tiến kỹ năng và tính năng hệ thống",
         "items": [
-          "Khắc phục sự cố trận đấu không bắt đầu sau khi ghép cặp thành công trong [Jianghu Tactics].",
-          "Khắc phục sự cố cài đặt trang điểm nhân vật hoạt động bất thường sau bản cập nhật.",
-          "Sửa lỗi hiển thị mô hình của kiểu tóc [Alms Pilgrim].",
-          "Khôi phục các tùy chọn phối áo [Phantom-shift] với một số quần/váy theo phản hồi nhiệt tình từ người chơi.",
-          "Khắc phục sự cố mất mô hình trang phục nhân vật khi ở [Qingzhou Outpost: Murkwave Isle].",
-          "Khắc phục sự cố với lối chơi [Ruffled Up] trong [Wildtrail Journal].",
-          "Sửa lỗi hiển thị mô hình kỹ năng liên quan đến ô dù của boss [Wayfarer] trong [Hero's Realm: Horizon's Chart].",
-          "Khắc phục sự cố mất mô hình chiếc cốc trong Tư thế Kịch bản [Cosmos in a Cup].",
-          "Sửa lỗi hiển thị hình ảnh với phần mái che của skin vũ khí ô [Duskgem: Cosmic Canopy]."
+          "Hiệu ứng kỹ năng [Moonlit Bamboo] của [Flute of the Tides] mở bán với giá ưu đãi 2 Sound Jade cho đến ngày 01/02/2027.",
+          "Cập nhật cơ chế phần thưởng khi sở hữu trùng lặp Mystic Skill VFX, tặng kèm [Mystic Skill VFX Discount Voucher].",
+          "Triển khai tính năng Mobile Storage Cleanup giúp người chơi di động giải phóng an toàn đến 10 GB dung lượng lưu trữ."
         ]
       }
     ],
     "sources": [
       {
-        "title": "Version 2.5 Patch Notes: Optimizations and Bug Fixes (December 11)",
-        "url": "https://www.wherewindsmeetgame.com/news/official/1211patchnotes.html"
+        "title": "[Blossoms in Bloom] Version 2.5 Update Overview - December 18",
+        "url": "https://www.wherewindsmeetgame.com/news/official/1218update.html"
       }
     ]
   }
