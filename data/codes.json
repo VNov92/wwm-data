@@ -2,8 +2,8 @@
   "schema_version": 1,
   "health": {
     "status": "ok",
-    "last_attempt_at": "2026-12-19T21:59:30Z",
-    "last_success_at": "2026-12-19T21:59:30Z",
+    "last_attempt_at": "2026-12-20T22:14:42Z",
+    "last_success_at": "2026-12-20T22:14:42Z",
     "sources": [
       {
         "name": "codes.yar.gg",
@@ -14,6 +14,16 @@
     ]
   },
   "items": [
+    {
+      "code": "HRPPX7YKXM",
+      "reward_text": null,
+      "added_at": "2026-12-20T18:01:45.674Z"
+    },
+    {
+      "code": "HT7YJWDFP8",
+      "reward_text": null,
+      "added_at": "2026-12-20T18:01:45.664Z"
+    },
     {
       "code": "XCMF46WWCP",
       "reward_text": null,
