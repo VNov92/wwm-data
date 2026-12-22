@@ -2,8 +2,8 @@
   "schema_version": 1,
   "health": {
     "status": "ok",
-    "last_attempt_at": "2026-12-22T01:17:56Z",
-    "last_success_at": "2026-12-22T01:17:56Z",
+    "last_attempt_at": "2026-12-22T23:47:04Z",
+    "last_success_at": "2026-12-22T23:47:04Z",
     "sources": [
       {
         "name": "codes.yar.gg",
@@ -205,11 +205,6 @@
       "added_at": "2026-11-14T19:49:23.232Z"
     },
     {
-      "code": "WWMRDTWIKIGO",
-      "reward_text": null,
-      "added_at": "2026-11-10T17:35:24.029Z"
-    },
-    {
       "code": "WWMR3DD1T11",
       "reward_text": null,
       "added_at": "2026-11-10T00:17:35.512Z"
@@ -251,6 +246,7 @@
     }
   ],
   "expired": [
+    "WWMRDTWIKIGO",
     "WWM1114PARTY",
     "WWM26ANNIBASH",
     "ANNI26GATHER",
