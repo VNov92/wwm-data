@@ -50,8 +50,12 @@ Nếu phát hiện URL bài viết mới chưa có trong `patch.sources`, crawle
 
 ### `data/patch.json`
 - `schema_version`: `1`
-- `health`: Trạng thái thu thập và dịch patch notes.
-- `patch`: `{ version, releaseDate, title, summary, highlights, sections, sources }` (yêu cầu ít nhất 1 nguồn `https` thuộc `wherewindsmeetgame.com` hoặc `store.steampowered.com` và không tụt phiên bản).
+- `health`: Trạng thái thu thập và dịch tin tức bản vá.
+- `currentVersion`: Phiên bản chính hiện tại (`X.Y`, ví dụ `"2.5"`).
+- `campaignTitle`: Tên chủ đề phiên bản (ví dụ `"Blossoms in Bloom"`).
+- `patch`: Bản tóm tắt tương thích ngược tạo từ bài chính mới nhất.
+- `articles`: Danh sách đầy đủ các bài viết chính thức thuộc chu kỳ bản vá hiện tại (`id`, `category`, `version`, `publishedDate`, `effectiveDate`, `title`, `originalTitle`, `summary`, `sections`, `coverImage`, `images`, `source`, `contentHash`, `isRolling`, `ocrPending`).
+- Bộ đệm dịch sử dụng `contentHash` (bắt được cả bài nối dồn cùng URL như `BlossomsinBloomPatchNotes.html`), tự chia đoạn theo mốc ngày và giữ nguyên dữ liệu cũ khi nguồn hoặc OCR lỗi tạm thời.
 
 ---
 

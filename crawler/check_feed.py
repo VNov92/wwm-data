@@ -5,7 +5,7 @@ from pathlib import Path
 
 from crawler.constants import SCHEMA_VERSION
 from crawler.store import load
-from crawler.validate import validate_codes, validate_patch
+from crawler.validate import validate_codes, validate_patch, validate_patch_feed
 
 
 def check_feed(kind: str, document: dict | None) -> str:
@@ -18,7 +18,10 @@ def check_feed(kind: str, document: dict | None) -> str:
     if health.get("last_attempt_at") != health["last_success_at"]:
         return "Latest refresh did not succeed"
     if kind == "patch":
-        valid, reason = validate_patch(document.get("patch"), None)
+        if "articles" in document and isinstance(document.get("articles"), list):
+            valid, reason = validate_patch_feed(document, None)
+        else:
+            valid, reason = validate_patch(document.get("patch"), None)
     else:
         valid, reason = validate_codes(document.get("items"), [], document.get("expired"))
     return "" if valid else reason

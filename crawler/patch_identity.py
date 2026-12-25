@@ -1,11 +1,20 @@
-"""Normalize dates and match equivalent announcements across sources."""
+"""Normalize dates, classify categories, and select the current patch window."""
 
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
+import hashlib
+import json
+import re
 from urllib.parse import urlparse
 
 from crawler.models import RawPatch
-from crawler.patch_constants import MONTH_DAY, NON_PATCH_TITLE, PATCH_TITLE, STEAM_HOST, VERSION
+from crawler.patch_constants import (
+    APPEARANCE_TITLE, CAMPAIGN_BRACKET, DEV_LETTER_TITLE, FIXES_TITLE, GAMEPLAY_TITLE,
+    MAX_UNVERSIONED_LEAD_DAYS, MONTH_DAY, NON_PATCH_TITLE, OVERVIEW_TITLE,
+    PATCH_TITLE, STEAM_HOST, VERSION,
+)
 from crawler.validate import pad_version, parse_version
+
+_SLUG_CLEAN = re.compile(r"[^a-z0-9-]+")
 
 
 def iso_date(value: str | None) -> str | None:
@@ -60,6 +69,56 @@ def patch_version(title: str) -> tuple[int, ...]:
     return pad_version(parts) if parts else ()
 
 
+def version_string(title: str) -> str:
+    match = VERSION.search(title)
+    return match[1] if match and parse_version(match[1]) is not None else ""
+
+
+def major_minor(parts: tuple[int, ...]) -> tuple[int, int] | None:
+    return (parts[0], parts[1]) if len(parts) >= 2 and (parts[0] or parts[1]) else None
+
+
+def extract_campaign_title(titles: list[str]) -> str:
+    for title in titles:
+        if match := CAMPAIGN_BRACKET.search(title):
+            return match[1].strip()
+    return ""
+
+
+def classify_category(title: str, url: str = "") -> str:
+    lower_url = url.lower()
+    if APPEARANCE_TITLE.search(title) or "/appearance" in lower_url or "appearance.html" in lower_url:
+        return "appearances"
+    if OVERVIEW_TITLE.search(title):
+        return "overview"
+    if FIXES_TITLE.search(title):
+        return "fixes"
+    if GAMEPLAY_TITLE.search(title):
+        return "gameplay"
+    if DEV_LETTER_TITLE.search(title):
+        return "dev_letter"
+    return "announcement"
+
+
+def article_slug(url: str) -> str:
+    parsed = urlparse(url)
+    if parsed.hostname == STEAM_HOST:
+        tail = parsed.path.rstrip("/").split("/")[-1]
+        return f"steam-{tail}" if tail.isdigit() else "steam-article"
+    stem = parsed.path.rstrip("/").split("/")[-1].removesuffix(".html").lower()
+    cleaned = _SLUG_CLEAN.sub("-", stem).strip("-")
+    return cleaned or hashlib.sha256(url.encode("utf-8")).hexdigest()[:12]
+
+
+def compute_content_hash(raw: RawPatch) -> str:
+    payload = json.dumps(
+        [raw.title.strip(), raw.effective_at or "", raw.text, list(raw.images)],
+        ensure_ascii=False,
+        separators=(",", ":"),
+    )
+    return hashlib.sha256(payload.encode("utf-8")).hexdigest()[:16]
+
+
 def equivalent(first: RawPatch, second: RawPatch) -> bool:
     if first.url == second.url:
         return True
@@ -69,9 +128,8 @@ def equivalent(first: RawPatch, second: RawPatch) -> bool:
         return False
     version = patch_version(first.title)
     same_version = bool(version and version == patch_version(second.title))
-    first_kind, second_kind = (patch_kind(raw.title) for raw in (first, second))
     return bool(
-        same_version and first_kind == second_kind
+        same_version and patch_kind(first.title) == patch_kind(second.title)
         and (first.effective_at or first.published_at) == (second.effective_at or second.published_at)
     )
 
@@ -83,3 +141,47 @@ def patch_kind(title: str) -> str:
     if "balance adjustment" in folded:
         return "balance"
     return "notes"
+
+
+def select_current_patch_window(
+    candidates: list[RawPatch],
+    min_major: tuple[int, int] | None = None,
+) -> tuple[str, list[RawPatch]]:
+    """Keep all deduplicated articles belonging to the current major X.Y patch cycle."""
+    majors = [m for raw in candidates if (m := major_minor(patch_version(raw.title))) is not None]
+    if not majors:
+        return "", []
+    current_major = max(majors)
+    if min_major is not None and current_major < min_major:
+        return "", []
+
+    prev_dates = [
+        raw.published_at for raw in candidates
+        if raw.published_at and (m := major_minor(patch_version(raw.title))) is not None and m < current_major
+    ]
+    cur_dates = [
+        raw.published_at for raw in candidates
+        if raw.published_at and major_minor(patch_version(raw.title)) == current_major
+    ]
+    prev_latest = max(prev_dates) if prev_dates else None
+    cur_earliest = min(cur_dates) if cur_dates else None
+
+    selected: dict[str, RawPatch] = {}
+    for raw in candidates:
+        mm = major_minor(patch_version(raw.title))
+        in_window = mm == current_major
+        if not in_window and mm is None and raw.published_at:
+            if prev_latest is not None:
+                in_window = raw.published_at > prev_latest
+            elif cur_earliest is not None:
+                cutoff = (date.fromisoformat(cur_earliest) - timedelta(days=MAX_UNVERSIONED_LEAD_DAYS)).isoformat()
+                in_window = raw.published_at >= cutoff
+        if in_window:
+            selected.setdefault(raw.url, raw)
+
+    ordered = sorted(
+        selected.values(),
+        key=lambda raw: (raw.effective_at or raw.published_at or "", raw.published_at or "", raw.category == "overview", raw.url),
+        reverse=True,
+    )
+    return f"{current_major[0]}.{current_major[1]}", ordered

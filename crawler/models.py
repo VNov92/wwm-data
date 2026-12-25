@@ -16,7 +16,7 @@ class TierResult:
 
 @dataclass
 class RawPatch:
-    """Raw patch article fetched from an official news source."""
+    """Raw patch or news article fetched from an official source."""
 
     url: str
     title: str
@@ -24,3 +24,7 @@ class RawPatch:
     published_at: str | None = None
     effective_at: str | None = None
     images: tuple[str, ...] = ()
+    cover_image: str | None = None
+    gallery_images: tuple[str, ...] = ()
+    category: str = "announcement"
+    content_hash: str = ""

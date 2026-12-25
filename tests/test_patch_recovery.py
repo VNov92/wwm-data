@@ -24,9 +24,13 @@ def test_image_article_keeps_english_images_and_separate_dates():
         <img alt="中文" src="https://r.res.easebar.com/zh.jpg">
         <img alt="EN" src="https://r.res.easebar.com/en.jpg"></div>""",
     )
-    assert raw == RawPatch(raw.url, raw.title, "", "2026-12-02", "2026-12-06", (
-        "https://r.res.easebar.com/part-one.jpg", "https://r.res.easebar.com/en.jpg",
-    ))
+    assert (raw.url, raw.title, raw.text, raw.published_at, raw.effective_at, raw.images) == (
+        raw.url, raw.title, "", "2026-12-02", "2026-12-06",
+        ("https://r.res.easebar.com/part-one.jpg", "https://r.res.easebar.com/en.jpg"),
+    )
+    assert raw.cover_image == "https://r.res.easebar.com/part-one.jpg"
+    assert raw.category == "overview"
+    assert len(raw.content_hash) == 16
 
 
 def test_same_version_cannot_regress_to_older_patch_date():

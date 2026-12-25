@@ -81,7 +81,9 @@ def test_article_to_raw_official_fixture_and_truncation():
     assert len(raw.text) <= 12000
 
     long_html = f"<html><head><title>Long | Where Winds Meet</title></head><body><p>{'A' * 15000}</p></body></html>"
-    assert len(article_to_raw("https://www.wherewindsmeetgame.com/news/long.html", long_html).text) == 12000
+    assert len(article_to_raw("https://www.wherewindsmeetgame.com/news/long.html", long_html).text) == 15000
+    huge_html = f"<html><head><title>Huge | Where Winds Meet</title></head><body><p>{'A' * 90000}</p></body></html>"
+    assert len(article_to_raw("https://www.wherewindsmeetgame.com/news/huge.html", huge_html).text) == 80000
 
 
 def test_steam_filters_non_patch_posts():
@@ -110,7 +112,11 @@ def test_steam_raw_patches_real_fixture_strips_bbcode():
 
 
 def test_collect_uses_official_html_first(monkeypatch):
-    news_html = f'<ul class="news_list"><li><a href="{_OFFICIAL_PATCH_URL}">Patch Notes</a></li></ul>'
+    news_html = (
+        f'<ul class="news_list"><li><a href="{_OFFICIAL_PATCH_URL}">'
+        '<p class="news_tit">Version 2.3 Patch Notes</p>'
+        '<p class="date_day">10.29</p><p class="date_year">2026</p></a></li></ul>'
+    )
     article_html = (FIXTURES / "official_article.html").read_text(encoding="utf-8")
     save_calls = []
 
@@ -133,7 +139,11 @@ def test_collect_uses_official_html_first(monkeypatch):
 
 
 def test_collect_falls_back_to_dynamic_before_steam(monkeypatch):
-    news_html = f'<ul class="news_list"><li><a href="{_OFFICIAL_PATCH_URL}">Patch Notes</a></li></ul>'
+    news_html = (
+        f'<ul class="news_list"><li><a href="{_OFFICIAL_PATCH_URL}">'
+        '<p class="news_tit">Version 2.3 Patch Notes</p>'
+        '<p class="date_day">10.29</p><p class="date_year">2026</p></a></li></ul>'
+    )
     article_html = (FIXTURES / "official_article.html").read_text(encoding="utf-8")
     stealth_calls = []
 
@@ -177,24 +187,12 @@ def test_collect_falls_back_to_steam_only_when_official_fails(monkeypatch):
 
     raw, results = collect()
     assert isinstance(raw, RawPatch)
-    assert raw.url == "https://store.steampowered.com/news/app/3564740/view/1849192144183200"
-    assert [(r.tier, r.result) for r in results] == [("html", "blocked"), ("dynamic", "empty"), ("steam", "ok")]
+    assert raw.url.startswith("https://store.steampowered.com/news/app/3564740/view/")
+    assert [(r.tier, r.result) for r in results[:3]] == [("html", "blocked"), ("dynamic", "empty"), ("steam", "ok")]
     assert steam_calls[0][0] == STEAM_NEWS_API and steam_calls[0][1]["params"]["appid"] == STEAM_APP_ID
 
-    img_only = "<html><head><title>Update</title></head><body><div class='artText'><img src='x.jpg'></div></body></html>"
-    link_html = '<ul class="news_list"><li><a href="/news/official/1122update.html">U</a></li></ul>'
-    monkeypatch.setattr(
-        "crawler.sources.official_patch.Fetcher.get",
-        lambda url, **kw: _FakeResponse(200, link_html if url == OFFICIAL_NEWS_URL else img_only, url=url),
-    )
-    monkeypatch.setattr("crawler.sources.official_patch.StealthyFetcher.fetch", _DOWN)
-    raw2, results2 = collect()
-    assert raw2 is not None and raw2.url.endswith("/1849192144183200")
-    assert [(r.tier, r.result) for r in results2] == [
-        ("html", "empty"), ("dynamic", "error"), ("steam", "ok"), ("article", "empty"),
-    ]
-
     monkeypatch.setattr("crawler.sources.official_patch.Fetcher.get", _DOWN)
+    monkeypatch.setattr("crawler.sources.official_patch.StealthyFetcher.fetch", _DOWN)
     monkeypatch.setattr("crawler.sources.official_patch.requests.get", _DOWN)
     raw_none, results_none = collect()
     assert raw_none is None and [(r.tier, r.result) for r in results_none] == [

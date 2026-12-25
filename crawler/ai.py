@@ -5,13 +5,14 @@ import re
 
 import requests
 
+from crawler.ai_articles import build_legacy_patch, clean_sections, needs_translation, translate_article_with_caller
 from crawler.constants import DEFAULT_PATCH_SOURCE_TITLE, GEMINI_MODELS
 from crawler.models import RawPatch
 from crawler.patch_constants import MAX_PATCH_TRANSLATION_CHARS, VERSION_LABEL
 
 _GEMINI_ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-_HTTP_TIMEOUT = 30
-_MAX_PATCH_TOKENS = 4096
+_HTTP_TIMEOUT = 45
+_MAX_PATCH_TOKENS = 8192
 _MAX_CODES_TOKENS = 1024
 _MAX_INPUT_CHARS = 12000
 _CODE_RE = re.compile(r"[A-Z0-9]{4,24}")
@@ -43,28 +44,28 @@ _PATCH_RESPONSE_SCHEMA = {
     },
     "required": ["version", "releaseDate", "title", "summary", "highlights", "sections", "sources"],
 }
-
 _CODES_RESPONSE_SCHEMA = {"type": "ARRAY", "items": {"type": "STRING"}}
+
+__all__ = [
+    "build_legacy_patch", "extract_codes", "needs_translation", "should_translate",
+    "translate_article", "translate_patch",
+]
 
 
 def should_translate(raw: RawPatch, prev_patch: dict | None) -> bool:
     """Return False when prev_patch already cites raw.url in its sources."""
     if not isinstance(prev_patch, dict):
         return True
-    sources = prev_patch.get("sources") or []
-    return not any(isinstance(src, dict) and src.get("url") == raw.url for src in sources)
+    return not any(isinstance(src, dict) and src.get("url") == raw.url for src in (prev_patch.get("sources") or []))
 
 
 def _extract_candidate_text(payload: object) -> str | None:
-    """Return the first non-empty text part from a Gemini response payload."""
     if not isinstance(payload, dict):
         return None
     candidates = payload.get("candidates")
     if not isinstance(candidates, list) or not candidates:
         return None
-    parts = ((candidates[0] or {}).get("content") or {}).get("parts")
-    if not isinstance(parts, list):
-        return None
+    parts = ((candidates[0] or {}).get("content") or {}).get("parts") or []
     for part in parts:
         if isinstance(part, dict) and isinstance(part.get("text"), str) and part["text"].strip():
             return part["text"]
@@ -72,7 +73,6 @@ def _extract_candidate_text(payload: object) -> str | None:
 
 
 def _error_message(resp) -> str:
-    """Extract a concise error message from an unsuccessful Gemini HTTP response."""
     try:
         err = (resp.json() or {}).get("error") or {}
         if isinstance(err, dict) and err.get("message"):
@@ -83,18 +83,15 @@ def _error_message(resp) -> str:
 
 
 def _call_gemini(prompt: str, api_key: str, schema: dict, max_tokens: int, expect_type: type) -> object:
-    """Call Gemini generateContent across GEMINI_MODELS with fallback on 503/network/JSON errors."""
     key = api_key.strip() if isinstance(api_key, str) else ""
     if not key:
         raise ValueError("Gemini API key is required")
-
     body = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json", "responseSchema": schema, "maxOutputTokens": max_tokens},
     }
     headers = {"Content-Type": "application/json", "x-goog-api-key": key}
     last_error: Exception | None = None
-
     for model in GEMINI_MODELS:
         try:
             resp = requests.post(_GEMINI_ENDPOINT.format(model=model), headers=headers, json=body, timeout=_HTTP_TIMEOUT)
@@ -114,61 +111,39 @@ def _call_gemini(prompt: str, api_key: str, schema: dict, max_tokens: int, expec
             return parsed
         except (requests.RequestException, ValueError, KeyError, TypeError) as exc:
             last_error = exc
-
     raise RuntimeError(str(last_error) if last_error else "All Gemini models failed")
 
 
-def _build_patch_prompt(raw: RawPatch) -> str:
-    """Build Vietnamese prompt instructing Gemini to extract and translate patch details."""
-    return (
-        "Bạn là biên tập viên theo dõi bản cập nhật Where Winds Meet.\n"
-        f"Dưới đây là thông báo cập nhật chính thức ({raw.url}):\n"
-        f"Tiêu đề: {raw.title.strip() or DEFAULT_PATCH_SOURCE_TITLE}\n"
-        f"Ngày đăng: {raw.published_at or 'chưa rõ'}\n"
-        f"Ngày áp dụng theo nguồn: {raw.effective_at or 'chưa rõ'}\n"
-        f"Nội dung: {raw.text[:MAX_PATCH_TRANSLATION_CHARS]}\n\n"
-        "Quy tắc:\n"
-        "1. Chỉ coi ghi chú vá lỗi, cập nhật nội dung hoặc bảo trì có thay đổi game là thông tin bản vá. "
-        "Không nhầm bài giới thiệu vật phẩm, trang phục, giftcode, thư nhà phát triển hay lịch sự kiện với phiên bản mới.\n"
-        "2. Không tự suy diễn số phiên bản, ngày phát hành hay tính năng không có trong bài viết.\n"
-        "3. Trích xuất và dịch sang tiếng Việt theo đúng JSON schema: version (X.Y hoặc X.Y.Z), "
-        "releaseDate (YYYY-MM-DD), title (ngắn gọn), summary (2-3 câu), highlights (3-4 điểm nổi bật), "
-        "sections ({title, items} dịch rõ nghĩa), sources."
-    )
-
-
 def _normalize_patch(data: dict, raw: RawPatch) -> dict:
-    """Normalize Gemini patch JSON into PatchInfo dict and force authoritative source."""
     release_date = str(data.get("releaseDate") or data.get("release_date") or "").strip()
-    highlights = [item.strip() for item in (data.get("highlights") or []) if isinstance(item, str) and item.strip()]
-    sections = []
-    for sec in data.get("sections") or []:
-        if not isinstance(sec, dict):
-            continue
-        sec_title = str(sec.get("title") or "").strip()
-        items = [it.strip() for it in (sec.get("items") or []) if isinstance(it, str) and it.strip()]
-        if sec_title and items:
-            sections.append({"title": sec_title, "items": items})
-
     title = str(data.get("title") or "").strip()
-    source_title = raw.title.strip() or title or DEFAULT_PATCH_SOURCE_TITLE
     version = VERSION_LABEL.search(raw.title)
-
     return {
         "version": version[1] if version else str(data.get("version") or "").strip(),
         "releaseDate": raw.effective_at or release_date,
         "title": title,
         "summary": str(data.get("summary") or "").strip(),
-        "highlights": highlights,
-        "sections": sections,
-        "sources": [{"title": source_title, "url": raw.url}],
+        "highlights": [i.strip() for i in (data.get("highlights") or []) if isinstance(i, str) and i.strip()],
+        "sections": clean_sections(data.get("sections"), None),
+        "sources": [{"title": raw.title.strip() or title or DEFAULT_PATCH_SOURCE_TITLE, "url": raw.url}],
     }
 
 
+def translate_article(raw: RawPatch, api_key: str, current_version: str) -> dict:
+    """Translate a current-patch article faithfully in chunks via Gemini."""
+    return translate_article_with_caller(raw, api_key, current_version, _call_gemini, _MAX_PATCH_TOKENS)
+
+
 def translate_patch(raw: RawPatch, api_key: str) -> dict:
-    """Translate and normalize a RawPatch into Vietnamese PatchInfo JSON via Gemini."""
-    data = _call_gemini(_build_patch_prompt(raw), api_key, _PATCH_RESPONSE_SCHEMA, _MAX_PATCH_TOKENS, dict)
-    return _normalize_patch(data, raw)
+    """Translate a single RawPatch into legacy Vietnamese PatchInfo JSON via Gemini."""
+    prompt = (
+        "Bạn là biên tập viên theo dõi bản cập nhật Where Winds Meet.\n"
+        f"Thông báo chính thức ({raw.url}) — Tiêu đề: {raw.title.strip() or DEFAULT_PATCH_SOURCE_TITLE}\n"
+        f"Ngày đăng: {raw.published_at or 'chưa rõ'} | Ngày áp dụng: {raw.effective_at or 'chưa rõ'}\n"
+        f"Nội dung: {raw.text[:MAX_PATCH_TRANSLATION_CHARS]}\n\n"
+        "Trích xuất và dịch sang tiếng Việt theo đúng JSON schema."
+    )
+    return _normalize_patch(_call_gemini(prompt, api_key, _PATCH_RESPONSE_SCHEMA, _MAX_PATCH_TOKENS, dict), raw)
 
 
 def extract_codes(text: str, api_key: str) -> list[str]:
@@ -184,8 +159,6 @@ def extract_codes(text: str, api_key: str) -> list[str]:
     items = _call_gemini(prompt, api_key, _CODES_RESPONSE_SCHEMA, _MAX_CODES_TOKENS, list)
     normalized: list[str] = []
     for raw_code in items:
-        if isinstance(raw_code, str):
-            code = raw_code.strip().upper()
-            if _CODE_RE.fullmatch(code) and code not in normalized:
-                normalized.append(code)
+        if isinstance(raw_code, str) and _CODE_RE.fullmatch(code := raw_code.strip().upper()) and code not in normalized:
+            normalized.append(code)
     return normalized

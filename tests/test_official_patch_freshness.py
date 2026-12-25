@@ -43,7 +43,7 @@ def test_steam_accepts_patchnotes_tag_without_title_keyword():
     assert patches[0].url == "https://store.steampowered.com/news/app/3564740/view/999"
 
 
-def test_collect_prefers_newer_steam_patch_over_older_official(monkeypatch):
+def test_collect_includes_all_current_patch_official_entries(monkeypatch):
     news_html = (FIXTURES / "official_news.html").read_text(encoding="utf-8")
     article_html = (FIXTURES / "official_article.html").read_text(encoding="utf-8")
     steam_payload = json.loads((FIXTURES / "steam_news.json").read_text(encoding="utf-8"))
@@ -57,5 +57,5 @@ def test_collect_prefers_newer_steam_patch_over_older_official(monkeypatch):
 
     raw, results = collect()
     assert isinstance(raw, RawPatch)
-    assert raw.url == "https://store.steampowered.com/news/app/3564740/view/1849192144183200"
+    assert raw.url.startswith("https://www.wherewindsmeetgame.com/news/official/")
     assert [(r.tier, r.result) for r in results] == [("html", "ok"), ("steam", "ok")]
