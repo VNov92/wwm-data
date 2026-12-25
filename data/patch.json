@@ -2,65 +2,1805 @@
   "schema_version": 1,
   "health": {
     "status": "ok",
-    "last_attempt_at": "2026-12-24T23:25:26Z",
-    "last_success_at": "2026-12-24T23:25:26Z",
+    "last_attempt_at": "2026-12-25T16:44:03Z",
+    "last_success_at": "2026-12-25T16:44:03Z",
     "sources": [
       {
         "name": "wherewindsmeetgame.com",
         "tier": "html",
         "result": "ok",
-        "message": "4 qualified articles"
+        "message": "9 current-patch articles"
       },
       {
         "name": "store.steampowered.com",
         "tier": "steam",
         "result": "ok",
-        "message": "25 qualified articles"
+        "message": "30 current-patch articles"
       },
       {
         "name": "wherewindsmeetgame.com",
         "tier": "ocr",
         "result": "ok",
-        "message": "https://www.wherewindsmeetgame.com/news/official/1218update.html: 3826 characters"
+        "message": "https://www.wherewindsmeetgame.com/news/official/Jiangnan1225.html: 32088 chars"
+      },
+      {
+        "name": "wherewindsmeetgame.com",
+        "tier": "ocr",
+        "result": "ok",
+        "message": "https://www.wherewindsmeetgame.com/news/official/1218update.html: 3826 chars"
+      },
+      {
+        "name": "wherewindsmeetgame.com",
+        "tier": "ocr",
+        "result": "ok",
+        "message": "https://www.wherewindsmeetgame.com/news/official/BlossomsinBloom.html: 24823 chars"
+      },
+      {
+        "name": "gemini",
+        "tier": "translate",
+        "result": "ok",
+        "message": "jiangnan1225 (overview)"
+      },
+      {
+        "name": "gemini",
+        "tier": "translate",
+        "result": "ok",
+        "message": "blossomsinbloompatchnotes (fixes)"
+      },
+      {
+        "name": "gemini",
+        "tier": "translate",
+        "result": "ok",
+        "message": "1225appearance (appearances)"
+      },
+      {
+        "name": "gemini",
+        "tier": "translate",
+        "result": "ok",
+        "message": "1218update (overview)"
+      },
+      {
+        "name": "gemini",
+        "tier": "translate",
+        "result": "ok",
+        "message": "1218appearance (appearances)"
+      },
+      {
+        "name": "gemini",
+        "tier": "translate",
+        "result": "ok",
+        "message": "1216devletter (dev_letter)"
+      },
+      {
+        "name": "gemini",
+        "tier": "translate",
+        "result": "ok",
+        "message": "blossomsinbloom (overview)"
+      },
+      {
+        "name": "gemini",
+        "tier": "translate",
+        "result": "ok",
+        "message": "1210appearance (appearances)"
+      },
+      {
+        "name": "gemini",
+        "tier": "translate",
+        "result": "ok",
+        "message": "gildedfoliage (gameplay)"
       }
     ]
   },
+  "currentVersion": "2.5",
+  "campaignTitle": "Blossoms in Bloom",
   "patch": {
-    "version": "2.5",
-    "releaseDate": "2026-12-18",
-    "title": "Bản cập nhật Version 2.5: Blossoms in Bloom",
-    "summary": "Where Winds Meet ra mắt phiên bản cập nhật 2.5 với chuỗi sự kiện mừng năm mới Echoes of New Year, mang đến nhiều trang phục mới, vật phẩm độc quyền và tính năng tối ưu hóa kho lưu trữ trên di động. Người chơi có thể tham gia các nhiệm vụ để nhận phần thưởng giá trị và ưu đãi khi mua sắm trong cửa hàng.",
+    "version": "2.5.2",
+    "releaseDate": "2026-12-25",
+    "title": "Bản cập nhật Phiên bản 2.5: Blossoms in Bloom",
+    "summary": "Bản cập nhật lớn phiên bản 2.5.2 ra mắt bản đồ mới Giang Nam cùng thành phố Hàng Châu, đi kèm cốt truyện chính tuyến, nhiệm vụ giang hồ, chiến dịch, kỳ ngộ và nhiều phần thưởng hấp dẫn.",
     "highlights": [
-      "Khởi động sự kiện [Echoes of New Year] với nhiều phần thưởng phong phú và đặc quyền Elite Tribute.",
-      "Ra mắt các trang phục và ngoại trang mới như Set [Galloping Fortune], Hair [Whisper of Spring] và Set [Layered Twilight].",
-      "Cập nhật hiệu ứng kỹ năng Huyền Môn Mystic Skill VFX cùng cơ chế hoàn trả Sound Jade hấp dẫn.",
-      "Tính năng dọn dẹp bộ nhớ di động Mobile Storage Cleanup chính thức ra mắt giúp giải phóng tới 10 GB dung lượng."
+      "Tổng quan Cập nhật Phiên bản 2.5.2 - Ngày 25 tháng 12",
+      "Thông báo Tối ưu hóa và Sửa lỗi Phiên bản 2.5 (25 tháng 12)",
+      "Tổng quan ngoại trang mới phiên bản 2.5 - 25 tháng 12",
+      "Tổng quan Cập nhật Phiên bản 2.5 - 18 tháng 12"
     ],
     "sections": [
       {
-        "title": "Ngoại trang và sự kiện mới",
+        "title": "Thông báo bảo trì",
         "items": [
-          "Sự kiện [Echoes of New Year] diễn ra từ 18/12/2026 đến 25/01/2027 giúp người chơi nhận Tribute EXP và các phần thưởng như Draw Item [Felicitous Melody], coupon giảm giá và Inscription [Guiding Carp].",
-          "Mở khóa Elite Tribute với giá $0.99 để nhận ngay Set [Stalwart Virtue] cùng nhiều phần thưởng cấp độ khác.",
-          "Bộ trang phục mới Set [Galloping Fortune] có giá 2,580 Echo Bead, hỗ trợ tách rời áo/quần và nhuộm màu.",
-          "Tóc mới Hair [Whisper of Spring] có sẵn trong Draw Shop trong vòng 90 ngày với giá 1 Harmonic Core.",
-          "Set [Layered Twilight] mở bán với giá ưu đãi 300 Echo Bead từ ngày 20/12/2026."
+          "Kính gửi lữ khách, Thư viện Đông Phong sẽ tiến hành cập nhật trực tiếp vào ngày 25 tháng 12 năm 2026, từ 15:00 đến 20:00 (UTC+8).",
+          "Bạn có thể tiếp tục đăng nhập và chơi bình thường, mặc dù một số tính năng và chế độ trò chơi có thể tạm thời không khả dụng.",
+          "Xin lưu ý rằng thời gian bảo trì có thể kết thúc sớm hoặc kéo dài tùy thuộc vào tình hình máy chủ. Hãy sắp xếp thời gian chơi cho phù hợp, cảm ơn sự thông cảm và hỗ trợ của bạn!",
+          "Vui lòng kiểm tra ghi chú bản vá mới nhất từ Thư viện Đông Phong bên dưới!"
         ]
       },
       {
-        "title": "Cải tiến kỹ năng và tính năng hệ thống",
+        "title": "Cập nhật lớn - Bản đồ mới: Giang Nam",
         "items": [
-          "Hiệu ứng kỹ năng [Moonlit Bamboo] của [Flute of the Tides] mở bán với giá ưu đãi 2 Sound Jade cho đến ngày 01/02/2027.",
-          "Cập nhật cơ chế phần thưởng khi sở hữu trùng lặp Mystic Skill VFX, tặng kèm [Mystic Skill VFX Discount Voucher].",
-          "Triển khai tính năng Mobile Storage Cleanup giúp người chơi di động giải phóng an toàn đến 10 GB dung lượng lưu trữ."
+          "Yêu cầu tham gia: Đạt cấp 32 và hoàn thành Chương chính tuyến Thanh Hà [Người ấy trở về vì ai] để nhận nhiệm vụ mở đầu Chương chính tuyến Giang Nam [Cảnh cũ ta từng thấy] và bước vào Giang Nam thông qua nhiệm vụ.",
+          "Một khung cảnh nên thơ tại Giang Nam, chúng ta lại hội ngộ khi hoa rơi. Sau bản cập nhật phiên bản vào ngày 25 tháng 12, các lữ khách sẽ xuôi nam đến Ngô Việt, nơi Hàng Châu được lưu niệm đẹp nhất.",
+          "Ngô Việt đứng sừng sững ở phía đông nam với thủ phủ là Hàng Châu. Kể từ khi Vua Ngô Tự Tiền Lưu thiết lập biên giới, trấn áp thủy triều và mở cảng thương mại, nhiều thế hệ thịnh vượng đã biến vùng đất này thành một cõi trù phú.",
+          "Vẻ đẹp của Hàng Châu bắt đầu từ Tây Hồ. Đẹp trong nắng, kỳ diệu trong mưa, làn sương mù mênh mông của nó là sự lãng mạn thuần túy. Những chiếc thuyền sơn trôi theo giai điệu du dương, và tiếng địa phương Ngô nhẹ nhàng thì thầm bên tai.",
+          "Dạo bước dọc theo Cầu Gãy, ngắm nhìn những đỉnh núi xa xôi từ pavilion Đơn Sơn, hoặc thưởng thức những bữa tiệc tinh tế tại Quán rượu Khác... Sức hút vô tận của Tây Hồ đang chờ đón sự đến của bạn.",
+          "Đường thủy đan xen qua Hàng Châu với thuyền bè tấp nập, chở cả thương nhân lẫn du khách. Thành phố sống động với các hoạt động giải trí thú vị: nhâm nhi trà trong các pavilion bên hồ vào ban ngày, thưởng thức các màn biểu diễn và Đèn lồng Ngao Sơn rực rỡ vào ban đêm.",
+          "Hành trình Giang Nam bắt đầu lại từ đầu, nhổ neo từ Hàng Châu. Trong các phiên bản tương lai, những con hẻm nhộn nhịp của thành phố, chợ bến cảng sôi động, các đỉnh núi xếp tầng của Tây Hồ, bờ biển Đông Hải và các tiểu vùng rộng lớn khác sẽ dần hé lộ.",
+          "Nội dung hoàn toàn mới xuyên suốt Chương chính tuyến, Chương bị thất lạc, Chiến dịch và Di sản Giang hồ, cùng với các cuộc gặp gỡ định mệnh và câu chuyện phi thường, đang chờ các lữ khách chứng kiến trong màn mưa mờ ảo bất tận này.",
+          "Bằng cách khám phá Giang Nam, lữ khách có thể nhận được Bộ trang phục: [Sóng gấm], Phụ kiện: [Nhịp điệu mưa], Phụ kiện: [Nhánh bầu hồ lô], Mũ: [Tán hoa sen], Mũ: [Đầu gà], cùng với [Danh hiệu anh hùng], [Đồ trang trí], [Khắc chữ], [Giai điệu vương vấn] và các phần thưởng hào phóng khác!",
+          "Du ngoạn đường thủy: Đường thủy đan chéo Hàng Châu, mang lại niềm vui đi thuyền đa dạng. Từ thuyền giải trí ca múa, sà lan cưới lễ hội, cho đến tàu chở hàng nhộn mũi.",
+          "Lữ khách có thể ngồi nghỉ ở mũi thuyền và lắng nghe người chèo thuyền kể chuyện Hàng Châu, hoặc lấy Giấy phép chèo thuyền để cầm lái vượt sóng. Thậm chí còn có một chiếc thuyền Xích đu nước độc đáo mời bạn đu đưa cao trên những gợn sóng lên mây.",
+          "Giang Nam sương mù: Thời tiết Hàng Châu luôn thay đổi và mưa ở đây là một kỳ quan. Những giọt mưa chảy xuống mái ngói, đèn lồng phản chiếu trên đường đá phiến xanh, và cầu vồng sau cơn mưa thêm một nét kỳ diệu.",
+          "Người dân địa phương thể hiện bản chất thực sự của mình: một số đi dạo chậm rãi dưới chiếc ô giấy dầu, trong khi những người khác ôm lấy tinh thần hoang dã của họ trong trận mưa như trút nước... thể hiện cuộc sống sinh động của Ngô Việt.",
+          "Các hoạt động giải trí Hàng Châu - Nghệ thuật Trà: Người dân Hàng Châu yêu trà, và Nghệ thuật Trà nở rộ khắp thị trấn. Lữ khách có thể tuân theo phong tục địa phương và dùng nước trong làm mực để vẽ nghệ thuật tinh tế lên nước trà.",
+          "Các hoạt động giải trí Hàng Châu - Truyền thuyết đường phố: Được ban phước với kho báu, Hàng Châu là quê hương của các bậc thầy ẩn giấu và truyền thuyết kỳ quặc. Nếu bạn gặp những nhân vật kỳ quặc và hấp dẫn này trên đường phố, hãy ghi lại giai thoại của họ để giải trí tuyệt vời.",
+          "Các hoạt động giải trí Hàng Châu - Giám định đồ cổ: Hoạt động buôn bán đồ sứ của Giang Nam đang bùng nổ, thu hút các thương nhân từ khắp nơi. Kho báu và đồ giả dễ dàng bị trộn lẫn, chờ đợi đôi mắt tinh tường của lữ khách để phân biệt sự thật.",
+          "Các hoạt động giải trí Hàng Châu - Ngắm chim: Kể từ thời Ngũ Đại, tranh chim hoa đã nở rộ. Nằm nép mình bên sông núi, Hàng Châu tự hào có hệ sinh thái phong phú và động vật hoang dã đa dạng. Lữ khách có thể gác lại thanh đao, ngắm nhìn những sinh vật sống động này và ôm lấy vẻ đẹp hoang dã của thiên nhiên.",
+          "Dị vật Giang Nam: Đã thêm các Dị vật: [Khỉ liếm mực], [Kỳ nhông lưng vàng] và [Bọ nghe mưa]. Vùng nước màu mỡ của Giang Nam được ban phước với năng lượng tâm linh. Tất cả hệ thực vật, động vật và sinh vật thủy sinh được nuôi dưỡng ở đây đều biểu hiện tinh thần của riêng chúng theo thời gian. Lữ khách có thể đi theo suối và âm thanh qua núi sông để thu hồi những linh hồn sống động này."
+        ]
+      },
+      {
+        "title": "Chương chính tuyến mới: Giang Nam - Ký ức Giang Nam",
+        "items": [
+          "Yêu cầu tham gia: Đạt cấp 32 và hoàn thành Chương chính tuyến Thanh Hà: [Người ấy trở về vì ai].",
+          "Thông tin chương chính tuyến: Sau bản cập nhật phiên bản vào ngày 25 tháng 12 năm 2026, Phần mở đầu [Cảnh cũ ta từng thấy] của Chương chính tuyến Giang Nam: [Ký ức Giang Nam] sẽ chính thức khả dụng.",
+          "Điều gì nằm ở Giang Nam? Cờ rượu bay phấp phới dọc theo bờ liễu, làm quay đầu những người uống rượu và đánh thức một thành phố hoa; các sảnh mùa xuân mở ra bên hồ, chào đón chủ nhân mới của họ khi một vở kịch lớn đang chờ đợi.",
+          "Chuông reo trong đêm mưa với tiếng thở dài u sầu, và giang hồ một lần nữa gặp lại những mối hận cũ.",
+          "Hoàn thành phần mở đầu [Cảnh cũ ta từng thấy] để nhận Phụ kiện: [Ân huệ mùa xuân] và các phần thưởng hào phóng khác."
+        ]
+      },
+      {
+        "title": "Di sản Giang hồ mới: Giang Nam - Một nhành xuân",
+        "items": [
+          "Yêu cầu tham gia: Vào [Nhật ký] Giang Nam để xem chi tiết Di sản Giang hồ.",
+          "Tổng quan: Liễu như sương, phong cảnh như bình phong, đây là Giang Nam. Tiếng cười từ những con thuyền qua lại, thơ ca được chia sẻ với rượu, đây cũng là Giang Nam. Nếu bạn vẫn hỏi Giang Nam chứa gì, chúng tôi chỉ có thể đưa bạn đi xem: dưới bầu trời và mây trời, Lãnh chúa Yushan mỉm cười cô độc, tặng bạn một thành phố mùa xuân.",
+          "Hoàn thành Di sản Giang hồ này để nhận [Giai điệu vương vấn], [Truyện y dược], [Ngọc vang] và các phần thưởng khác."
+        ]
+      },
+      {
+        "title": "Chiến dịch mới: Giang Nam - Máu và lụa",
+        "items": [
+          "Giới thiệu: Những ngọn núi ở trung tâm Chiết Giang từ lâu đã ngập tràn những câu chuyện kỳ lạ, từ những vị thần được thoáng thấy trên núi Thiên Đài cho đến Phòng Đá nơi một ván cờ duy nhất trải qua các thế hệ.",
+          "Hai mươi năm trước, một bí ẩn kỳ lạ khác đã bén rễ ở những ngọn đồi của Hàng Châu. Và ở đây, qua Chen Zixi, câu chuyện được mở ra.",
+          "Giữa những cành cây rậm rạp và dây leo dày đặc, những bí mật kỳ lạ ẩn giấu ở đâu? Trong các vườn dâu, trên khung tằm, trong thung lũng hẻo lánh và bên Tây Hồ. Bước vào những ngọn núi mùa xuân này và xua tan bóng tối.",
+          "Giai đoạn này cung cấp các chế độ [Hướng dẫn] và [Khám phá], cho phép lữ khách khám phá theo tốc độ của riêng họ.",
+          "Lữ khách chơi lại [Chiến dịch: Máu và lụa] có cơ hội nhận được Khắc chữ: [Nước Thương Lang], hoặc đổi lấy nó thông qua [Cửa hàng theo mùa]."
+        ]
+      },
+      {
+        "title": "Nhiệm vụ phụ Giang Nam - Một vụ án kỳ lạ nhất",
+        "items": [
+          "Yêu cầu tham gia: Hoàn thành Phần mở đầu Chương chính tuyến Giang Nam: [Cảnh cũ ta từng thấy].",
+          "Giới thiệu: Chen Shen, thiếu gia của Vernal Hall, sử dụng [Kim Quan Âm] để chống lại chính số phận. Ai có thể yêu cầu buổi gặp mặt bí mật của anh ta? Một căn bệnh kỳ lạ, một thư viện và một cậu bé sách.",
+          "Sau bản cập nhật phiên bản, lữ khách có thể đến [Hàng Châu] ở Giang Nam và lục soát dinh thự của Lãnh chúa Yushan để khám phá một bí mật ẩn giấu. Các hành động và lựa chọn khác nhau trong nhiệm vụ phụ này có thể dẫn đến các kếtف kết thúc và sự mặc khải khác nhau.",
+          "Hoàn thành các nhiệm vụ tương ứng để nhận Khuyên tai: [Bạch quả dát vàng], [Ngọc vang] và các phần thưởng hào phóng khác."
+        ]
+      },
+      {
+        "title": "Nhiệm vụ phụ Giang Nam - Dưới cùng một vầng trăng",
+        "items": [
+          "Yêu cầu tham gia: Hoàn thành Phần mở đầu Chương chính tuyến Giang Nam: [Cảnh cũ ta từng thấy].",
+          "Giới thiệu: Một tâm hồn tương tư tìm kiếm một hương vị làm rung động trái tim cho cuộc đoàn tụ được ấp ủ từ nhiều thập kỷ.",
+          "Nhiệm vụ phụ này đan xen ba câu chuyện: [Trái tim thắt nút], [Lời yêu thương] và [Yến tiệc Tiền Đường]. Sau bản cập nhật phiên bản, lữ khách có thể đến đầu cầu tại Ngõ Gió Xuân ở [Hangzhou], Giang Nam, để thưởng thức hương vị đích thực của thành phố lâu đời này."
+        ]
+      },
+      {
+        "title": "Trùm Thế Giới Mới",
+        "items": [
+          "Trần Tử Xi: Yêu cầu tham gia là mở khóa khu vực [Hàng Châu] và tiến đến [Phủ Trần] để tham gia chiến trận khi chuỗi nhiệm vụ diễn ra.",
+          "Thông tin Trùm: Nổi danh khắp Giang Nam với võ công nhanh như én lượn xuyên rặng liễu và nhẹ tựa mây bay trên đỉnh Vu Sơn, Lãnh chúa Yushan nắm giữ huyền thoại bất bại, khiến thực lực thực sự vẫn là một ẩn số.",
+          "Trùm Thế Giới này được ghi chép trong [Nhật Ký], lần đầu đánh bại mang lại phần thưởng phong phú gồm Vật phẩm trang trí [Dấu Vết Hạc], [Tin Đồn Thuốc] ×3, [Ghi Chép Đạo Tâm: Rương Tùy Chỉnh] ×5, và [Ngọc Vang] ×20.",
+          "Lãng khách cũng có thể đến giao diện [Thử Thách] để thực hiện các thử thách [Lò Rèn Kiếm] khác nhau nhằm nhận Avatar Nhân vật [Trần Tử Xi], Huy hiệu [Lộc Xuân], [Ngọc Vang] và các phần thưởng hào phóng khác."
+        ]
+      },
+      {
+        "title": "Tiền Đồn Mới",
+        "items": [
+          "Bến Hoành Giang (Giới thiệu): Nơi đây là lãnh địa của bạo chúa Bắc Sơn Quý, kẻ treo cờ đen dọc kênh đào và từ chối cho tàu buôn không đóng phí qua lại, nhưng lại có điểm yếu chí mạng là cơn khát rượu vô độ.",
+          "Khi say xỉn, bản tính của hắn đảo lộn hoàn toàn, dẫn đến những hành động ngớ ngẩn và say xỉn, cho phép lãng khách chuốc rượu mạnh để nhìn thấy một bộ mặt hoàn toàn khác."
+        ]
+      },
+      {
+        "title": "Thần Kỹ Mới Khả Dụng",
+        "items": [
+          "Đăng Đèn Trôi (Cách nhận): Có một Đèn Trời chưa thắp sáng gần sân khấu tại Vượt Sân; manh mối để lĩnh hội thần kỹ có thể ở gần đó.",
+          "Chi tiết kỹ năng: Xuất thân từ Thục, thợ thủ công Hàng Châu Văn Nhân thừa kế nghề thủ công cổ xưa từ Gia Cát Lượng, người đầu tiên phát minh ra Đèn Trời để ra hiệu chiến tranh, nay biến tấu thành một môn võ công vừa chết chóc vừa kỳ diệu.",
+          "Mô tả kỹ năng: Thả nhiều Đèn Trời tự động theo dõi mục tiêu, sau đó nở thành pháo hoa và bắn mũi tên pháo hoa, hoặc chạm lần nữa khi đang bay để bắn tên định hướng phát nổ gây sát thương diện rộng và choáng nặng.",
+          "Hiển thị ngoài chiến đấu: Vô số đèn mang theo điều ước bay lên trời dưới vầng trăng vĩnh cửu, thả nhiều Đèn Trời ngay phía trước bạn ở các khu vực mở."
+        ]
+      },
+      {
+        "title": "Sảnh Thầm Lặng Ra Mắt Đầy Đủ",
+        "items": [
+          "Giới thiệu: [Sảnh Thầm Lặng] sẽ ra mắt đầy đủ cho tất cả lãng khách trên toàn cõi, cho phép bật trò chuyện thoại ở bất cứ đâu trong Giang Hồ để tìm bạn đồng hành.",
+          "Cung cấp bốn máy chủ thoại: Châu Á, Đông Nam Á, Châu Âu và Châu Mỹ; phòng trên thuyền và Bang hội sẽ được cấu hình tự động dựa trên khu vực tương ứng mà không cần chọn thủ công."
+        ]
+      },
+      {
+        "title": "Thư Chúc Mừng Sinh Nhật",
+        "items": [
+          "Thời gian khả dụng: 01/01/2027, 00:00:00.",
+          "Mô tả tính năng: Lãng khách sẽ nhận được quà kỷ niệm hoàn toàn mới vào ngày sinh nhật chứa Danh hiệu Anh hùng: [Ngôi Sao Của Ngày] và vật phẩm [Quà Sinh Nhật].",
+          "Khi đến gần người mừng sinh nhật mang danh hiệu [Ngôi Sao Của Ngày], lãng khách có thể chạm [Gửi Chúc Mừng Sinh Nhật] để gửi lời chúc hiển thị ở kênh chat [Xung Quanh] và bình luận chạy chữ."
+        ]
+      },
+      {
+        "title": "Cập Nhật Lối Chơi - Chậu Báu",
+        "items": [
+          "Thời gian khả dụng: Sau khi cập nhật phiên bản vào ngày 25/12/2026.",
+          "Yêu cầu tham gia: Đạt Cấp 32 và hoàn thành nhiệm vụ Di Sản Giang Hồ [Bóng Hình Nở Hoa] tại [Khai Phong - Bóng Nhung] để mở khóa.",
+          "Giới thiệu: Mỗi thứ Hai lúc 05:00:00, một loạt nhiệm vụ mới sẽ làm mới trong giao diện [Đổi]; tích lũy 20.000 Cá Ngọc trong tuần và hoàn thành mục tiêu nhiệm vụ để tiến hành đổi lấy [Hạt Báu] bằng cách tốn Thể Lực.",
+          "Mô tả phần thưởng: Trong [Chậu Báu - Săn Kho Báu], bạn có thể gửi [Hạt Báu] vào [Chậu Báu] để nhận phần thưởng ngẫu nhiên và tiến độ ngẫu nhiên, đạt mốc mở khóa phần thưởng hiếm [Giai Điệu Vấn Vương] và phần thưởng lớn [Lõi Hòa Âm]."
+        ]
+      },
+      {
+        "title": "Điều Chỉnh Phần Thưởng Thẻ Tháng",
+        "items": [
+          "Sau bản cập nhật phiên bản ngày 25/12/2026, [Đồng] cấp khi mua Thẻ Tháng sẽ được điều chỉnh thành [Hạt Báu].",
+          "Lầu Đông Phong sẽ phát hành số lượng [Hạt Báu] tương ứng làm bồi thường dựa trên các lần mua Thẻ Tháng trước đó."
+        ]
+      },
+      {
+        "title": "Tùy Chỉnh Thể Hình",
+        "items": [
+          "Thời gian cập nhật: Sau bản cập nhật phiên bản ngày 25/12/2026.",
+          "Chi tiết tính năng: Hệ thống Thể Hình giới thiệu Biểu Đồ Thể Hình với bốn phong cách khác nhau giúp lãng khách dễ dàng xem trước hiệu ứng và áp dụng thể hình ưa thích.",
+          "Điêu khắc đa chiều: Ngoài các mẫu có sẵn, các tùy chọn tùy chỉnh rộng rãi có sẵn trên bốn danh mục: [Khung], [Cơ bắp], [Da] và [Dấu vết]."
+        ]
+      },
+      {
+        "title": "Tiến Trình Thể Chất Động",
+        "items": [
+          "Rèn luyện thân thể và tôi luyện xương cốt để đạt đến những tầm cao mới, trải nghiệm tiến trình thể chất động hoàn toàn mới sẽ có sẵn sau bản cập nhật phiên bản vào ngày 25 tháng 12 năm 2026.",
+          "Yêu cầu mở khóa: Hoàn thành nhiệm vụ hướng dẫn [Cõi Vô Tận] để mở khóa tính năng luyện tập.",
+          "Tổng quan lối chơi - Biến đổi động: Xoay quanh hai chiều kích cốt lõi là [Khung Xương] và [Cơ Bắp], các thói quen hàng ngày và thử thách của bạn khắp giang hồ (như ngâm bồn thuốc) sẽ mang lại những thay đổi hữu hình cho thể chất của bạn. Theo thời gian, bạn sẽ dần tiến hóa theo bốn phong cách riêng biệt: [Vạm Vỡ], [Đường Nét], [Thon Gầy] và [Mảnh Mai].",
+          "Cài đặt sẵn độc lập: Trải nghiệm không lo âu. Khi vào tính năng này lần đầu tiên, bạn phải chọn một [Thể Chất Ban Đầu] (Sau khi xác nhận, chỉ số Thể Chất của bạn chỉ có thể thay đổi thông qua chế độ ăn uống, Tắm Thảo Dược, tập thể dục và các hoạt động Thể Chất khác).",
+          "Những thay đổi động từ lối chơi này sẽ không ảnh hưởng đến các cài đặt sẵn Ngoại Hình ban đầu của bạn. Một nút chuyển đổi độc lập, [Bật Thay Đổi Ngoại Hình Thể Chất], cũng được cung cấp (TẮT theo mặc định; khi bật, nó phản ánh tiến trình thể chất của bạn trong thời gian thực).",
+          "Thấu Ngộ Tôi Luyện Cơ Thể: Vượt qua giới hạn võ thuật. Mọi thay đổi chỉ số đối với thể chất của bạn sẽ tích lũy [Điểm Tôi Luyện Cơ Thể].",
+          "Đạt được các mốc cụ thể sẽ thưởng cho các Huy Hiệu độc quyền và [Danh Hiệu Anh Hùng]. Hơn nữa, [Thấu Ngộ Tôi Luyện Cơ Thể] sẽ được mở khóa sau bản cập nhật phiên bản vào ngày 14 tháng 1, cấp các Kỹ Năng Mật Thể Chất hoàn toàn mới cũng như các nhánh chiêu thức bổ sung cho một số Kỹ Năng Mật Võ Thuật được chọn."
+        ]
+      },
+      {
+        "title": "Đá Biên Giới Di Động",
+        "items": [
+          "Thời gian cập nhật: Sau bản cập nhật phiên bản vào ngày 25 tháng 12 năm 2026.",
+          "Chi tiết tính năng: Phiêu bạt tự do và du hành vượt giới hạn. Chúng tôi vô cùng biết ơn vì có bạn đồng hành, chia sẻ những vùng đất rộng lớn và cuộc sống sôi động của giang hồ.",
+          "Sau bản cập nhật phiên bản, những người phiêu bạt đạt Cấp 3 và hoàn thành Chương Chính Thanh Khê [Miếu Hoang] có thể đăng nhập để nhận vật phẩm: [Đá Tay Áo] qua thư.",
+          "Người phiêu bạt có thể đặt [Đá Tay Áo] bất cứ đâu trong thế giới mở như một hòn đá biên giới di động độc quyền, cho phép dịch chuyển tức thời đến vị trí của nó mọi lúc, mọi nơi.",
+          "Mỗi lần đặt [Đá Tay Áo] sẽ hoạt động trong 14 ngày và có thể được tái sử dụng để di chuyển vị trí và làm mới thời gian duy trì của nó."
+        ]
+      },
+      {
+        "title": "Sự Kiện Mới - Trò Chơi Số Phận",
+        "items": [
+          "Thời gian sự kiện: Sau bản cập nhật phiên bản ngày 25 tháng 12 năm 2026 đến ngày 29 tháng 1 năm 2027, 04:59:59.",
+          "Yêu cầu tham gia: Đạt Cấp 10, hoàn thành Chương Chính Thanh Khê [Một Đôi Cánh Khác], và hoàn thành nhiệm vụ hướng dẫn [Bí Mật Trên Bàn Cờ].",
+          "Giới thiệu: Một tập hồ sơ bám đầy bụi, được bao phủ bởi màn sương bí ẩn. Để giải quyết một vụ án chưa được giải quyết từ quá khứ, các đệ tử của Hội Mực Sâu bước lên bàn cờ, đọ trí tuệ và mở ra từng bí mật một.",
+          "Người phiêu bạt có thể vào [Trò Chơi Số Phận] qua màn hình [Sự Kiện], đến [Quán Trọ Mây Sinh], đảm nhận một Vai Trò, và khám phá sự thật đằng sau vụ án trong quá khứ.",
+          "Ba Phe Phái: Người chơi được chia thành ba phe: [Triều Đình], [Sát Thủ], và [Người Phiêu Bạt]. Triều Đình phải hợp tác để hoàn thành các nhiệm vụ điều tra hoặc xác định tất cả Sát Thủ; Sát Thủ có thể sử dụng các lối đi bí mật để di chuyển mà không bị phát hiện, kích hoạt phá hoại và loại bỏ đối thủ; Người phiêu bạt chiến đấu cho chính mình và giành chiến thắng đơn độc khi đạt được các mục tiêu duy nhất của họ.",
+          "Đa dạng Vai Trò: Hơn 20 vai trò độc lập tụ họp tại quán trọ, mỗi vai trò có các kỹ năng riêng biệt. Cân bằng giữa sự kiềm chế và hợp tác phụ thuộc vào một suy nghĩ.",
+          "Di chuyển & Khám phá: Tận dụng các cơ chế như Giác Quan Gió, Bước Chân Mây và lối đi bí mật trong các trận đấu.",
+          "Cuộc Họp & Thảo Luận: Phát hiện nạn nhân hoặc đánh trống ở sảnh chính sẽ triệu tập một Cuộc Họp, nơi tất cả người chơi tranh luận và bỏ phiếu để xác định sự thật từ điều giả dối và lưu đày các nghi phạm.",
+          "Chi tiết chế độ: [Trò Chơi Số Phận] có các trận đấu 8 người, trận đấu 13 người, và Phòng Tùy Chỉnh hỗ trợ 5-15 người.",
+          "Mô tả phần thưởng: Tham gia các trận đấu [Trò Chơi Số Phận] sẽ tích lũy [Điểm Trò Chơi Số Phận]. Đạt được các mốc tương ứng không chỉ mở khóa chế độ trận đấu 13 người và 6 vai trò nâng cao gồm [Kẻ Thanh Lọc], [Bộ Thừa], [Thợ Săn], [Gián Điệp], [Môi Giới], và [Kẻ Thìn Thầm], mà còn cấp các phần thưởng hào phóng như [Giai Điệu Vấn Vương] ×2, [Giai Điệu Cộng Hưởng] ×2, [Ngọc Vang Vẳng], [Ghi Chép Con ĐƯờng Nội Tại: Rương], và [Ngọc Dao Động]."
+        ]
+      },
+      {
+        "title": "Sự Kiện Mới - Huyền Thoại Vang Xa: Giai Đoạn Mới",
+        "items": [
+          "Thời gian sự kiện: Sau bản cập nhật phiên bản ngày 25 tháng 12 năm 2026 đến ngày 29 tháng 1 năm 2027, 04:59:59.",
+          "Yêu cầu tham gia: Đạt Cấp 10 và hoàn thành Chương Chính Thanh Khê [Một Đôi Cánh Khác].",
+          "Mô tả sự kiện: Từ bốn phương hải đảo, chúng ta ca tụng và hát vang; khi trăm cánh tay vang dội, truyền thuyết của bạn ngân lên!",
+          "Giai đoạn chính thức của [Huyền Thoại Vang Xa] đã bắt đầu! Tham gia sự kiện để kiếm [Hòa Âm Võ Thuật], ghi lại âm thanh va chạm vũ khí của các trùm đã chiến đấu với những người phiêu bạt khắp thế giới.",
+          "Kiếm [Hòa Âm Võ Thuật] sẽ tự động đóng góp sự hòa âm vào [Bản Nhạc Cộng Hưởng] toàn cầu và thúc đẩy giai đoạn của nó. Khi [Bản Nhạc Cộng Hưởng] đạt đến các mốc được chỉ định, một bất ngờ đặc biệt sẽ được hé lộ cho tất cả những người phiêu bạt!",
+          "Hơn nữa, [Thư Vang Vọng] sẽ được mở khóa sau bản cập nhật. Đọc thư, lắng nghe giọng nói của những người quen cũ, và nhận phần thưởng tương ứng.",
+          "[Hòa Âm Võ Thuật] có thể được đổi lấy phần thưởng tại [Góc Hợp Xướng].",
+          "Hàng mới về ở [Góc Hợp Xướng] Giai Đoạn 2: Phụ Kiện Động: [Vượn Rừng], Khung Huy Hiệu: [Biển Đèn Lồng], Khuyên Tai: [Ánh Nhìn Hoàng Hôn], Tư Thế: [Chia Sẻ Giờ Khắc Này], Chữ Khắc: [Vang Dội Cõi Giới], Chữ Khắc Động: [Cộng Hưởng Vàng], Biểu Cảm: [Tia Lửa Đầu Ngón Tay], [Giai Điệu Vấn Vương], và nhiều phần thưởng khác."
+        ]
+      },
+      {
+        "title": "Sự Kiện Mới - Vượt Giới Hạn",
+        "items": [
+          "Thời gian sự kiện: Sau bản cập nhật phiên bản ngày 25 tháng 12 năm 2026 đến ngày 29 tháng 1 năm 2027, 04:59:59.",
+          "Yêu cầu tham gia: Đạt Cấp 10 và hoàn thành Chương Chính Thanh Khê [Một Đôi Cánh Khác].",
+          "Mô tả sự kiện: Phá vỡ mọi giới hạn và định nghĩa lại sự tự do của bạn! Tham gia ba chế độ [Tạo Hình Cơ Thể], [Luyện Tập Võ Thuật], và [Trò Chơi Tâm Trí] để kiếm [Lá Mây Xanh].",
+          "Sau đó, bạn có thể đổi chúng tại [Chợ Vô Tận] để lấy Bộ Trang Phục hoàn toàn mới [Bước Chân Mùa Xuân], Ngoại Hình tinh xảo [Gió Trăng Mờ], [Hoa Nở Chuông Ngân], và [Giấc Mộng Hoàng Gia], cũng như [Giai Điệu Vấn Vương], [Giai Điệu Cộng Hưởng], [Hòn Đá Giai Điệu Tối Cao], [Ghi Chép Con Đường Nội Tại: Rương Tùy Chỉnh], và các phần thưởng phong phú khác."
+        ]
+      },
+      {
+        "title": "Sự Kiện Mới - Quà Tặng Của Dư Sơn",
+        "items": [
+          "Thời gian sự kiện: Chương Chính Thanh Khê - Sau bản cập nhật phiên bản ngày 25 tháng 12 năm 2026 đến ngày 13 tháng 1 năm 2027, 04:59:59.",
+          "Yêu cầu tham gia: Đạt Cấp 10 và hoàn thành Chương Chính Thanh Khê: [Một Đôi Cánh Khác].",
+          "Mô tả sự kiện: May mắn gần đây đã ghé thăm trang viên của Dư Sơn, Trần Tử Hi. Tin rằng niềm vui sẽ ngọt ngào hơn khi được sẻ chia, ông đã thắp sáng Hàng Châu bằng những màn pháo hoa lớn và rải những đồng tiền mừng, mời toàn thể thành phố tham gia vào lễ hội.",
+          "Hoàn thành sự kiện để kiếm các phần thưởng hào phóng, bao gồm [Giai Điệu Vấn Vương], [Giai Điệu Cộng Hưởng], và [Ngọc Vang Vẳng]!"
+        ]
+      },
+      {
+        "title": "Sự Kiện Mới - Thủy Triều Tiền Đường",
+        "items": [
+          "Thời gian sự kiện: Sau bản cập nhật phiên bản vào ngày 25 tháng 12 năm 2026. Mở khóa khu vực [Giang Nam].",
+          "Yêu cầu tham gia: Hướng mắt về phương nam khi những người bạn cũ dõi theo, giữa sự lãng mạn của Tiền Đường và những rặng liễu Tây Hồ. Vượt sông, sao không cùng nhau phiêu bạt và hồi tưởng lại tiếng vang của những con thủy triều cũ?",
+          "Tham gia sự kiện để nhận Vật Trang Trí: [Vạn Dặm Trong Tấc Đất], [Giai Điệu Cộng Hưởng], và các phần thưởng phong phú khác."
+        ]
+      },
+      {
+        "title": "Lịch Trình Bảo Trì Trực Tiếp",
+        "items": [
+          "Sau 15:01:00, bảo trì trực tiếp sẽ bắt đầu. Hầu hết các tính năng và chế độ sẽ vẫn khả dụng, nhưng một số sẽ tạm thời không khả dụng và được khôi phục dần dần khi quá trình bảo trì tiến triển.",
+          "Những tính năng này bao gồm, nhưng không giới hạn ở: Hồ sơ; trò chuyện riêng tư và nhóm; thêm và xóa bạn bè; gửi và nhận quà; kiếm Điểm Thân Mật; xem chi tiết tác phẩm trong Thư Viện."
+        ]
+      },
+      {
+        "title": "Sự kiện Vang vọng Năm mới",
+        "items": [
+          "Thời gian sự kiện: Sau khi cập nhật phiên bản vào ngày 25 tháng 12 năm 2026 đến 05:00:00 ngày 25 tháng 1 năm 2027",
+          "Lữ khách có thể sử dụng [Felicitous Melody] trong sự kiện giới hạn thời gian [Echoes of New Year] để quay nhận cơ hội trúng các phần thưởng quý giá",
+          "Phần thưởng bao gồm bộ ngoại trang giới hạn: [Dragon's Vigil], Mũ: [Frost Soul], Phụ kiện: [Vermilion Night], Phụ kiện: [Crimson Ward], Phụ kiện: [Blooming Fawn], Phụ kiện: [Sunswept Finery] và nhiều vật phẩm khác",
+          "Việc quay thưởng cũng mang lại cơ hội nhận [Springtide Bell], có thể đổi tại [Echo Shop] lấy các phần thưởng phong phú như Bộ ngoại trang giới hạn: [Dragon's Vigil], Bộ ngoại trang giới hạn: [Spring's Harbinger], Tóc giới hạn: [Rosy Mist] và nhiều hơn nữa",
+          "[Felicitous Melody] sẽ được thu hồi và chuyển đổi thành [Lingering Melody] sau khi sự kiện kết thúc và không thể sử dụng được nữa; [Springtide Bell] cũng sẽ hết hạn và được chuyển đổi thành [Echo Jade] theo tỷ lệ cố định",
+          "Ngoài ra, việc tham gia sự kiện [Echoes of New Year] sẽ trao tặng [Felicitous Melody]"
+        ]
+      },
+      {
+        "title": "Thú cưỡi Giới hạn: Radiant Dawnstrider",
+        "items": [
+          "Thời gian mở bán: Sau khi cập nhật phiên bản vào ngày 25 tháng 12 năm 2026",
+          "Ghé thăm [Draw Shop] để đổi 2 [Harmonic Core] lấy thú cưỡi mới: [Radiant Dawnstrider]",
+          "Thú cưỡi này khả dụng trong thời gian giới hạn 360 ngày, hỗ trợ cưỡi hai người và có các kỹ năng thú cưỡi khác nhau",
+          "Bao gồm Biểu cảm: [Blessed Boughs] triệu hồi thần hươu bước trên hoa sen, [Cloud Stride] bước trên hoa sen để nhảy vọt qua khoảng cách, [Wind Stride] nhảy khi đang cưỡi và nhảy lần nữa giữa không trung, [Harmonic Echo] lập tức lên ngựa khi gọi thú cưỡi, và [Wave Stride] tự do đi trên mặt nước khi cưỡi",
+          "Lưu ý: [Harmonic Echo] và [Wave Stride] độc quyền cho thú cưỡi quay thưởng, các bản cập nhật tương lai sẽ giới thiệu các kỹ năng tương đương cho [Ghoststride], [Deer-parture] và [Veridian Envoy]"
+        ]
+      },
+      {
+        "title": "Đạo cụ Cảnh quan và Hiệu ứng Hình ảnh Mới",
+        "items": [
+          "Thú cưỡi [Radiant Dawnstrider] có [Scenario Set] độc quyền bao gồm Trang trí Đạo cụ, Phông nền Đạo cụ, Trưng bày Thú cưỡi và Gói Cảnh quan",
+          "Hiệu ứng kỹ năng mới Soaring Plumage: Azure: Ghé thăm [Draw Shop] để đổi 1 [Harmonic Core] lấy hiệu ứng kỹ năng [Nameless Sword]: [Soaring Plumage: Azure]",
+          "Khi mở khóa quyền lợi [Upcycle], bạn cũng có thể tiêu thụ 2 [Sound Jade] để nâng cấp hiệu ứng kỹ năng [Swords of One] thành [Soaring Plumage: Azure]",
+          "Phát hành chính thức Hiệu ứng Kỹ năng Thế hệ II, tự động phân phối các tư thế cảnh quan cho những ai đã sở hữu hiệu ứng tương ứng sau khi cập nhật"
+        ]
+      },
+      {
+        "title": "Vũ khí và Gói Ngoại trang Mới",
+        "items": [
+          "Thời gian mở bán Ngoại trang Vũ khí Tipsy Solace và Frost Falcon: Từ sau cập nhật 25 tháng 12 năm 2026 đến 04:59:59 ngày 22 tháng 2 năm 2027",
+          "Ghé thăm [Draw - Echo Shop] để đổi ngoại trang Song Đao [Duskgem: Tipsy Solace] và Găng tay [Duskgem: Frost Falcon] với giá giảm giới hạn 2 [Sound Jade] mỗi món (Giá gốc: 3 [Sound Jade])",
+          "Thú cưỡi Rái cá lượn (Gliding Otter) mở bán ngày 25 tháng 12 năm 2026 với giá 680 [Echo Bead], đi kèm lối chơi tương tác đặc biệt [Splash & Pounce!]",
+          "Gói ngoại trang [Twin Swallows] mở bán với giá 300 [Echo Bead], bao gồm Phụ kiện: [Through Branches] và Phụ kiện: [Willow Mist]",
+          "Ưu đãi giới hạn hiệu ứng [Silken Jadebreak] cho kỹ năng Thần công [Talon Strike] với giá 60 [Echo Bead] đến hết 04:59:59 ngày 25 tháng 1 năm 2027"
+        ]
+      },
+      {
+        "title": "Điều Chỉnh Giá Cả và Cải Tiến Bộ Nhớ",
+        "items": [
+          "về lại mức giá gốc là 300 [Echo Bead].",
+          "Tính năng Dọn Dẹp Bộ Nhớ Di Động Hiện Đã Ra Mắt!",
+          "WHERE WINDS MEET",
+          "Bắt đầu",
+          "1.15.8.65321",
+          "Giải phóng an toàn tới khoảng ~10 GB dung lượng lưu trữ!"
         ]
       }
     ],
     "sources": [
       {
-        "title": "[Blossoms in Bloom] Version 2.5 Update Overview - December 18",
-        "url": "https://www.wherewindsmeetgame.com/news/official/1218update.html"
+        "title": "[Blossoms in Bloom] Version 2.5.2 Update Overview - December 25",
+        "url": "https://www.wherewindsmeetgame.com/news/official/Jiangnan1225.html"
+      },
+      {
+        "title": "Version 2.5 Optimization and Fixes Announcement (December 25)",
+        "url": "https://www.wherewindsmeetgame.com/news/official/BlossomsinBloomPatchNotes.html"
+      },
+      {
+        "title": "Version 2.5 New Appearances Overview - December 25",
+        "url": "https://www.wherewindsmeetgame.com/news/official/1225appearance.html"
       }
     ]
-  }
+  },
+  "articles": [
+    {
+      "id": "jiangnan1225",
+      "category": "overview",
+      "version": "2.5.2",
+      "publishedDate": "2026-12-25",
+      "effectiveDate": "2026-12-25",
+      "originalTitle": "[Blossoms in Bloom] Version 2.5.2 Update Overview - December 25",
+      "coverImage": "https://r.res.easebar.com/pic/20261224/b549f413-2314-49c2-b1de-896419ce23da.png",
+      "images": [
+        "https://r.res.easebar.com/pic/20261224/8ae79a96-7bf4-43cd-b711-7d74c9029671.png",
+        "https://r.res.easebar.com/pic/20261224/a8490436-57c9-429a-b523-546600f33403.png",
+        "https://r.res.easebar.com/pic/20261224/a4505e44-22cc-4e4e-af25-a659edbf2185.png",
+        "https://r.res.easebar.com/pic/20261208/55e41ff6-2c20-4019-8214-2c29c43f7d22.jpg"
+      ],
+      "source": {
+        "title": "[Blossoms in Bloom] Version 2.5.2 Update Overview - December 25",
+        "url": "https://www.wherewindsmeetgame.com/news/official/Jiangnan1225.html"
+      },
+      "contentHash": "faef46bcbb799f19",
+      "title": "Tổng quan Cập nhật Phiên bản 2.5.2 - Ngày 25 tháng 12",
+      "summary": "Bản cập nhật lớn phiên bản 2.5.2 ra mắt bản đồ mới Giang Nam cùng thành phố Hàng Châu, đi kèm cốt truyện chính tuyến, nhiệm vụ giang hồ, chiến dịch, kỳ ngộ và nhiều phần thưởng hấp dẫn.",
+      "sections": [
+        {
+          "title": "Thông báo bảo trì",
+          "items": [
+            "Kính gửi lữ khách, Thư viện Đông Phong sẽ tiến hành cập nhật trực tiếp vào ngày 25 tháng 12 năm 2026, từ 15:00 đến 20:00 (UTC+8).",
+            "Bạn có thể tiếp tục đăng nhập và chơi bình thường, mặc dù một số tính năng và chế độ trò chơi có thể tạm thời không khả dụng.",
+            "Xin lưu ý rằng thời gian bảo trì có thể kết thúc sớm hoặc kéo dài tùy thuộc vào tình hình máy chủ. Hãy sắp xếp thời gian chơi cho phù hợp, cảm ơn sự thông cảm và hỗ trợ của bạn!",
+            "Vui lòng kiểm tra ghi chú bản vá mới nhất từ Thư viện Đông Phong bên dưới!"
+          ]
+        },
+        {
+          "title": "Cập nhật lớn - Bản đồ mới: Giang Nam",
+          "items": [
+            "Yêu cầu tham gia: Đạt cấp 32 và hoàn thành Chương chính tuyến Thanh Hà [Người ấy trở về vì ai] để nhận nhiệm vụ mở đầu Chương chính tuyến Giang Nam [Cảnh cũ ta từng thấy] và bước vào Giang Nam thông qua nhiệm vụ.",
+            "Một khung cảnh nên thơ tại Giang Nam, chúng ta lại hội ngộ khi hoa rơi. Sau bản cập nhật phiên bản vào ngày 25 tháng 12, các lữ khách sẽ xuôi nam đến Ngô Việt, nơi Hàng Châu được lưu niệm đẹp nhất.",
+            "Ngô Việt đứng sừng sững ở phía đông nam với thủ phủ là Hàng Châu. Kể từ khi Vua Ngô Tự Tiền Lưu thiết lập biên giới, trấn áp thủy triều và mở cảng thương mại, nhiều thế hệ thịnh vượng đã biến vùng đất này thành một cõi trù phú.",
+            "Vẻ đẹp của Hàng Châu bắt đầu từ Tây Hồ. Đẹp trong nắng, kỳ diệu trong mưa, làn sương mù mênh mông của nó là sự lãng mạn thuần túy. Những chiếc thuyền sơn trôi theo giai điệu du dương, và tiếng địa phương Ngô nhẹ nhàng thì thầm bên tai.",
+            "Dạo bước dọc theo Cầu Gãy, ngắm nhìn những đỉnh núi xa xôi từ pavilion Đơn Sơn, hoặc thưởng thức những bữa tiệc tinh tế tại Quán rượu Khác... Sức hút vô tận của Tây Hồ đang chờ đón sự đến của bạn.",
+            "Đường thủy đan xen qua Hàng Châu với thuyền bè tấp nập, chở cả thương nhân lẫn du khách. Thành phố sống động với các hoạt động giải trí thú vị: nhâm nhi trà trong các pavilion bên hồ vào ban ngày, thưởng thức các màn biểu diễn và Đèn lồng Ngao Sơn rực rỡ vào ban đêm.",
+            "Hành trình Giang Nam bắt đầu lại từ đầu, nhổ neo từ Hàng Châu. Trong các phiên bản tương lai, những con hẻm nhộn nhịp của thành phố, chợ bến cảng sôi động, các đỉnh núi xếp tầng của Tây Hồ, bờ biển Đông Hải và các tiểu vùng rộng lớn khác sẽ dần hé lộ.",
+            "Nội dung hoàn toàn mới xuyên suốt Chương chính tuyến, Chương bị thất lạc, Chiến dịch và Di sản Giang hồ, cùng với các cuộc gặp gỡ định mệnh và câu chuyện phi thường, đang chờ các lữ khách chứng kiến trong màn mưa mờ ảo bất tận này.",
+            "Bằng cách khám phá Giang Nam, lữ khách có thể nhận được Bộ trang phục: [Sóng gấm], Phụ kiện: [Nhịp điệu mưa], Phụ kiện: [Nhánh bầu hồ lô], Mũ: [Tán hoa sen], Mũ: [Đầu gà], cùng với [Danh hiệu anh hùng], [Đồ trang trí], [Khắc chữ], [Giai điệu vương vấn] và các phần thưởng hào phóng khác!",
+            "Du ngoạn đường thủy: Đường thủy đan chéo Hàng Châu, mang lại niềm vui đi thuyền đa dạng. Từ thuyền giải trí ca múa, sà lan cưới lễ hội, cho đến tàu chở hàng nhộn mũi.",
+            "Lữ khách có thể ngồi nghỉ ở mũi thuyền và lắng nghe người chèo thuyền kể chuyện Hàng Châu, hoặc lấy Giấy phép chèo thuyền để cầm lái vượt sóng. Thậm chí còn có một chiếc thuyền Xích đu nước độc đáo mời bạn đu đưa cao trên những gợn sóng lên mây.",
+            "Giang Nam sương mù: Thời tiết Hàng Châu luôn thay đổi và mưa ở đây là một kỳ quan. Những giọt mưa chảy xuống mái ngói, đèn lồng phản chiếu trên đường đá phiến xanh, và cầu vồng sau cơn mưa thêm một nét kỳ diệu.",
+            "Người dân địa phương thể hiện bản chất thực sự của mình: một số đi dạo chậm rãi dưới chiếc ô giấy dầu, trong khi những người khác ôm lấy tinh thần hoang dã của họ trong trận mưa như trút nước... thể hiện cuộc sống sinh động của Ngô Việt.",
+            "Các hoạt động giải trí Hàng Châu - Nghệ thuật Trà: Người dân Hàng Châu yêu trà, và Nghệ thuật Trà nở rộ khắp thị trấn. Lữ khách có thể tuân theo phong tục địa phương và dùng nước trong làm mực để vẽ nghệ thuật tinh tế lên nước trà.",
+            "Các hoạt động giải trí Hàng Châu - Truyền thuyết đường phố: Được ban phước với kho báu, Hàng Châu là quê hương của các bậc thầy ẩn giấu và truyền thuyết kỳ quặc. Nếu bạn gặp những nhân vật kỳ quặc và hấp dẫn này trên đường phố, hãy ghi lại giai thoại của họ để giải trí tuyệt vời.",
+            "Các hoạt động giải trí Hàng Châu - Giám định đồ cổ: Hoạt động buôn bán đồ sứ của Giang Nam đang bùng nổ, thu hút các thương nhân từ khắp nơi. Kho báu và đồ giả dễ dàng bị trộn lẫn, chờ đợi đôi mắt tinh tường của lữ khách để phân biệt sự thật.",
+            "Các hoạt động giải trí Hàng Châu - Ngắm chim: Kể từ thời Ngũ Đại, tranh chim hoa đã nở rộ. Nằm nép mình bên sông núi, Hàng Châu tự hào có hệ sinh thái phong phú và động vật hoang dã đa dạng. Lữ khách có thể gác lại thanh đao, ngắm nhìn những sinh vật sống động này và ôm lấy vẻ đẹp hoang dã của thiên nhiên.",
+            "Dị vật Giang Nam: Đã thêm các Dị vật: [Khỉ liếm mực], [Kỳ nhông lưng vàng] và [Bọ nghe mưa]. Vùng nước màu mỡ của Giang Nam được ban phước với năng lượng tâm linh. Tất cả hệ thực vật, động vật và sinh vật thủy sinh được nuôi dưỡng ở đây đều biểu hiện tinh thần của riêng chúng theo thời gian. Lữ khách có thể đi theo suối và âm thanh qua núi sông để thu hồi những linh hồn sống động này."
+          ]
+        },
+        {
+          "title": "Chương chính tuyến mới: Giang Nam - Ký ức Giang Nam",
+          "items": [
+            "Yêu cầu tham gia: Đạt cấp 32 và hoàn thành Chương chính tuyến Thanh Hà: [Người ấy trở về vì ai].",
+            "Thông tin chương chính tuyến: Sau bản cập nhật phiên bản vào ngày 25 tháng 12 năm 2026, Phần mở đầu [Cảnh cũ ta từng thấy] của Chương chính tuyến Giang Nam: [Ký ức Giang Nam] sẽ chính thức khả dụng.",
+            "Điều gì nằm ở Giang Nam? Cờ rượu bay phấp phới dọc theo bờ liễu, làm quay đầu những người uống rượu và đánh thức một thành phố hoa; các sảnh mùa xuân mở ra bên hồ, chào đón chủ nhân mới của họ khi một vở kịch lớn đang chờ đợi.",
+            "Chuông reo trong đêm mưa với tiếng thở dài u sầu, và giang hồ một lần nữa gặp lại những mối hận cũ.",
+            "Hoàn thành phần mở đầu [Cảnh cũ ta từng thấy] để nhận Phụ kiện: [Ân huệ mùa xuân] và các phần thưởng hào phóng khác."
+          ]
+        },
+        {
+          "title": "Di sản Giang hồ mới: Giang Nam - Một nhành xuân",
+          "items": [
+            "Yêu cầu tham gia: Vào [Nhật ký] Giang Nam để xem chi tiết Di sản Giang hồ.",
+            "Tổng quan: Liễu như sương, phong cảnh như bình phong, đây là Giang Nam. Tiếng cười từ những con thuyền qua lại, thơ ca được chia sẻ với rượu, đây cũng là Giang Nam. Nếu bạn vẫn hỏi Giang Nam chứa gì, chúng tôi chỉ có thể đưa bạn đi xem: dưới bầu trời và mây trời, Lãnh chúa Yushan mỉm cười cô độc, tặng bạn một thành phố mùa xuân.",
+            "Hoàn thành Di sản Giang hồ này để nhận [Giai điệu vương vấn], [Truyện y dược], [Ngọc vang] và các phần thưởng khác."
+          ]
+        },
+        {
+          "title": "Chiến dịch mới: Giang Nam - Máu và lụa",
+          "items": [
+            "Giới thiệu: Những ngọn núi ở trung tâm Chiết Giang từ lâu đã ngập tràn những câu chuyện kỳ lạ, từ những vị thần được thoáng thấy trên núi Thiên Đài cho đến Phòng Đá nơi một ván cờ duy nhất trải qua các thế hệ.",
+            "Hai mươi năm trước, một bí ẩn kỳ lạ khác đã bén rễ ở những ngọn đồi của Hàng Châu. Và ở đây, qua Chen Zixi, câu chuyện được mở ra.",
+            "Giữa những cành cây rậm rạp và dây leo dày đặc, những bí mật kỳ lạ ẩn giấu ở đâu? Trong các vườn dâu, trên khung tằm, trong thung lũng hẻo lánh và bên Tây Hồ. Bước vào những ngọn núi mùa xuân này và xua tan bóng tối.",
+            "Giai đoạn này cung cấp các chế độ [Hướng dẫn] và [Khám phá], cho phép lữ khách khám phá theo tốc độ của riêng họ.",
+            "Lữ khách chơi lại [Chiến dịch: Máu và lụa] có cơ hội nhận được Khắc chữ: [Nước Thương Lang], hoặc đổi lấy nó thông qua [Cửa hàng theo mùa]."
+          ]
+        },
+        {
+          "title": "Nhiệm vụ phụ Giang Nam - Một vụ án kỳ lạ nhất",
+          "items": [
+            "Yêu cầu tham gia: Hoàn thành Phần mở đầu Chương chính tuyến Giang Nam: [Cảnh cũ ta từng thấy].",
+            "Giới thiệu: Chen Shen, thiếu gia của Vernal Hall, sử dụng [Kim Quan Âm] để chống lại chính số phận. Ai có thể yêu cầu buổi gặp mặt bí mật của anh ta? Một căn bệnh kỳ lạ, một thư viện và một cậu bé sách.",
+            "Sau bản cập nhật phiên bản, lữ khách có thể đến [Hàng Châu] ở Giang Nam và lục soát dinh thự của Lãnh chúa Yushan để khám phá một bí mật ẩn giấu. Các hành động và lựa chọn khác nhau trong nhiệm vụ phụ này có thể dẫn đến các kếtف kết thúc và sự mặc khải khác nhau.",
+            "Hoàn thành các nhiệm vụ tương ứng để nhận Khuyên tai: [Bạch quả dát vàng], [Ngọc vang] và các phần thưởng hào phóng khác."
+          ]
+        },
+        {
+          "title": "Nhiệm vụ phụ Giang Nam - Dưới cùng một vầng trăng",
+          "items": [
+            "Yêu cầu tham gia: Hoàn thành Phần mở đầu Chương chính tuyến Giang Nam: [Cảnh cũ ta từng thấy].",
+            "Giới thiệu: Một tâm hồn tương tư tìm kiếm một hương vị làm rung động trái tim cho cuộc đoàn tụ được ấp ủ từ nhiều thập kỷ.",
+            "Nhiệm vụ phụ này đan xen ba câu chuyện: [Trái tim thắt nút], [Lời yêu thương] và [Yến tiệc Tiền Đường]. Sau bản cập nhật phiên bản, lữ khách có thể đến đầu cầu tại Ngõ Gió Xuân ở [Hangzhou], Giang Nam, để thưởng thức hương vị đích thực của thành phố lâu đời này."
+          ]
+        },
+        {
+          "title": "Trùm Thế Giới Mới",
+          "items": [
+            "Trần Tử Xi: Yêu cầu tham gia là mở khóa khu vực [Hàng Châu] và tiến đến [Phủ Trần] để tham gia chiến trận khi chuỗi nhiệm vụ diễn ra.",
+            "Thông tin Trùm: Nổi danh khắp Giang Nam với võ công nhanh như én lượn xuyên rặng liễu và nhẹ tựa mây bay trên đỉnh Vu Sơn, Lãnh chúa Yushan nắm giữ huyền thoại bất bại, khiến thực lực thực sự vẫn là một ẩn số.",
+            "Trùm Thế Giới này được ghi chép trong [Nhật Ký], lần đầu đánh bại mang lại phần thưởng phong phú gồm Vật phẩm trang trí [Dấu Vết Hạc], [Tin Đồn Thuốc] ×3, [Ghi Chép Đạo Tâm: Rương Tùy Chỉnh] ×5, và [Ngọc Vang] ×20.",
+            "Lãng khách cũng có thể đến giao diện [Thử Thách] để thực hiện các thử thách [Lò Rèn Kiếm] khác nhau nhằm nhận Avatar Nhân vật [Trần Tử Xi], Huy hiệu [Lộc Xuân], [Ngọc Vang] và các phần thưởng hào phóng khác."
+          ]
+        },
+        {
+          "title": "Tiền Đồn Mới",
+          "items": [
+            "Bến Hoành Giang (Giới thiệu): Nơi đây là lãnh địa của bạo chúa Bắc Sơn Quý, kẻ treo cờ đen dọc kênh đào và từ chối cho tàu buôn không đóng phí qua lại, nhưng lại có điểm yếu chí mạng là cơn khát rượu vô độ.",
+            "Khi say xỉn, bản tính của hắn đảo lộn hoàn toàn, dẫn đến những hành động ngớ ngẩn và say xỉn, cho phép lãng khách chuốc rượu mạnh để nhìn thấy một bộ mặt hoàn toàn khác."
+          ]
+        },
+        {
+          "title": "Thần Kỹ Mới Khả Dụng",
+          "items": [
+            "Đăng Đèn Trôi (Cách nhận): Có một Đèn Trời chưa thắp sáng gần sân khấu tại Vượt Sân; manh mối để lĩnh hội thần kỹ có thể ở gần đó.",
+            "Chi tiết kỹ năng: Xuất thân từ Thục, thợ thủ công Hàng Châu Văn Nhân thừa kế nghề thủ công cổ xưa từ Gia Cát Lượng, người đầu tiên phát minh ra Đèn Trời để ra hiệu chiến tranh, nay biến tấu thành một môn võ công vừa chết chóc vừa kỳ diệu.",
+            "Mô tả kỹ năng: Thả nhiều Đèn Trời tự động theo dõi mục tiêu, sau đó nở thành pháo hoa và bắn mũi tên pháo hoa, hoặc chạm lần nữa khi đang bay để bắn tên định hướng phát nổ gây sát thương diện rộng và choáng nặng.",
+            "Hiển thị ngoài chiến đấu: Vô số đèn mang theo điều ước bay lên trời dưới vầng trăng vĩnh cửu, thả nhiều Đèn Trời ngay phía trước bạn ở các khu vực mở."
+          ]
+        },
+        {
+          "title": "Sảnh Thầm Lặng Ra Mắt Đầy Đủ",
+          "items": [
+            "Giới thiệu: [Sảnh Thầm Lặng] sẽ ra mắt đầy đủ cho tất cả lãng khách trên toàn cõi, cho phép bật trò chuyện thoại ở bất cứ đâu trong Giang Hồ để tìm bạn đồng hành.",
+            "Cung cấp bốn máy chủ thoại: Châu Á, Đông Nam Á, Châu Âu và Châu Mỹ; phòng trên thuyền và Bang hội sẽ được cấu hình tự động dựa trên khu vực tương ứng mà không cần chọn thủ công."
+          ]
+        },
+        {
+          "title": "Thư Chúc Mừng Sinh Nhật",
+          "items": [
+            "Thời gian khả dụng: 01/01/2027, 00:00:00.",
+            "Mô tả tính năng: Lãng khách sẽ nhận được quà kỷ niệm hoàn toàn mới vào ngày sinh nhật chứa Danh hiệu Anh hùng: [Ngôi Sao Của Ngày] và vật phẩm [Quà Sinh Nhật].",
+            "Khi đến gần người mừng sinh nhật mang danh hiệu [Ngôi Sao Của Ngày], lãng khách có thể chạm [Gửi Chúc Mừng Sinh Nhật] để gửi lời chúc hiển thị ở kênh chat [Xung Quanh] và bình luận chạy chữ."
+          ]
+        },
+        {
+          "title": "Cập Nhật Lối Chơi - Chậu Báu",
+          "items": [
+            "Thời gian khả dụng: Sau khi cập nhật phiên bản vào ngày 25/12/2026.",
+            "Yêu cầu tham gia: Đạt Cấp 32 và hoàn thành nhiệm vụ Di Sản Giang Hồ [Bóng Hình Nở Hoa] tại [Khai Phong - Bóng Nhung] để mở khóa.",
+            "Giới thiệu: Mỗi thứ Hai lúc 05:00:00, một loạt nhiệm vụ mới sẽ làm mới trong giao diện [Đổi]; tích lũy 20.000 Cá Ngọc trong tuần và hoàn thành mục tiêu nhiệm vụ để tiến hành đổi lấy [Hạt Báu] bằng cách tốn Thể Lực.",
+            "Mô tả phần thưởng: Trong [Chậu Báu - Săn Kho Báu], bạn có thể gửi [Hạt Báu] vào [Chậu Báu] để nhận phần thưởng ngẫu nhiên và tiến độ ngẫu nhiên, đạt mốc mở khóa phần thưởng hiếm [Giai Điệu Vấn Vương] và phần thưởng lớn [Lõi Hòa Âm]."
+          ]
+        },
+        {
+          "title": "Điều Chỉnh Phần Thưởng Thẻ Tháng",
+          "items": [
+            "Sau bản cập nhật phiên bản ngày 25/12/2026, [Đồng] cấp khi mua Thẻ Tháng sẽ được điều chỉnh thành [Hạt Báu].",
+            "Lầu Đông Phong sẽ phát hành số lượng [Hạt Báu] tương ứng làm bồi thường dựa trên các lần mua Thẻ Tháng trước đó."
+          ]
+        },
+        {
+          "title": "Tùy Chỉnh Thể Hình",
+          "items": [
+            "Thời gian cập nhật: Sau bản cập nhật phiên bản ngày 25/12/2026.",
+            "Chi tiết tính năng: Hệ thống Thể Hình giới thiệu Biểu Đồ Thể Hình với bốn phong cách khác nhau giúp lãng khách dễ dàng xem trước hiệu ứng và áp dụng thể hình ưa thích.",
+            "Điêu khắc đa chiều: Ngoài các mẫu có sẵn, các tùy chọn tùy chỉnh rộng rãi có sẵn trên bốn danh mục: [Khung], [Cơ bắp], [Da] và [Dấu vết]."
+          ]
+        },
+        {
+          "title": "Tiến Trình Thể Chất Động",
+          "items": [
+            "Rèn luyện thân thể và tôi luyện xương cốt để đạt đến những tầm cao mới, trải nghiệm tiến trình thể chất động hoàn toàn mới sẽ có sẵn sau bản cập nhật phiên bản vào ngày 25 tháng 12 năm 2026.",
+            "Yêu cầu mở khóa: Hoàn thành nhiệm vụ hướng dẫn [Cõi Vô Tận] để mở khóa tính năng luyện tập.",
+            "Tổng quan lối chơi - Biến đổi động: Xoay quanh hai chiều kích cốt lõi là [Khung Xương] và [Cơ Bắp], các thói quen hàng ngày và thử thách của bạn khắp giang hồ (như ngâm bồn thuốc) sẽ mang lại những thay đổi hữu hình cho thể chất của bạn. Theo thời gian, bạn sẽ dần tiến hóa theo bốn phong cách riêng biệt: [Vạm Vỡ], [Đường Nét], [Thon Gầy] và [Mảnh Mai].",
+            "Cài đặt sẵn độc lập: Trải nghiệm không lo âu. Khi vào tính năng này lần đầu tiên, bạn phải chọn một [Thể Chất Ban Đầu] (Sau khi xác nhận, chỉ số Thể Chất của bạn chỉ có thể thay đổi thông qua chế độ ăn uống, Tắm Thảo Dược, tập thể dục và các hoạt động Thể Chất khác).",
+            "Những thay đổi động từ lối chơi này sẽ không ảnh hưởng đến các cài đặt sẵn Ngoại Hình ban đầu của bạn. Một nút chuyển đổi độc lập, [Bật Thay Đổi Ngoại Hình Thể Chất], cũng được cung cấp (TẮT theo mặc định; khi bật, nó phản ánh tiến trình thể chất của bạn trong thời gian thực).",
+            "Thấu Ngộ Tôi Luyện Cơ Thể: Vượt qua giới hạn võ thuật. Mọi thay đổi chỉ số đối với thể chất của bạn sẽ tích lũy [Điểm Tôi Luyện Cơ Thể].",
+            "Đạt được các mốc cụ thể sẽ thưởng cho các Huy Hiệu độc quyền và [Danh Hiệu Anh Hùng]. Hơn nữa, [Thấu Ngộ Tôi Luyện Cơ Thể] sẽ được mở khóa sau bản cập nhật phiên bản vào ngày 14 tháng 1, cấp các Kỹ Năng Mật Thể Chất hoàn toàn mới cũng như các nhánh chiêu thức bổ sung cho một số Kỹ Năng Mật Võ Thuật được chọn."
+          ]
+        },
+        {
+          "title": "Đá Biên Giới Di Động",
+          "items": [
+            "Thời gian cập nhật: Sau bản cập nhật phiên bản vào ngày 25 tháng 12 năm 2026.",
+            "Chi tiết tính năng: Phiêu bạt tự do và du hành vượt giới hạn. Chúng tôi vô cùng biết ơn vì có bạn đồng hành, chia sẻ những vùng đất rộng lớn và cuộc sống sôi động của giang hồ.",
+            "Sau bản cập nhật phiên bản, những người phiêu bạt đạt Cấp 3 và hoàn thành Chương Chính Thanh Khê [Miếu Hoang] có thể đăng nhập để nhận vật phẩm: [Đá Tay Áo] qua thư.",
+            "Người phiêu bạt có thể đặt [Đá Tay Áo] bất cứ đâu trong thế giới mở như một hòn đá biên giới di động độc quyền, cho phép dịch chuyển tức thời đến vị trí của nó mọi lúc, mọi nơi.",
+            "Mỗi lần đặt [Đá Tay Áo] sẽ hoạt động trong 14 ngày và có thể được tái sử dụng để di chuyển vị trí và làm mới thời gian duy trì của nó."
+          ]
+        },
+        {
+          "title": "Sự Kiện Mới - Trò Chơi Số Phận",
+          "items": [
+            "Thời gian sự kiện: Sau bản cập nhật phiên bản ngày 25 tháng 12 năm 2026 đến ngày 29 tháng 1 năm 2027, 04:59:59.",
+            "Yêu cầu tham gia: Đạt Cấp 10, hoàn thành Chương Chính Thanh Khê [Một Đôi Cánh Khác], và hoàn thành nhiệm vụ hướng dẫn [Bí Mật Trên Bàn Cờ].",
+            "Giới thiệu: Một tập hồ sơ bám đầy bụi, được bao phủ bởi màn sương bí ẩn. Để giải quyết một vụ án chưa được giải quyết từ quá khứ, các đệ tử của Hội Mực Sâu bước lên bàn cờ, đọ trí tuệ và mở ra từng bí mật một.",
+            "Người phiêu bạt có thể vào [Trò Chơi Số Phận] qua màn hình [Sự Kiện], đến [Quán Trọ Mây Sinh], đảm nhận một Vai Trò, và khám phá sự thật đằng sau vụ án trong quá khứ.",
+            "Ba Phe Phái: Người chơi được chia thành ba phe: [Triều Đình], [Sát Thủ], và [Người Phiêu Bạt]. Triều Đình phải hợp tác để hoàn thành các nhiệm vụ điều tra hoặc xác định tất cả Sát Thủ; Sát Thủ có thể sử dụng các lối đi bí mật để di chuyển mà không bị phát hiện, kích hoạt phá hoại và loại bỏ đối thủ; Người phiêu bạt chiến đấu cho chính mình và giành chiến thắng đơn độc khi đạt được các mục tiêu duy nhất của họ.",
+            "Đa dạng Vai Trò: Hơn 20 vai trò độc lập tụ họp tại quán trọ, mỗi vai trò có các kỹ năng riêng biệt. Cân bằng giữa sự kiềm chế và hợp tác phụ thuộc vào một suy nghĩ.",
+            "Di chuyển & Khám phá: Tận dụng các cơ chế như Giác Quan Gió, Bước Chân Mây và lối đi bí mật trong các trận đấu.",
+            "Cuộc Họp & Thảo Luận: Phát hiện nạn nhân hoặc đánh trống ở sảnh chính sẽ triệu tập một Cuộc Họp, nơi tất cả người chơi tranh luận và bỏ phiếu để xác định sự thật từ điều giả dối và lưu đày các nghi phạm.",
+            "Chi tiết chế độ: [Trò Chơi Số Phận] có các trận đấu 8 người, trận đấu 13 người, và Phòng Tùy Chỉnh hỗ trợ 5-15 người.",
+            "Mô tả phần thưởng: Tham gia các trận đấu [Trò Chơi Số Phận] sẽ tích lũy [Điểm Trò Chơi Số Phận]. Đạt được các mốc tương ứng không chỉ mở khóa chế độ trận đấu 13 người và 6 vai trò nâng cao gồm [Kẻ Thanh Lọc], [Bộ Thừa], [Thợ Săn], [Gián Điệp], [Môi Giới], và [Kẻ Thìn Thầm], mà còn cấp các phần thưởng hào phóng như [Giai Điệu Vấn Vương] ×2, [Giai Điệu Cộng Hưởng] ×2, [Ngọc Vang Vẳng], [Ghi Chép Con ĐƯờng Nội Tại: Rương], và [Ngọc Dao Động]."
+          ]
+        },
+        {
+          "title": "Sự Kiện Mới - Huyền Thoại Vang Xa: Giai Đoạn Mới",
+          "items": [
+            "Thời gian sự kiện: Sau bản cập nhật phiên bản ngày 25 tháng 12 năm 2026 đến ngày 29 tháng 1 năm 2027, 04:59:59.",
+            "Yêu cầu tham gia: Đạt Cấp 10 và hoàn thành Chương Chính Thanh Khê [Một Đôi Cánh Khác].",
+            "Mô tả sự kiện: Từ bốn phương hải đảo, chúng ta ca tụng và hát vang; khi trăm cánh tay vang dội, truyền thuyết của bạn ngân lên!",
+            "Giai đoạn chính thức của [Huyền Thoại Vang Xa] đã bắt đầu! Tham gia sự kiện để kiếm [Hòa Âm Võ Thuật], ghi lại âm thanh va chạm vũ khí của các trùm đã chiến đấu với những người phiêu bạt khắp thế giới.",
+            "Kiếm [Hòa Âm Võ Thuật] sẽ tự động đóng góp sự hòa âm vào [Bản Nhạc Cộng Hưởng] toàn cầu và thúc đẩy giai đoạn của nó. Khi [Bản Nhạc Cộng Hưởng] đạt đến các mốc được chỉ định, một bất ngờ đặc biệt sẽ được hé lộ cho tất cả những người phiêu bạt!",
+            "Hơn nữa, [Thư Vang Vọng] sẽ được mở khóa sau bản cập nhật. Đọc thư, lắng nghe giọng nói của những người quen cũ, và nhận phần thưởng tương ứng.",
+            "[Hòa Âm Võ Thuật] có thể được đổi lấy phần thưởng tại [Góc Hợp Xướng].",
+            "Hàng mới về ở [Góc Hợp Xướng] Giai Đoạn 2: Phụ Kiện Động: [Vượn Rừng], Khung Huy Hiệu: [Biển Đèn Lồng], Khuyên Tai: [Ánh Nhìn Hoàng Hôn], Tư Thế: [Chia Sẻ Giờ Khắc Này], Chữ Khắc: [Vang Dội Cõi Giới], Chữ Khắc Động: [Cộng Hưởng Vàng], Biểu Cảm: [Tia Lửa Đầu Ngón Tay], [Giai Điệu Vấn Vương], và nhiều phần thưởng khác."
+          ]
+        },
+        {
+          "title": "Sự Kiện Mới - Vượt Giới Hạn",
+          "items": [
+            "Thời gian sự kiện: Sau bản cập nhật phiên bản ngày 25 tháng 12 năm 2026 đến ngày 29 tháng 1 năm 2027, 04:59:59.",
+            "Yêu cầu tham gia: Đạt Cấp 10 và hoàn thành Chương Chính Thanh Khê [Một Đôi Cánh Khác].",
+            "Mô tả sự kiện: Phá vỡ mọi giới hạn và định nghĩa lại sự tự do của bạn! Tham gia ba chế độ [Tạo Hình Cơ Thể], [Luyện Tập Võ Thuật], và [Trò Chơi Tâm Trí] để kiếm [Lá Mây Xanh].",
+            "Sau đó, bạn có thể đổi chúng tại [Chợ Vô Tận] để lấy Bộ Trang Phục hoàn toàn mới [Bước Chân Mùa Xuân], Ngoại Hình tinh xảo [Gió Trăng Mờ], [Hoa Nở Chuông Ngân], và [Giấc Mộng Hoàng Gia], cũng như [Giai Điệu Vấn Vương], [Giai Điệu Cộng Hưởng], [Hòn Đá Giai Điệu Tối Cao], [Ghi Chép Con Đường Nội Tại: Rương Tùy Chỉnh], và các phần thưởng phong phú khác."
+          ]
+        },
+        {
+          "title": "Sự Kiện Mới - Quà Tặng Của Dư Sơn",
+          "items": [
+            "Thời gian sự kiện: Chương Chính Thanh Khê - Sau bản cập nhật phiên bản ngày 25 tháng 12 năm 2026 đến ngày 13 tháng 1 năm 2027, 04:59:59.",
+            "Yêu cầu tham gia: Đạt Cấp 10 và hoàn thành Chương Chính Thanh Khê: [Một Đôi Cánh Khác].",
+            "Mô tả sự kiện: May mắn gần đây đã ghé thăm trang viên của Dư Sơn, Trần Tử Hi. Tin rằng niềm vui sẽ ngọt ngào hơn khi được sẻ chia, ông đã thắp sáng Hàng Châu bằng những màn pháo hoa lớn và rải những đồng tiền mừng, mời toàn thể thành phố tham gia vào lễ hội.",
+            "Hoàn thành sự kiện để kiếm các phần thưởng hào phóng, bao gồm [Giai Điệu Vấn Vương], [Giai Điệu Cộng Hưởng], và [Ngọc Vang Vẳng]!"
+          ]
+        },
+        {
+          "title": "Sự Kiện Mới - Thủy Triều Tiền Đường",
+          "items": [
+            "Thời gian sự kiện: Sau bản cập nhật phiên bản vào ngày 25 tháng 12 năm 2026. Mở khóa khu vực [Giang Nam].",
+            "Yêu cầu tham gia: Hướng mắt về phương nam khi những người bạn cũ dõi theo, giữa sự lãng mạn của Tiền Đường và những rặng liễu Tây Hồ. Vượt sông, sao không cùng nhau phiêu bạt và hồi tưởng lại tiếng vang của những con thủy triều cũ?",
+            "Tham gia sự kiện để nhận Vật Trang Trí: [Vạn Dặm Trong Tấc Đất], [Giai Điệu Cộng Hưởng], và các phần thưởng phong phú khác."
+          ]
+        },
+        {
+          "title": "Lịch Trình Bảo Trì Trực Tiếp",
+          "items": [
+            "Sau 15:01:00, bảo trì trực tiếp sẽ bắt đầu. Hầu hết các tính năng và chế độ sẽ vẫn khả dụng, nhưng một số sẽ tạm thời không khả dụng và được khôi phục dần dần khi quá trình bảo trì tiến triển.",
+            "Những tính năng này bao gồm, nhưng không giới hạn ở: Hồ sơ; trò chuyện riêng tư và nhóm; thêm và xóa bạn bè; gửi và nhận quà; kiếm Điểm Thân Mật; xem chi tiết tác phẩm trong Thư Viện."
+          ]
+        },
+        {
+          "title": "Sự kiện Vang vọng Năm mới",
+          "items": [
+            "Thời gian sự kiện: Sau khi cập nhật phiên bản vào ngày 25 tháng 12 năm 2026 đến 05:00:00 ngày 25 tháng 1 năm 2027",
+            "Lữ khách có thể sử dụng [Felicitous Melody] trong sự kiện giới hạn thời gian [Echoes of New Year] để quay nhận cơ hội trúng các phần thưởng quý giá",
+            "Phần thưởng bao gồm bộ ngoại trang giới hạn: [Dragon's Vigil], Mũ: [Frost Soul], Phụ kiện: [Vermilion Night], Phụ kiện: [Crimson Ward], Phụ kiện: [Blooming Fawn], Phụ kiện: [Sunswept Finery] và nhiều vật phẩm khác",
+            "Việc quay thưởng cũng mang lại cơ hội nhận [Springtide Bell], có thể đổi tại [Echo Shop] lấy các phần thưởng phong phú như Bộ ngoại trang giới hạn: [Dragon's Vigil], Bộ ngoại trang giới hạn: [Spring's Harbinger], Tóc giới hạn: [Rosy Mist] và nhiều hơn nữa",
+            "[Felicitous Melody] sẽ được thu hồi và chuyển đổi thành [Lingering Melody] sau khi sự kiện kết thúc và không thể sử dụng được nữa; [Springtide Bell] cũng sẽ hết hạn và được chuyển đổi thành [Echo Jade] theo tỷ lệ cố định",
+            "Ngoài ra, việc tham gia sự kiện [Echoes of New Year] sẽ trao tặng [Felicitous Melody]"
+          ]
+        },
+        {
+          "title": "Thú cưỡi Giới hạn: Radiant Dawnstrider",
+          "items": [
+            "Thời gian mở bán: Sau khi cập nhật phiên bản vào ngày 25 tháng 12 năm 2026",
+            "Ghé thăm [Draw Shop] để đổi 2 [Harmonic Core] lấy thú cưỡi mới: [Radiant Dawnstrider]",
+            "Thú cưỡi này khả dụng trong thời gian giới hạn 360 ngày, hỗ trợ cưỡi hai người và có các kỹ năng thú cưỡi khác nhau",
+            "Bao gồm Biểu cảm: [Blessed Boughs] triệu hồi thần hươu bước trên hoa sen, [Cloud Stride] bước trên hoa sen để nhảy vọt qua khoảng cách, [Wind Stride] nhảy khi đang cưỡi và nhảy lần nữa giữa không trung, [Harmonic Echo] lập tức lên ngựa khi gọi thú cưỡi, và [Wave Stride] tự do đi trên mặt nước khi cưỡi",
+            "Lưu ý: [Harmonic Echo] và [Wave Stride] độc quyền cho thú cưỡi quay thưởng, các bản cập nhật tương lai sẽ giới thiệu các kỹ năng tương đương cho [Ghoststride], [Deer-parture] và [Veridian Envoy]"
+          ]
+        },
+        {
+          "title": "Đạo cụ Cảnh quan và Hiệu ứng Hình ảnh Mới",
+          "items": [
+            "Thú cưỡi [Radiant Dawnstrider] có [Scenario Set] độc quyền bao gồm Trang trí Đạo cụ, Phông nền Đạo cụ, Trưng bày Thú cưỡi và Gói Cảnh quan",
+            "Hiệu ứng kỹ năng mới Soaring Plumage: Azure: Ghé thăm [Draw Shop] để đổi 1 [Harmonic Core] lấy hiệu ứng kỹ năng [Nameless Sword]: [Soaring Plumage: Azure]",
+            "Khi mở khóa quyền lợi [Upcycle], bạn cũng có thể tiêu thụ 2 [Sound Jade] để nâng cấp hiệu ứng kỹ năng [Swords of One] thành [Soaring Plumage: Azure]",
+            "Phát hành chính thức Hiệu ứng Kỹ năng Thế hệ II, tự động phân phối các tư thế cảnh quan cho những ai đã sở hữu hiệu ứng tương ứng sau khi cập nhật"
+          ]
+        },
+        {
+          "title": "Vũ khí và Gói Ngoại trang Mới",
+          "items": [
+            "Thời gian mở bán Ngoại trang Vũ khí Tipsy Solace và Frost Falcon: Từ sau cập nhật 25 tháng 12 năm 2026 đến 04:59:59 ngày 22 tháng 2 năm 2027",
+            "Ghé thăm [Draw - Echo Shop] để đổi ngoại trang Song Đao [Duskgem: Tipsy Solace] và Găng tay [Duskgem: Frost Falcon] với giá giảm giới hạn 2 [Sound Jade] mỗi món (Giá gốc: 3 [Sound Jade])",
+            "Thú cưỡi Rái cá lượn (Gliding Otter) mở bán ngày 25 tháng 12 năm 2026 với giá 680 [Echo Bead], đi kèm lối chơi tương tác đặc biệt [Splash & Pounce!]",
+            "Gói ngoại trang [Twin Swallows] mở bán với giá 300 [Echo Bead], bao gồm Phụ kiện: [Through Branches] và Phụ kiện: [Willow Mist]",
+            "Ưu đãi giới hạn hiệu ứng [Silken Jadebreak] cho kỹ năng Thần công [Talon Strike] với giá 60 [Echo Bead] đến hết 04:59:59 ngày 25 tháng 1 năm 2027"
+          ]
+        },
+        {
+          "title": "Điều Chỉnh Giá Cả và Cải Tiến Bộ Nhớ",
+          "items": [
+            "về lại mức giá gốc là 300 [Echo Bead].",
+            "Tính năng Dọn Dẹp Bộ Nhớ Di Động Hiện Đã Ra Mắt!",
+            "WHERE WINDS MEET",
+            "Bắt đầu",
+            "1.15.8.65321",
+            "Giải phóng an toàn tới khoảng ~10 GB dung lượng lưu trữ!"
+          ]
+        }
+      ],
+      "isRolling": false,
+      "ocrPending": false
+    },
+    {
+      "id": "blossomsinbloompatchnotes",
+      "category": "fixes",
+      "version": "2.5",
+      "publishedDate": "2026-12-25",
+      "effectiveDate": "2026-12-25",
+      "originalTitle": "Version 2.5 Optimization and Fixes Announcement (December 25)",
+      "coverImage": "https://r.res.easebar.com/pic/20261209/14fbdfe6-d265-48f4-a262-4f35d3ab7bfe.jpg",
+      "images": [],
+      "source": {
+        "title": "Version 2.5 Optimization and Fixes Announcement (December 25)",
+        "url": "https://www.wherewindsmeetgame.com/news/official/BlossomsinBloomPatchNotes.html"
+      },
+      "contentHash": "9eaddc43abaf9312",
+      "title": "Thông báo Tối ưu hóa và Sửa lỗi Phiên bản 2.5 (25 tháng 12)",
+      "summary": "Bản cập nhật ngày 25 tháng 12 năm 2026 mang đến các điều chỉnh về chu kỳ sự kiện, tối ưu hóa bộ điều khiển mạng xã hội, cùng thông báo về các bản vá lỗi đang được gấp rút thực hiện đối với hiệu ứng hình ảnh và tính năng phòng chờ.",
+      "sections": [
+        {
+          "title": "Sửa lỗi và Tối ưu hóa ngày 25 tháng 12 năm 2026",
+          "items": [
+            "Bắt đầu từ ngày 1 tháng 1 năm 2027 (UTC+8), chu kỳ làm mới của sự kiện [Shared Horizons] sẽ được điều chỉnh thành theo tháng dương lịch.",
+            "Tối ưu hóa bộ điều khiển mạng xã hội: Đã sửa các sự cố điều hướng tiêu điểm và khả năng phản hồi trên nhiều menu phụ; thêm các ánh xạ phím tắt cho các thao tác thường dùng; và giới thiệu hỗ trợ tìm kiếm bằng giọng nói cho Bạn bè, Tuyển dụng và các danh sách khác.",
+            "Chúng tôi hiện đang nỗ lực khắc phục sự cố khẩn cấp đối với lỗi hiệu ứng hình xăm trên một số trang phục hiển thị không chính xác. Chúng tôi rất cảm ơn sự kiên nhẫn và thông cảm của các bạn.",
+            "Chúng tôi đã xác định được sự cố ảnh hưởng đến tính năng tạo phòng trong Whispering Lounge và đang nỗ lực giải quyết vấn đề này nhanh nhất có thể. Trong thời gian này, tính năng này sẽ tạm thời không khả dụng. Guild Whispering Lounge và Painted Boat Whispering Lounge không bị ảnh hưởng và vẫn hoạt động bình thường."
+          ],
+          "date": "2026-12-25"
+        },
+        {
+          "title": "Sửa lỗi và Tối ưu hóa ngày 11 tháng 12 năm 2026",
+          "items": [
+            "Đối với môn võ học [Willowbend Fan], thời điểm ngắt quãng của Kỹ năng Võ học [Verdant Gust] đã được đẩy lên sớm hơn, đồng thời thời gian choáng do Kỹ năng Võ học cường hóa [Boundless Bloom] gây ra đã được tăng lên nhằm đảm bảo thực hiện chuỗi đòn mượt mà hơn.",
+            "Đối với môn võ học [Skystrike Gauntlets], thời điểm ngắt quãng cho đòn đánh thứ hai của Đòn Đánh Thường Say Rượu [Bloombreak] đã được đẩy lên sớm hơn để kết nối đáng tin cậy hơn với đòn đánh thứ ba. Thêm vào đó, thời gian choáng do đòn đánh thứ ba của [Bloombreak] gây ra đã bị giảm xuống.",
+            "Đã sửa lỗi trận đấu không bắt đầu sau khi ghép trận thành công trong [Jianghu Tactics].",
+            "Đã sửa lỗi cài đặt trang điểm nhân vật hoạt động bất thường sau bản cập nhật.",
+            "Đã sửa lỗi hiển thị mô hình với kiểu tóc [Alms Pilgrim].",
+            "Sau bản cập nhật ngày 10 tháng 12, chúng tôi đã nhận được phản hồi liên quan đến việc phối áo [Phantom-shift] với một số trang phục phần dưới. Sau khi điều tra, hiệu ứng phối đồ này vốn là một lỗi không cố ý xuất hiện từ bản cập nhật trước chứ không nằm trong thiết kế ban đầu, đó là lý do nó đã được sửa vào ngày 10 tháng 12. Tuy nhiên, trước những phản hồi và sự ủng hộ nhiệt tình của các bạn, chúng tôi đã quyết định khôi phục lại các tùy chọn phối đồ trước khi sửa để tất cả các Lãng Khách có thể tiếp tục tận hưởng.",
+            "Đã sửa lỗi mô hình trang phục nhân vật bị biến mất khi ở trong [Qingzhou Outpost: Murkwave Isle].",
+            "Đã sửa lỗi liên quan đến lối chơi [Ruffled Up] trong [Wildtrail Journal].",
+            "Đã sửa lỗi hiển thị mô hình với các kỹ năng liên quan đến ô do trùm [Wayfarer] sử dụng trong [Hero's Realm: Horizon's Chart].",
+            "Đã sửa lỗi mô hình chiếc cốc bị biến mất trong Tư thế Kịch bản [Cosmos in a Cup].",
+            "Đã sửa lỗi trực quan với phần tán của giao diện vũ khí ô [Duskgem: Cosmic Canopy]."
+          ],
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Thông báo bảo trì ngày 10 tháng 12 năm 2026",
+          "items": [
+            "Kính gửi các Lãng khách, Tiêu Dao Các sẽ tiến hành cập nhật trực tiếp vào ngày 10 tháng 12 năm 2026, từ 13:00:00 đến 18:00:00 (UTC+8). Bạn vẫn có thể đăng nhập và tiếp tục chơi như bình thường, mặc dù một số tính năng và chế độ chơi có thể tạm thời không khả dụng. Xin lưu ý rằng thời gian bảo trì có thể kết thúc sớm hoặc kéo dài tùy thuộc vào tình trạng máy chủ. Hãy sắp xếp thời gian chơi cho phù hợp, cảm ơn sự thông cảm và hỗ trợ của bạn!",
+            "Vui lòng kiểm tra các ghi chú bản vá mới nhất từ Tiêu Dao Các bên dưới!"
+          ],
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Hành Trình Phiêu Dã",
+          "items": [
+            "1. Đã thêm tính năng [Cài đặt - Trò chơi - Hiệu ứng hình ảnh bán trong suốt trong chế độ cạnh tranh]. Giờ đây, các Lãng khách có thể điều chỉnh mức độ mờ của hiệu ứng hình ảnh cho bản thân, đồng đội và người chơi khác trong các chế độ Đấu Trường Luyện Tập, Đấu Trường 1v1, Đấu Trường 2v2, Đấu Trường 3v3, Chiến Lược Nhóm, Đấu Trường 5v5, Sân Luyện Tập và Chiến Tranh Bang Hội.",
+            "2. Đã tối ưu hóa tính năng Tái Đấu trong Hành Trình Phiêu Dã [Đấu Trường - Đấu Trường 1v1]. Lãng khách giờ đây có thể mở giao diện [Thiên Phú Đấu Trường] để nâng cấp trong khi đang tìm trận trong cảnh quan Đấu Trường 1v1.",
+            "3. Đã thêm giao diện Lịch Sử Trận Đấu cho Hành Trình Phiêu Dã [Đấu Trường - Rừng Giác Ngộ].",
+            "4. Đã thêm cơ chế hình phạt bỏ trận vào Hành Trình Phiêu Dã [Đấu Trường - Rừng Giác Ngộ]. Khi Lãng khách chơi đơn xếp hàng cho chế độ Đôi hoặc nhóm không phải 5 người xếp hàng cho Biểu Đội 5 người, Lãng khách đầu tiên tự nguyện rời trận trong vòng 5 phút đầu tiên sẽ bị coi là bỏ trận và nhận hình phạt Điểm Bậc. Hình phạt sẽ tăng dần theo số lần bỏ trận trong khung thời gian 24 giờ.",
+            "5. Đã tối ưu hóa hệ thống báo cáo cho Hành Trình Phiêu Dã [Đấu Trường - Rừng Giác Ngộ]. Đã thêm danh mục chính [Lập Đội Bất Công] vào giao diện báo cáo và cải thiện phương pháp phát hiện đối với [Lập Đội Bất Công].",
+            "6. Đã thêm tính năng [Cài đặt - Phản hồi đánh dấu đồng đội] vào Hành Trình Phiêu Dã [Đấu Trường - Rừng Giác Ngộ].",
+            "7. Đã tối ưu hóa trải nghiệm của Hành Trình Phiêu Dã [Đấu Trường - Bản Xây Dựng Chiến Đấu - Điều Chỉnh Mức Độ Thương Xót]. Khi được bật, độ hòa hợp đấu trường và hiệu ứng bộ trang bị gốc sẽ được giữ lại.",
+            "8. Hành Trình Phiêu Dã [Đấu Trường - Sân Luyện Tập] giờ đây hỗ trợ luyện tập chiến đấu cho [Tàn Tích Huyễn Trụ]. Lãng khách có thể chọn chế độ chiến đấu [Tàn Tích Huyễn Trụ] khi tạo phòng. Ở chế độ này, dù việc thu thập thành công hay thất bại, trang bị sẽ quay trở lại trạng thái trước trận đấu sau khi trận đấu kết thúc. Các vật liệu thu thập được trong trận đấu đóng vai trò là lợi ích mô phỏng và không thể được thu thập mang đi."
+          ],
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Tàn Tích Huyễn Trụ",
+          "items": [
+            "1. Đã thêm các cơ chế chiến đấu sau: Tiêu diệt một Lãng khách khác ở chế độ Đơn sẽ ngay lập tức hồi 60 Thể Lực. Tiêu diệt một Lãng khách khác ở chế độ Tam sẽ ngay lập tức hồi 40 Thể Lực cho bản thân và 20 Thể Lực cho mỗi đồng đội ở gần.",
+            "2. Đã cập nhật [Định Giá Di Vật] với hiệu ứng hình ảnh hoàn toàn mới. Lãng khách sở hữu Thuyền Rạng Rỡ giờ đây có thể đặt Kệ Di Vật bên trong để trưng bày Di Vật của họ."
+          ],
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Điều Chỉnh Cân Bằng Võ Học Tàn Tích Huyễn Trụ",
+          "items": [
+            "1. Giảm sát thương của Kỹ năng Nhận Thức [Roi Móc: Chặt đứt] đối với Võ học EX [Phi Kiếm Thừng Bầu Trời].",
+            "2. Giảm đáng kể phần sát thương Khí của hiệu ứng sát thương theo thời gian áp dụng lên kẻ địch bằng Kỹ năng Tích Tụ [Mưa Phun Buổi Sáng] đối với Võ học từ bậc Dũng Sĩ trở lên [Quạt Linh Dược].",
+            "3. Giảm tiêu hao Thể Lực của Kỹ năng Thần Bí [Bắt Giữ Thiên Thượng] từ 80 xuống 30.",
+            "4. Thi triển Kỹ năng Võ học [Nỗi Buồn Tỉnh Táo] cho Võ học EX [Thương Chấn Thiên] giờ đây cấp hiệu ứng Kiên Trì và Giảm Sát Thương 60% trong khi thi triển.",
+            "5. Thi triển Kỹ năng Đặc Biệt [Đốt và Chôn] cho Võ học EX [Phi Kiếm Thừng Tự Do] giờ đây hồi lại 1 Thẻ Bài Biết Ơn.",
+            "6. Giảm thời gian cần thiết để bước vào trạng thái cường hóa cho Kỹ năng Võ học [Đốt Cháy Linh Hồn] của Võ học EX [Kiếm Phá Trấn Phalanx], đồng thời tăng 50% sát thương của kỹ năng này."
+          ],
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Chiến Đấu",
+          "items": [
+            "1. Đã thêm Truyền Thuyết Phái cho Cửu Tử Môn, Cốc U Minh, Đồi Mặc Giả và Đoàn Kịch Mặt Nạ vào [Hồ Sơ Bí Mật Giang Hồ] tại Tiêu Ngạn, Thanh Hà. Cũng đã thêm thông tin võ học và bản sao thế đứng cho Thương Vô Danh, Ô Mùa Xuân, Ô Bóng Hồn, Phi Kiếm Thừng Phàm Trần, Phi Kiếm Thừng Tự Do, Ô Mùa Xuân Vĩnh Hằng, Kiếm Phá Trấn Phalanx, Kiếm Phá Tuyết, Găng Tay Ý Trời, Phi Kiếm Thừng Bầu Trời, Trống Eo Dòng Chảy Mơ Mộng và Quạt Uốn Liễu.",
+            "2. Lãng khách đã mở khóa Thiên Phú Cơ Bản [Khai Sáng Kỹ Năng Thần Bí] giờ đây có thể suy diễn Biến Thể Động Tác cho [Thi Sĩ Say Rượu] sau bản cập nhật, mở rộng tầm nhìn võ học của họ.",
+            "3. Đã thêm nút bật tắt [Cài đặt - Trò chơi - Kích hoạt Chuyển động Chậm khi Quái vật Kiệt sức]. Khi được bật, việc đánh quái vật vào trạng thái [Kiệt sức] bằng một số kỹ năng nhất định sẽ kích hoạt hiệu ứng chuyển động chậm ngắn.",
+            "4. Đã điều chỉnh quy tắc Đỡ Đòn liên tiếp cho các đòn tấn công nhảy của vũ khí [Găng Tay]: giờ đây có thể Đỡ Đòn tối đa một lần, giảm từ hai lần.",
+            "5. Đã tối ưu hóa âm lượng hiệu ứng âm thanh trúng đòn của các kỹ năng Võ học [Song Đao Địa Ngục] để phù hợp với các kỹ năng võ học cơ bản.",
+            "6. Đã tối ưu hóa hiệu suất hiệu ứng hình ảnh của Kỹ năng Đặc Biệt cho Võ học [Ô Mùa Xuân Vĩnh Hằng]."
+          ],
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Ngoại Trang",
+          "items": [
+            "1. Sau bản cập nhật này, danh mục [Cảnh Cắt Chiến Thắng Nhóm] hoàn toàn mới đã ra mắt. Sau khi có được [Cảnh Cắt Chiến Thắng Nhóm], Lãng khách có thể trang bị nó thông qua [Tủ Đồ - Phụ Kiện - Cảnh Cắt Chiến Thắng] và mời bạn bè tham gia biểu diễn.",
+            "2. Đã nâng cấp hệ thống Nhuộm Tóc với các điều chỉnh mới về Độ Chuyển Màu và Điểm Nhấn. Các kiểu tóc hiện tại giờ đây hỗ trợ điều chỉnh vị trí chuyển màu, phạm vi chuyển đổi và cường độ điểm nhấn. Quy tắc tiêu thụ thuốc nhuộm như sau: Thuốc nhuộm tóc cơ bản: Ngoài chi phí nhuộm hiện tại, các điều chỉnh về Độ Chuyển Màu và Điểm Nhấn mỗi loại tiêu thụ thêm [Thuốc Nhuộm Tóc Mực Xám] ×1. Thuốc nhuộm tóc nâng cao: Ngoài chi phí nhuộm hiện tại, các điều chỉnh về Độ Chuyển Màu và Điểm Nhấn không tiêu thụ thêm nguyên liệu nào. Các kiểu tóc trong tương lai sẽ dần hỗ trợ các điều chỉnh này dựa trên thiết kế của chúng. Hãy theo dõi để biết thêm các bản lặp lại và hiệu ứng nhuộm tóc mới!",
+            "3. Đã mở rộng số ô Kế Hoạch Trang Phục từ 7 lên 12.",
+            "4. Việc chuyển đổi Kế Hoạch Trang Phục giờ đây được hỗ trợ trong [Chế Độ Khuôn Mặt] và [Chế Độ Chụp Ảnh].",
+            "5. Đã thêm tính năng chuyển đổi trang phục ngẫu nhiên khi đăng nhập vào cài đặt Tự Động Thay Đổi Trang Phục.",
+            "6. Việc lưu Kế Hoạch Trang Phục giờ đây hỗ trợ lưu các cài đặt trước về điêu khắc khuôn mặt và trang điểm tương ứng. Cũng đã tối ưu hóa giao diện Kế Hoạch Trang Phục.",
+            "7. Đã thêm [Bánh Xe Kế Hoạch Trang Phục]. Trong thế giới mở khi ngoài giao chiến, giữ [F2] để hiện [Bánh Xe Kế Hoạch Trang Phục] và nhanh chóng chuyển đổi giữa các Kế Hoạch Trang Phục đã định cấu hình (trên thiết bị di động, nhấn nút phím tắt ở góc dưới bên trái để mở bánh xe).",
+            "8. Đã thêm tính năng mới [Đặc Quyền Dũng Mãnh - Điểm Năng Lực]. Lãng khách có thể kiếm [Điểm Năng Lực] bằng cách nâng [Cấp Độ Dũng Mãnh] của họ và chi tiêu chúng trong tính năng [Quà Tặng Ngựa Quý] để kích hoạt các món quà tự chọn. Sau bản cập nhật tuần này, [Cấp Độ Dũng Mãnh] sẽ được mở rộng lên [Người Cưỡi Gió] (10.000 độ Thanh Nhã). Phần thưởng bậc bao gồm: [Điểm Năng Lực] ×1 (dùng để kích hoạt Quà Cơ Bản 1), [Sổ Tay Phi Nước Đại] ×3 (dùng để mở khóa 1 ô kỹ năng Linh Hồn Thú Cưỡi cho thú cưỡi tương ứng), và [Ngựa Trên Đường: 1 Thú Cưỡi] (tăng giới hạn đặt đồ trang trí thú cưỡi trong Kịch Bản lên 2).",
+            "9. Đã thêm tính năng [Bánh Xe Thú Cưỡi] mới. Sau bản cập nhật tuần này, Lãng khách có thể truy cập cài đặt Bánh Xe Thú Cưỡi thông qua Tủ Đồ - Thú Cưỡi. Sau khi định cấu hình, hãy giữ nút [Triệu Hồi Thú Cưỡi] để hiện Bánh Xe Thú Cưỡi và nhanh chóng chuyển đổi thú cưỡi.",
+            "10. Đã tối ưu hóa chức năng lọc và hiển thị chất lượng cho [Cảnh Cắt Chiến Thắng], hỗ trợ lọc chính xác hơn các cảnh cắt mục tiêu. Các bậc chất lượng giờ đây rõ ràng và trực quan hơn, giúp việc duyệt nhanh hơn và dễ dàng hơn.",
+            "11. Đã thêm các chức năng tìm kiếm, lọc và sắp xếp cho [Bảng Tên].",
+            "12. Đã thêm chức năng xem trước cho các vật phẩm [Bảng Tên].",
+            "13. Đã thêm thanh bên [Chi Tiết Điểm Thanh Nhã] vào giao diện [Hồ Sơ]. Nhấn vào [Điểm Thanh Nhã] để xem Điểm Giọng Nói Thầm Lặng, Dũng Mãnh Thú Cưỡi và Công Trận Võ Học.",
+            "14. Đã thêm tính năng [Cài đặt Hiển thị] dưới [Hồ Sơ - Chi Tiết Điểm Thanh Nhã], cho phép Lãng khách bật tắt khả năng hiển thị Điểm Giọng Nói Thầm Lặng, Dũng Mãnh Thú Cưỡi và Công Trận Võ Học của mình với người khác.",
+            "15. Đã thêm tab [Đồ Chơi] vào giao diện [Biểu Cảm], hỗ trợ sử dụng nhanh các món đồ chơi mua được trong [Túi]."
+          ],
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Kịch Bản, Triển Lãm và Phòng Trưng Bày",
+          "items": [
+            "Đã chuẩn bị nội dung và tính năng bổ sung cho phần Kịch Bản, Triển Lãm và Phòng Trưng Bày theo kế hoạch phát triển của bản cập nhật phiên bản 2.5."
+          ],
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Kịch bản",
+          "items": [
+            "1. Đã thêm chức năng chuyển đổi nhân vật vào [Kịch bản - Chân dung nhóm], hỗ trợ điều chỉnh nhanh vị trí và tư thế của nhân vật.",
+            "2. Đã thêm chức năng [Xem trước] vào [Kịch bản], cho phép xem trước nhanh hiệu ứng Bảng tên hồ sơ trong khi chỉnh sửa để giúp điều chỉnh vị trí nhân vật.",
+            "3. Đã thêm chức năng [Cài đặt] vào [Kịch bản] để dễ dàng điều chỉnh chất lượng đồ họa Kịch bản. Đồng thời bổ sung [Menu - Cài đặt - Đồ họa - Cài đặt đồ họa Kịch bản] để tinh chỉnh chất lượng cảnh, chất lượng kết cấu và nhiều mục khác.",
+            "4. Đã tối ưu hóa hiển thị thanh bên cho [Kịch bản - Ánh sáng tùy chỉnh], cho phép Lãng khách ghim thanh bên sang bên trái để giảm che khuất ở bên phải. Đã tối ưu hóa mô tả chi tiết cho [Kịch bản - Vũ khí] và hiệu suất cuộn của [Kịch bản - Thanh vật phẩm].",
+            "5. Đã thêm cài đặt quyền cho [Kịch bản - Áp dụng], cho phép Lãng khách tùy chỉnh xem người chơi khác có thể áp dụng thiết lập trang phục Kịch bản của họ hay không.",
+            "6. Đã thêm tính năng [Lịch sử] vào giao diện [Triển lãm - Của tôi] để ghi lại các tác phẩm đã xem, cùng với các bộ lọc cho các tác phẩm gần đây được thích và yêu thích.",
+            "7. Đã thêm tính năng [Tùy chọn] vào giao diện [Triển lãm - Đề xuất], hỗ trợ lọc các tác phẩm được đề xuất theo ngày phát hành.",
+            "8. Đã thêm mục thanh điều hướng chính và tính năng lịch sử duyệt web cho giao diện [Phòng trưng bày].",
+            "9. Đã điều chỉnh một số chức năng trong giao diện [Phòng trưng bày] và tối ưu hóa hệ thống danh sách đen. Chặn một người chơi giờ đây sẽ ngăn họ bình luận và ẩn các bình luận trước đó của họ.",
+            "10. Đã tối ưu hóa hiển thị giao diện cho [Cửa hàng rút thăm]. Phần hiển thị [Phòng trưng bày - Giao diện phổ biến/Thuốc nhuộm hot] trước đây đã được mở rộng để bao gồm nhiều mỹ phẩm hơn và được hợp nhất dưới mục [Lựa chọn phòng trưng bày], cho phép xem trước dễ dàng hơn các tổ hợp trang phục, thuốc nhuộm và các hiệu ứng khác trước khi mua."
+          ],
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Chế độ Chụp ảnh",
+          "items": [
+            "1. Đã thêm [Chế độ mặt nước]. Bật chế độ này khi đang bơi sẽ hủy trạng thái bơi, cho phép Lãng khách áp dụng các tư thế chụp ảnh và biểu cảm, cũng như điều chỉnh độ sâu của nước.",
+            "2. Hỗ trợ chuyển đổi mục tiêu của [Nguồn sáng tùy chỉnh]. Các mục tiêu áp dụng bao gồm Lãng khách, các Lãng khách khác trong ảnh nhóm và Bạn đồng hành của Lãng khách.",
+            "3. Khi chọn các mẫu trong giao diện [Chế độ chụp ảnh], Lãng khách giờ đây có thể chọn chỉ áp dụng các phong cách hình ảnh (bộ lọc, ánh sáng và thông số).",
+            "4. Đã thêm chức năng dọn dẹp chọn nhiều cho album ảnh."
+          ],
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Xã giao",
+          "items": [
+            "1. Đã tối ưu hóa biểu cảm tương tác [Hành động đồng bộ] trong [Rừng tình bạn]. Trong khi thực hiện biểu cảm [Hành động đồng bộ], các hành động như chạy nước rút, nhảy, chiến đấu, biểu cảm và chụp ảnh giờ đây được hỗ trợ để có trải nghiệm khám phá tự do hơn. Người chơi đi theo có thể thực hiện một số hành động tự do nhất định (như đi bộ độc lập, thu thập, v.v.), điều này sẽ tạm dừng [Hành động đồng bộ]; sau khi dừng các hành động này trong một khoảng thời gian nhất định, [Hành động đồng bộ] sẽ tự động tiếp tục và tìm đường quay lại người khởi tạo. Đã thêm tính năng dịch chuyển theo: sau khi người khởi tạo hoàn tất dịch chuyển, người chơi đi theo sẽ tự động dịch chuyển để đi theo.",
+            "2. Đã thêm chức năng [Xóa chưa đọc], cho phép Lãng khách xóa các huy hiệu thông báo trong tin nhắn riêng tư, loại trừ tin nhắn văn bản, tin nhắn thoại, nhãn dán/biểu cảm, phong bao đỏ và vật phẩm quà tặng.",
+            "3. Đã cài đặt [Nhấp siêu liên kết trò chuyện HUD]. Khi bị vô hiệu hóa, các siêu liên kết trong HUD trò chuyện sẽ không còn phản hồi với các cú nhấp chuột.",
+            "4. Đã tối ưu hóa trải nghiệm chặn của [Danh sách đen] và thêm chức năng [Danh sách đen - Chỉnh sửa ghi chú].",
+            "5. Đã thêm trạng thái [Trực tuyến một phần] và [Đi vắng] vào giao diện [Bạn bè - Trạng thái trực tuyến], cùng với cài đặt [Tự động chuyển sang trạng thái đi vắng].",
+            "6. Đã thêm tính năng [Cài đặt - Xã giao - Cài đặt lời mời nhóm], cho phép Lãng khách chọn lời mời trò chuyện nhóm của người chơi nào được chấp nhận.",
+            "7. Đã thêm tính năng [Lịch sử hợp tác], cho phép Lãng khách xem các thành viên đội gần đây sau khi rời khỏi [Hợp tác].",
+            "8. Đã tối ưu hóa hệ thống báo cáo cho [Sứ giả phương Đông] trong [Nhật ký Giang hồ], bổ sung các danh mục báo cáo mới và cải thiện quy trình xử lý vi phạm. Chúng tôi sẽ tiếp tục hoàn thiện các tính năng và quy trình để thúc đẩy một môi trường sáng tạo lành mạnh cùng tất cả Lãng khách."
+          ],
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Phái",
+          "items": [
+            "1. Đã thêm các tính năng [Lịch sử tuyên bố tranh cử], [Lịch sử bỏ phiếu cá nhân] và [Truy vấn phiếu bầu] vào [Bầu cử Tông chủ]. Ngoài ra, các cảnh báo rủi ro khi bỏ phiếu giờ đây được phân loại rõ ràng hơn, bổ sung các Lời nhắc cảnh báo cho các ứng viên có các vi phạm gần đây như [Báo cáo gian lận], [Hành vi hợp tác ác ý], [Nhiều lần thay đổi tuyên bố], v.v."
+          ],
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Xây dựng",
+          "items": [
+            "1. Đã tăng giới hạn [Thành phần xây dựng] trong [Lối đi mây nghỉ] từ 10.000 lên 15.000.",
+            "2. Đã thêm hỗ trợ hoàn thành một phần [Sơ đồ nhỏ] trong thế giới mở.",
+            "3. Dưới [Chế độ xây dựng - Chỉnh sửa - Nhặt lên], các tính năng nhân bản, đặt và thu hồi giờ đây được hỗ trợ. Đã thêm các chức năng đặt hàng loạt và xóa cho [Nhà cửa - Giường].",
+            "4. Đã thêm các phương pháp thu thập chế tạo cho một số thành phần [Cho thuê nhà]."
+          ],
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Các cải thiện khác",
+          "items": [
+            "1. Đã thêm tính năng [Biển báo nổi bật]: Sau bản cập nhật này, các biển báo sẽ được đánh giá định kỳ dựa trên nội dung và độ phổ biến. Khi được chọn là [Biển báo nổi bật], thời gian duy trì của nó sẽ được nhân đôi và tất cả thời gian lưu giữ thu được sau đó cũng sẽ được nhân đôi. Duy trì trạng thái [Biển báo nổi bật] có thể thúc đẩy nó lên [Biển báo lựa chọn], hoàn toàn đóng băng đồng hồ đếm ngược hết hạn của nó.",
+            "2. Đã thêm tính năng [Nhật ký đường nuốt]: Đã thêm chế độ [Nhật ký đường nuốt] dưới [Trò chuyện - Thông báo - Biển báo của tôi]. Tính năng này có các đề xuất hàng ngày về [Biển báo nổi bật] để tăng mức độ hiển thị cho các sáng tạo chất lượng cao. Lãng khách cũng có thể theo dõi người tạo biển báo, xem tất cả biển báo trên hồ sơ của họ hoặc kiểm tra biển báo của chính họ qua [Hồ sơ]. Tích lũy đủ người theo dõi và [Biển báo nổi bật] sẽ giúp Lãng khách nhận được phần thưởng hào phóng.",
+            "3. Đã thêm cài đặt [Cài đặt - Trò chơi - Điều kiện vào leo trèo] trên PC. Khi đặt thành Tiêu chuẩn hoặc Nghiêm ngặt, đã tối ưu hóa các trường hợp Lãng khách vô tình bước vào trạng thái leo trèo do kiểm tra hướng không chính xác mà không có ý định leo trèo. Ngoài ra, khi đặt thành Nghiêm ngặt, đã tăng cửa sổ dung sai lỗi để hủy việc vào trạng thái leo trèo.",
+            "4. Đã tối ưu hóa hiệu ứng bất lợi [Độc quái thú]: Sau khi bị tấn công bởi một Lãng khách đang bị [Bùng phát độc quái thú], người chơi giờ đây có thể chọn chi ra một [Mã thông báo tiền thưởng] để ban hành [Tiền thưởng điều trị bắt buộc] nhằm giúp chữa khỏi căn bệnh của họ. Ngoài ra, nếu một Lãng khách bị [Bùng phát độc quái thú] tấn công ác ý người khác, gây sát thương lớn hoặc tiêu diệt các Lãng khách khác, nhà chức trách sẽ ban hành [Tiền thưởng bắt giữ] đối với họ.",
+            "5. Đã thêm hỗ trợ tạo khung hình [XeSS]. Hỗ trợ gốc: Dòng card đồ họa Intel Arc; Hỗ trợ tương thích: các nhà cung cấp GPU khác (hiệu suất có thể thay đổi).",
+            "6. Đã tối ưu hóa hiển thị trực quan của Kỹ năng thần bí [Hơi thở của rồng: Âm ỉ], để Lãng khách chỉ nhìn thấy hiệu ứng Âm ỉ do chính họ áp dụng.",
+            "7. Đã tăng giới hạn ký tự nhập văn bản cho Biển báo.",
+            "8. Lãng khách giờ đây có thể điều chỉnh các danh mục biển báo ưa thích của họ qua [Cài đặt - Xã giao - Cài đặt biển báo - Tùy chọn nội dung]. Các danh mục ưa thích sẽ có tỷ lệ xuất hiện tăng lên, trong khi các biển báo không ưa thích hoặc bị gắn cờ độc hại sẽ có tỷ lệ xuất hiện giảm xuống.",
+            "9. Đã thêm chức năng trục vớt hàng loạt dưới [Túi - Vật phẩm sự kiện].",
+            "10. Đã chuẩn hóa kích thước của các biểu tượng phím tắt chuột và bàn phím trên PC, đồng thời điều chỉnh nhẹ vị trí của chúng."
+          ],
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Sửa lỗi",
+          "items": [
+            "1. Đã sửa lỗi trong Con đường lang thang [Đấu trường - Tàn tích xuyên bụi] khi trang bị đồng thời hai võ công Quạt hoặc hai Ô, chiến đấu sẽ chỉ tiêu thụ độ bền của [Quạt linh dược] hoặc [Ô bóng linh hồn].",
+            "2. Đã sửa lỗi trong Con đường lang thang [Đấu trường - Rừng nhận thức] nơi tính năng Thoát kẹt không thể được sử dụng trong một số trường hợp nhất định.",
+            "3. Đã sửa lỗi phụ gia Hòa hợp [Tăng trị liệu] có hiệu ứng bất thường.",
+            "4. Đã sửa lỗi hiệu ứng tự chữa lành của Kỹ năng đặc biệt [Cộng hưởng thảo dược] cho Võ công [Ô bóng linh hồn] không thể được tăng cường bởi các phụ gia Hòa hợp Kỹ năng đặc biệt.",
+            "5. Đã sửa lỗi một số [Trùm] có hoạt ảnh bất thường sau khi bị kết liễu bởi Võ công [Trống thắt lưng Hoa dòng]."
+          ],
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Sửa lỗi và Tối ưu hóa ngày 2026-12-10",
+          "items": [
+            "6. Đã khắc phục sự cố khiến [Building Components] tải quá chậm trong [Guild Base].",
+            "7. Đã khắc phục sự cố trong [Guild War] khi việc tiến hành [Guild Technique] dẫn đến hiệu ứng bùa lợi (buff) bất thường.",
+            "8. Đã khắc phục sự cố khi né tránh bằng vũ khí [Dual Blades] mà không trang bị võ công lại không tiêu hao Thể Lực (Endurance).",
+            "9. Đã tối ưu hóa hiển thị hình ảnh của Kỹ thuật Huyền bí [Dragon's Breath: Smolder], để các Lãng khách (Wanderers) chỉ nhìn thấy hiệu ứng Âm ỉ (Smolder) do chính họ áp dụng."
+          ],
+          "date": "2026-12-10"
+        }
+      ],
+      "isRolling": true,
+      "ocrPending": false
+    },
+    {
+      "id": "1225appearance",
+      "category": "appearances",
+      "version": "2.5",
+      "publishedDate": "2026-12-23",
+      "effectiveDate": "2026-12-25",
+      "originalTitle": "Version 2.5 New Appearances Overview - December 25",
+      "coverImage": "https://r.res.easebar.com/pic/20261219/92425570-40b1-4d08-b886-822706ae8bee.jpg",
+      "images": [
+        "https://r.res.easebar.com/pic/20261219/b83343b8-615f-40c0-8e6f-a0034a8b2158.png",
+        "https://r.res.easebar.com/pic/20261219/c0477788-fa66-4bfb-b407-de13d95e41b1.png",
+        "https://r.res.easebar.com/pic/20261219/cc456573-9f14-43d4-9d60-bfda8ab5b3cb.png",
+        "https://r.res.easebar.com/pic/20261219/488d7b30-524d-49b4-8030-708a32769906.png",
+        "https://r.res.easebar.com/pic/20261219/1dbe1a0f-7079-4b10-a124-396f636f7df2.png",
+        "https://r.res.easebar.com/pic/20261219/035e2a46-30c3-43bd-8809-e058cb301e1e.png",
+        "https://r.res.easebar.com/pic/20261219/15f1b3a6-0dc7-4263-ba18-23936c6a572b.png",
+        "https://r.res.easebar.com/pic/20261219/216ae399-bf7c-4819-a4a8-415b5ad7b81c.png",
+        "https://r.res.easebar.com/pic/20261219/c0398ff1-83b9-4c98-a7dc-78d12ea3d7ac.png",
+        "https://r.res.easebar.com/pic/20261219/62dcc6c6-5961-4d59-9e61-a33946f34922.png",
+        "https://r.res.easebar.com/pic/20261219/03fbefba-3f8c-4e31-853c-e05e0f75d76a.png",
+        "https://r.res.easebar.com/pic/20261219/c7bdb5b6-b4dc-4e49-8e36-dc340a718e3a.png",
+        "https://r.res.easebar.com/pic/20261219/2b9973c6-e990-44d1-b0e5-3fd03e50765a.png",
+        "https://r.res.easebar.com/pic/20261219/a0e8773c-74bc-4b51-9697-743bf5570da9.png",
+        "https://r.res.easebar.com/pic/20261219/1c051598-3825-48a4-bdcf-9d8d61f4cd22.png",
+        "https://r.res.easebar.com/pic/20261219/ca1786a1-e0fc-4f23-bca5-50d82b1a5dc3.png",
+        "https://r.res.easebar.com/pic/20261219/66bf58d7-c21c-40ed-946e-9f08c0d1db87.png",
+        "https://r.res.easebar.com/pic/20261208/55e41ff6-2c20-4019-8214-2c29c43f7d22.jpg"
+      ],
+      "source": {
+        "title": "Version 2.5 New Appearances Overview - December 25",
+        "url": "https://www.wherewindsmeetgame.com/news/official/1225appearance.html"
+      },
+      "contentHash": "98dc7898756e8567",
+      "title": "Tổng quan ngoại trang mới phiên bản 2.5 - 25 tháng 12",
+      "summary": "Bài viết giới thiệu chi tiết về loạt ngoại trang, tọa kỵ và hiệu ứng kỹ năng mới sẽ ra mắt trong phiên bản 2.5 cập nhật ngày 25 tháng 12. Người chơi có cơ hội sở hữu các vật phẩm giới hạn thông qua sự kiện rút thưởng và cửa hàng trong game.",
+      "sections": [
+        {
+          "title": "[Dragon's Vigil]",
+          "items": [
+            "Rồng thiêng bay lượn nơi hoang dã, ban phúc cho một năm dưới bầu trời bình yên; ngọn lửa rực cháy thiêu đốt màn đêm, bảo vệ cõi nhân gian với sức mạnh kiên định.",
+            "Bộ [Dragon's Vigil] mới sẽ khả dụng sau bản cập nhật ngày 25 tháng 12 đến hết ngày 25 tháng 1 năm 2027 (UTC+8)!",
+            "Bộ ngoại trang hỗ trợ tùy chỉnh và nhuộm màu riêng biệt cho áo/quần, đồng thời bao gồm trang điểm mắt hai màu.",
+            "Sử dụng [Felicitous Melody] để rút thưởng trong sự kiện giới hạn thời gian [Echoes of New Year] nhằm có cơ hội nhận bộ ngoại trang cùng các phần thưởng hiếm khác!"
+          ]
+        },
+        {
+          "title": "[Spring's Harbinger]",
+          "items": [
+            "Chú hươu thuần khiết dạo bước trong ánh trắng rạng rỡ, bao phủ bởi ánh sáng thiên đường. Một tiếng kêu nhẹ nhàng hạ xuống như mưa, vang vọng sâu trong thung lũng rợp bóng.",
+            "Bộ [Spring's Harbinger] mới sẽ khả dụng sau bản cập nhật ngày 25 tháng 12 đến hết ngày 25 tháng 1 năm 2027 (UTC+8)!"
+          ]
+        },
+        {
+          "title": "[Radiant Dawnstrider]",
+          "items": [
+            "Bên dòng sông Heng cư ngụ một linh lộc. Bộ lông mang chín sắc màu; gạc tỏa ánh sáng hồng nhạt.",
+            "Tọa kỵ [Radiant Dawnstrider] mới sẽ khả dụng trong Cửa hàng Rút thưởng sau bản cập nhật phiên bản ngày 25 tháng 12!",
+            "Tọa kỵ này hỗ trợ tính năng [Ride Together] và sở hữu bộ kỹ năng độc quyền: [Cloud Stride], [Wind Stride], [Harmonic Echo], và [Wave Stride], cùng với biểu cảm [Blessed Boughs].",
+            "Nó cũng bao gồm các Đạo cụ Kịch bản độc quyền và cho phép tạo Kịch bản riêng của bạn chỉ với một lần nhấn."
+          ]
+        },
+        {
+          "title": "[Soaring Plumage: Azure]",
+          "items": [
+            "Một loài chim thần thánh bay lượn không biên giới, mang theo những biển sao ánh sáng.",
+            "Hiệu ứng hình ảnh kỹ năng [Nameless Sword] mới [Soaring Plumage: Azure] sẽ khả dụng trong Cửa hàng Rút thưởng sau bản cập nhật ngày 25 tháng 12!"
+          ]
+        },
+        {
+          "title": "[Duskgem: Tipsy Solace] & [Duskgem: Frost Falcon]",
+          "items": [
+            "Cùng nhau cạn chén để xua tan nỗi sầu mùa xuân, với những thẻ rượu làm từ hoa và lá; roi lụa trắng vút lên khi sương giá ập đến, một con chim ưng vẽ lướt qua bầu trời.",
+            "Skin Song đao [Duskgem: Tipsy Solace] & Skin Găng tay [Duskgem: Frost Falcon] mới sẽ khả dụng với ưu đãi giảm giá giới hạn thời gian sau bản cập nhật ngày 25 tháng 12, kéo dài đến hết ngày 22 tháng 2 năm 2027!"
+          ]
+        },
+        {
+          "title": "[Gliding Otter]",
+          "items": [
+            "Rái cá cầu nguyện cho nhiều sự sung túc; hãy cùng tham gia để có một chuyến lướt đi vừa mượt mà vừa may mắn!",
+            "Tọa kỵ [Gliding Otter] mới sẽ khả dụng vào ngày 25 tháng 12 lúc 00:00 (UTC+8)!"
+          ]
+        },
+        {
+          "title": "[Twin Swallows]",
+          "items": [
+            "Qua hàng liễu xanh nơi gió thổi, đôi én lướt qua lại.",
+            "Bộ Ngoại trang [Twin Swallows] mới sẽ khả dụng vào ngày 25 tháng 12 lúc 00:00 (UTC+8)!"
+          ]
+        },
+        {
+          "title": "[Silken Jadebreak]",
+          "items": [
+            "Đừng để vẻ ngoài mỏng manh đánh lừa. Nó cắt cực sạch và cực nhanh.",
+            "Ngoại trang hiệu ứng Kỹ năng Bí truyền [Talon Strike] mang tên [Silken Jadebreak] sẽ khả dụng vào ngày 25 tháng 12 lúc 00:00 (UTC+8), kèm theo các ưu đãi giảm giá giới hạn thời gian đến ngày 25 tháng 1 năm 2027!"
+          ]
+        }
+      ],
+      "isRolling": false,
+      "ocrPending": false
+    },
+    {
+      "id": "1218update",
+      "category": "overview",
+      "version": "2.5",
+      "publishedDate": "2026-12-16",
+      "effectiveDate": "2026-12-18",
+      "originalTitle": "[Blossoms in Bloom] Version 2.5 Update Overview - December 18",
+      "coverImage": "https://r.res.easebar.com/pic/20261216/1717531f-5ed8-49ae-8f12-36f4bf734f7e.jpg",
+      "images": [
+        "https://r.res.easebar.com/pic/20261216/aa232388-8974-4b4b-8b85-1f11e912dbd7.png",
+        "https://r.res.easebar.com/pic/20261208/55e41ff6-2c20-4019-8214-2c29c43f7d22.jpg"
+      ],
+      "source": {
+        "title": "[Blossoms in Bloom] Version 2.5 Update Overview - December 18",
+        "url": "https://www.wherewindsmeetgame.com/news/official/1218update.html"
+      },
+      "contentHash": "f1fa8914675ff767",
+      "title": "Tổng quan Cập nhật Phiên bản 2.5 - 18 tháng 12",
+      "summary": "Bản cập nhật Phiên bản 2.5 mang đến sự kiện [Echoes of New Year], các trang phục mới như [Galloping Fortune] và [Layered Twilight], kiểu tóc giới hạn [Whisper of Spring], hiệu ứng kỹ năng bí truyền, cùng tính năng dọn dẹp bộ nhớ di động mới.",
+      "sections": [
+        {
+          "title": "Sự kiện Vọng Âm Năm Mới ([Echoes of New Year])",
+          "items": [
+            "Thời gian sự kiện: Từ 05:00:00 ngày 18 tháng 12 năm 2026 đến 04:59:59 ngày 25 tháng 1 năm 2027.",
+            "Chi tiết sự kiện: Lãng khách có thể tham gia sự kiện [Echoes of New Year] để nhận Kinh nghiệm Cống hiến và tăng cấp bằng cách hoàn thành nhiệm vụ.",
+            "Đạt các mốc kinh nghiệm cụ thể sẽ nhận được phần thưởng hào phóng, bao gồm Vật phẩm Rút thưởng: [Felicitous Melody] ×10, Phiếu giảm giá Trang phục Chỉ định: [Melody Coupon: New Spring] ×2, và Ấn ký: [Guiding Carp].",
+            "Lãng khách cũng có thể mở khóa Cống hiến Tinh nhuệ của sự kiện với giá $0.99 để lập tức nhận Bộ trang phục: [Stalwart Virtue], cùng với các phần thưởng thăng cấp bổ sung bao gồm [Felicitous Melody] ×10, [Melody Coupon: New Spring] ×3, và Danh hiệu Anh hùng: [Blessings Bestowed].",
+            "Xin lưu ý: [Felicitous Melody] chỉ có thể được nhận sau khi sự kiện rút thưởng mở ra. Nó có thể được sử dụng để rút thưởng sự kiện và sẽ được thu hồi sau khi sự kiện kết thúc."
+          ]
+        },
+        {
+          "title": "Bộ trang phục mới: [Galloping Fortune]",
+          "items": [
+            "Thời gian mở bán: 05:00:00 ngày 18 tháng 12 năm 2026.",
+            "Trang phục mới: Truy cập [Cửa hàng] để mua Bộ trang phục hoàn toàn mới: [Galloping Fortune] với giá 2.580 [Echo Bead], bao gồm phần thưởng thêm Ảnh đại diện Người chơi: [Galloping Fortune].",
+            "Để tự do phối đồ hơn, Bộ trang phục: [Galloping Fortune] hỗ trợ tách rời áo/quần và nhuộm màu.",
+            "Lãng khách cũng có thể nhận tới 5 phiếu [Melody Coupon: New Spring] từ sự kiện [Echoes of New Year] để mua bộ trang phục này với giá thấp nhất là 1.280 [Echo Bead].",
+            "Sự kiện [Echoes of New Year] kết thúc vào lúc 05:00:00 ngày 25 tháng 1 năm 2027. Các phiếu [Melody Coupon: New Spring] đã nhận chỉ có thể được sử dụng để mua Bộ trang phục: [Galloping Fortune]."
+          ]
+        },
+        {
+          "title": "Giới hạn thời gian: Tóc [Whisper of Spring]",
+          "items": [
+            "Thời gian mở bán: Từ 05:00:00 ngày 18 tháng 12 năm 2026 đến 04:59:59 ngày 18 tháng 3 năm 2027.",
+            "Trang phục mới: Truy cập [Cửa hàng Rút thưởng] để đổi 1 [Harmonic Core] lấy Kiểu tóc hoàn toàn mới: [Whisper of Spring].",
+            "Trang phục này có sẵn trong thời gian giới hạn 90 ngày, hỗ trợ nhuộm màu và bao gồm phần thưởng thêm Ảnh đại diện Động: [Whisper of Spring]."
+          ]
+        },
+        {
+          "title": "Ưu đãi giới hạn: Hiệu ứng hình ảnh Trúc Sáng Trăng ([Moonlit Bamboo VFX - Flute of the Tides])",
+          "items": [
+            "Thời gian: 00:00:00 ngày 20 tháng 12 năm 2026.",
+            "Đến [Rút thưởng - Cửa hàng Vọng âm] để đổi Hiệu ứng Kỹ năng Bí truyền [Flute of the Tides]: [Moonlit Bamboo] với giá ưu đãi giới hạn là 2 [Sound Jade].",
+            "Xin lưu ý rằng mức giảm giá này kết thúc vào lúc 04:59:59 ngày 1 tháng 2 năm 2027, sau đó giá sẽ trở lại mức ban đầu là 3 [Sound Jade]."
+          ]
+        },
+        {
+          "title": "Nâng cấp Hiệu ứng Kỹ năng Bí truyền ([Mystic Skill VFX Upgrade])",
+          "items": [
+            "Thưởng mua lại: Sau khi mở khóa Hiệu ứng Kỹ năng Bí truyền Rút thưởng, việc mở khóa thêm một Hiệu ứng Rút thưởng khác cho cùng Kỹ năng Bí truyền sẽ cấp [Mystic Skill VFX Discount Voucher] ×1.",
+            "Nó có thể được áp dụng cho Hiệu ứng Kỹ năng Bí truyền được khôi phục về giá gốc 3 [Sound Jade] để giảm giá 1 [Sound Jade].",
+            "Xin lưu ý rằng [Mystic Skill VFX Discount Voucher] có hiệu lực trong 90 ngày; nếu bạn sở hữu tất cả các Hiệu ứng Kỹ năng Bí truyền Rút thưởng hiện tại khi mở khóa, phiếu giảm giá sẽ được nâng cấp thành hiệu lực vĩnh viễn.",
+            "[Phục hồi Giảm giá Kỹ năng Bí truyền]: Mua Hiệu ứng Kỹ năng Bí truyền với giá gốc 3 [Sound Jade] sẽ cộng thêm 1 lần thử [Mystic Skill Discount Recovery] (tất cả các giao dịch mua lịch sử sẽ được áp dụng hồi tố sau bản cập nhật).",
+            "Bằng cách tiêu thụ 1 lần thử phục hồi và một [Mystic Skill VFX Discount Voucher] hợp lệ, bạn có thể trực tiếp phục hồi 1 [Sound Jade]."
+          ]
+        },
+        {
+          "title": "Ưu đãi giới hạn: Bộ trang phục [Layered Twilight]",
+          "items": [
+            "Thời gian mở bán: 00:00:00 ngày 20 tháng 12 năm 2026.",
+            "Trang phục mới: Đến [Cửa hàng] để mua Bộ trang phục mới: [Layered Twilight] với giá ưu đãi 300 [Echo Bead] (giá gốc: 680 [Echo Bead]).",
+            "Để lãng khách có thêm tự do phối đồ, Bộ trang phục: [Layered Twilight] hỗ trợ tách rời áo và quần cũng như nhuộm màu."
+          ]
+        },
+        {
+          "title": "Giao diện Trống Lắc mới: [Pounding Sweetness]",
+          "items": [
+            "Đến [Cửa hàng] để mua Giao diện Vũ khí Trống Lắc mới: [Pounding Sweetness] với giá 60 [Echo Bead]."
+          ]
+        },
+        {
+          "title": "Dọn dẹp Bộ nhớ Di động",
+          "items": [
+            "Tính năng Dọn dẹp Bộ nhớ Di động hiện đã trực tuyến.",
+            "Phiên bản: 1.15.8.65321.",
+            "Giải phóng an toàn tới khoảng 10 GB dung lượng lưu trữ."
+          ]
+        }
+      ],
+      "isRolling": false,
+      "ocrPending": false
+    },
+    {
+      "id": "1218appearance",
+      "category": "appearances",
+      "version": "2.5",
+      "publishedDate": "2026-12-16",
+      "effectiveDate": "2026-12-18",
+      "originalTitle": "Version 2.5 New Appearances Overview - December 18&20",
+      "coverImage": "https://r.res.easebar.com/pic/20261216/e746c03e-6b91-4cf7-94b9-c1c63010a2b5.jpg",
+      "images": [
+        "https://r.res.easebar.com/pic/20261216/1cc375f0-874f-4263-b80e-d33417fd43c7.png",
+        "https://r.res.easebar.com/pic/20261216/77d2f9fb-c9e2-4dba-b061-70c043f26772.png",
+        "https://r.res.easebar.com/pic/20261216/98c9f55e-f64b-49ed-9243-a7787dc53b91.png",
+        "https://r.res.easebar.com/pic/20261216/ddb719da-2a41-444a-8e5b-1ce1806c647b.png",
+        "https://r.res.easebar.com/pic/20261216/7c6afb35-539f-478f-99ab-c7186442e0e9.png",
+        "https://r.res.easebar.com/pic/20261216/21f1f04c-26da-4ae5-9678-203b48ff035b.png",
+        "https://r.res.easebar.com/pic/20261216/65b8ea1b-0ea2-4b03-882c-525386945e01.png",
+        "https://r.res.easebar.com/pic/20261216/cac9b95d-e372-459f-87a4-4e94c77fd39e.png",
+        "https://r.res.easebar.com/pic/20261216/aa4a7a6b-a472-434d-9ab9-d7f5022cd585.png",
+        "https://r.res.easebar.com/pic/20261216/70534a86-1378-4ef6-adec-e46831b0b607.png",
+        "https://r.res.easebar.com/pic/20261216/3c8f4a5e-6166-4a2e-85dd-a3b35b8cdb12.png",
+        "https://r.res.easebar.com/pic/20261208/55e41ff6-2c20-4019-8214-2c29c43f7d22.jpg"
+      ],
+      "source": {
+        "title": "Version 2.5 New Appearances Overview - December 18&20",
+        "url": "https://www.wherewindsmeetgame.com/news/official/1218appearance.html"
+      },
+      "contentHash": "368a6496ac8e2ea8",
+      "title": "Tổng quan Ngoại trang Phiên bản 2.5 - 18 & 20 tháng 12",
+      "summary": "Bài viết cung cấp thông tin chi tiết về các bộ ngoại trang, kiểu tóc, hiệu ứng kỹ năng và vật phẩm mới sẽ ra mắt trong Where Winds Meet vào các ngày 18 và 20 tháng 12.",
+      "sections": [
+        {
+          "title": "[Galloping Fortune] + [Whisper of Spring]",
+          "items": [
+            "Móng ngựa phủ tuyết gõ cửa vận may, ánh trăng rót vào những chiếc cốc vàng.",
+            "Ngoại trang mới [Galloping Fortune] sẽ chính thức ra mắt từ ngày 18 tháng 12 lúc 5:00 (UTC+8)!",
+            "Kiểu tóc mới [Whisper of Spring] sẽ có mặt tại Cửa hàng Rút thưởng từ ngày 18 tháng 12 lúc 5:00 đến ngày 18 tháng 3 năm 2027 lúc 4:59 (UTC+8)!"
+          ]
+        },
+        {
+          "title": "[Stalwart Virtue]",
+          "items": [
+            "Bão sa mạc thổi qua những bãi cát Hà Tây, nơi tấm áo bào đỏ vàng tỏa sáng khí phách võ hiệp.",
+            "Sự kiện giới hạn thời gian [Echoes of New Year] bắt đầu vào ngày 18 tháng 12 lúc 5:00 (UTC+8)! Tham gia sự kiện để nhận phần thưởng hào phóng và mở khóa cấp cao để nhận ngoại trang mới [Stalwart Virtue]!"
+          ]
+        },
+        {
+          "title": "[Flute of the Tides: Moonlit Bamboo]",
+          "items": [
+            "Trời đất là bàn cờ; mỗi nước đi đều đầy tao nhã. Ánh trăng lay động rặng tre, trong khi tiếng sáo xua tan mây trời.",
+            "Hiệu ứng hình ảnh kỹ năng thần bí [Flute of the Tides: Moonlit Bamboo] sẽ ra mắt vào ngày 20 tháng 12 lúc 00:00 (UTC+8), kèm theo ưu đãi giảm giá trong thời gian giới hạn cho đến ngày 1 tháng 2 năm 2027!"
+          ]
+        },
+        {
+          "title": "[Layered Twilight]",
+          "items": [
+            "Mây mùa thu tụ hội khi hoàng hôn buông xuống, và cái lạnh dịu nhẹ len lỏi vào màn đêm tĩnh lặng.",
+            "Ngoại trang mới [Layered Twilight] sẽ có sẵn với mức giá ưu đãi vào ngày 20 tháng 12 lúc 00:00 (UTC+8)!"
+          ]
+        },
+        {
+          "title": "[Pounding Sweetness]",
+          "items": [
+            "Bánh gạo ngọt là một niềm vui thuần khiết, nhưng mỗi miếng ăn lại mang theo sức nặng. Các đệ tử của Gánh hát Mặt nạ, hãy đánh trống nhẹ tay và thưởng thức với sự cẩn trọng!",
+            "Ngoại trang vũ khí Trống Yêu (Waist Drum) mới [Pounding Sweetness] sẽ ra mắt vào ngày 20 tháng 12 lúc 00:00 (UTC+8)!"
+          ]
+        }
+      ],
+      "isRolling": false,
+      "ocrPending": false
+    },
+    {
+      "id": "1216devletter",
+      "category": "dev_letter",
+      "version": "2.5",
+      "publishedDate": "2026-12-16",
+      "effectiveDate": "2026-12-16",
+      "originalTitle": "Dev Letter | A New Era Beyond: Setting Sail from Jiangnan",
+      "coverImage": "https://r.res.easebar.com/pic/20261216/ba75eda2-e638-4bad-ae44-d8e6e763af6e.png",
+      "images": [
+        "https://r.res.easebar.com/pic/20261216/33e8d9d6-3cd8-4b2e-9447-34122b62f222.png",
+        "https://r.res.easebar.com/pic/20261216/72a6a47f-09d2-4ac7-9d85-ada5363d2267.jpg",
+        "https://r.res.easebar.com/pic/20261216/2ba42388-30e8-4cdf-93dc-0bdc0197b055.jpg",
+        "https://r.res.easebar.com/pic/20261216/eee3fdba-ebf3-49f3-a110-e671907c1880.jpg",
+        "https://r.res.easebar.com/pic/20261216/6212d326-caab-4141-8a73-63dcefddb2b6.jpg",
+        "https://r.res.easebar.com/pic/20261216/b408246d-d723-459e-8e62-d03639880e27.jpg",
+        "https://r.res.easebar.com/pic/20261216/0c8b8328-00a0-4e35-af9e-ea51e3ed3949.jpg",
+        "https://r.res.easebar.com/pic/20261216/6be9b594-5e28-48f1-ae3a-295c27e92524.jpg",
+        "https://r.res.easebar.com/pic/20261216/89bed240-f530-4fcf-a187-dedb5d0977b5.jpg",
+        "https://r.res.easebar.com/pic/20261216/ed30b6ed-6bb3-4ed2-b007-6b2c38e20ffa.jpg",
+        "https://r.res.easebar.com/pic/20261216/05843515-fb04-4f7b-b2f7-c491519b1092.jpg",
+        "https://r.res.easebar.com/pic/20261216/fb56686b-0508-4778-808b-7145258a4ed3.jpg",
+        "https://r.res.easebar.com/pic/20261216/fb0179e1-61b6-4606-aa5d-f99f3de9843f.jpg",
+        "https://r.res.easebar.com/pic/20261216/54a2035c-3f50-4727-9774-04dbd9b8328b.jpg",
+        "https://r.res.easebar.com/pic/20261216/1c35fac8-b7ff-42df-9cb5-4ef5855054a5.jpg",
+        "https://r.res.easebar.com/pic/20261216/266e63b1-6f56-4b5d-a0e2-2d9c80241ef4.jpg",
+        "https://r.res.easebar.com/pic/20261216/f5452595-1888-4d70-a95a-73c2ce9ffd79.jpg",
+        "https://r.res.easebar.com/pic/20261216/3438ccb1-6bc8-4013-adcf-48af3b02f08e.jpg",
+        "https://r.res.easebar.com/pic/20261216/9f719353-08a0-4e3c-9951-9f84fdcab47d.jpg",
+        "https://r.res.easebar.com/pic/20261216/2f11f171-dc59-4349-bbf0-00f1b4dc9dda.jpg",
+        "https://r.res.easebar.com/pic/20261216/89b1c4bc-1ace-4375-908d-8aea5bb5037f.jpg",
+        "https://r.res.easebar.com/pic/20261216/bc69be06-df20-4ff4-9af0-5e654bac0def.jpg",
+        "https://r.res.easebar.com/pic/20261216/24a4253b-86ac-4d82-b99e-684ac5660aaf.png",
+        "https://r.res.easebar.com/pic/20261216/559f9128-24a7-445a-989f-90603d4a2689.png"
+      ],
+      "source": {
+        "title": "Dev Letter | A New Era Beyond: Setting Sail from Jiangnan",
+        "url": "https://www.wherewindsmeetgame.com/news/official/1216devletter.html"
+      },
+      "contentHash": "1f38cfd7480f77c3",
+      "title": "Thư từ nhà phát triển | Kỷ nguyên mới vượt giới hạn: Ra khơi từ Giang Nam",
+      "summary": "Bài viết giới thiệu bản mở rộng quy mô lớn nhất [Jiangnan] ra mắt vào ngày 25 tháng 12, mở ra kỷ nguyên mới cho Where Winds Meet với sáu trụ cột vượt giới hạn về khám phá, thử thách, lối chơi, chiến đấu, sự đắm chìm và giang hồ.",
+      "sections": [
+        {
+          "title": "Mở đầu kỷ nguyên mới",
+          "items": [
+            "Trong suốt năm qua, chúng tôi đã đồng hành cùng các lữ khách từ khắp nơi trên thế giới, biến vô số cuộc kỳ ngộ thành những ký ức chung trân quý.",
+            "Nhờ sự ủng hộ kiên định của các bạn, Where Winds Meet đã giành được giải thưởng tại The Game Awards năm nay.",
+            "Chúng tôi bày tỏ lòng biết ơn sâu sắc nhất tới từng lữ khách vì đã giúp võ hiệp tỏa sáng rực rỡ trên sân khấu toàn cầu.",
+            "Ngay từ những ngày đầu, tầm nhìn của chúng tôi là kiến tạo một thế giới mở giàu đượm tinh thần võ hiệp phương Đông đích thực, vô biên và tự do.",
+            "Bước sang năm thứ hai, chúng tôi hướng tới việc liên tục vượt qua các ranh giới và quy ước hiện có, mở rộng tầm nhìn, đào sâu cốt truyện và đa dạng hóa trải nghiệm trong giang hồ này.",
+            "Định hướng bởi tham vọng đó, chúng tôi đã chọn một chủ đề mang tính định hình duy nhất cho hành trình phía trước: [Beyond].",
+            "Vào ngày 25 tháng 12, bản mở rộng quy mô lớn nhất từ trước đến nay của chúng tôi, [Jiangnan], sẽ chính thức ra mắt, mở ra một kỷ nguyên mới của Where Winds Meet.",
+            "Sáu trụ cột sẽ định hình hành trình mới này: [Venture Beyond], [Challenge Beyond], [Gameplay Beyond], [Combat Beyond], [Immersion Beyond], và [Jianghu Beyond].",
+            "Trong khi bảo tồn trải nghiệm võ hiệp cốt lõi, chúng tôi tìm kiếm những thay đổi đổi mới đối với trải nghiệm khám phá, tường thuật và chiến đấu mà trò chơi mang lại, cũng như nuôi dưỡng các chủ đề, cơ chế và nghệ thuật mới, tất cả đều phát triển từ cội nguồn võ hiệp của chúng tôi."
+          ]
+        },
+        {
+          "title": "Venture Beyond: Kỷ nguyên Giang Nam, Thế giới bao trùm tất cả",
+          "items": [
+            "Một mặt của Giang Nam là nước, với các con sông và hồ nước đan xen chở thuyền buôn trên hành trình của họ, trong khi người dân xây dựng cuộc sống dọc theo những bờ hồ mờ sương.",
+            "Mặt khác của Giang Nam là lửa, khi ngọn lửa chiến tranh từ Trung Nguyên quét về phía nam, và những mối thù gia tộc cũ cùng tham vọng ấp ủ ngầm phát triển bên dưới lớp vỏ thịnh vượng.",
+            "Trong thế giới võ hiệp, Giang Nam luôn vượt xa những lầu gác sương mờ và kênh rạch thanh bình.",
+            "Những con kênh nhộn nhịp của Hàng Châu, những dị tượng của Cô Tô, và tinh thần đặc trưng của Kim Lăng hòa quyện để tạo nên bức tranh muôn màu rộng lớn của Giang Nam.",
+            "Các khu vực độc lập như thành Vị Dương sẽ tiếp tục mở rộng biên giới khám phá của bạn.",
+            "Chúng tôi cũng mời ba bậc thầy huyền thoại đằng sau kiệt tác võ hiệp kinh điển Ngoạ Hổ Tàng Long để truyền sức tưởng tượng võ thuật điện ảnh vào Giang Nam.",
+            "Người chiến thắng giải Oscar Michelle Yeoh tham gia cùng chúng tôi với tư cách là [Global Martial Arts Grandmaster]; Giám đốc nghệ thuật đoạt giải Oscar Tim Yip giữ vai trò Tư vấn thẩm mỹ Giang Nam, đóng góp trực tiếp vào thiết kế màn chơi và môi trường; và Đạo diễn chỉ đạo hành động nổi tiếng thế giới Yuen Woo-ping tiếp tục đảm nhận vai trò Cố vấn hành động toàn cầu.",
+            "Cùng nhau, từ thẩm mỹ đến chiến đấu, họ giúp chúng tôi trau dồi linh hồn và tinh thần của giang hồ này.",
+            "Mục tiêu của chúng tôi là liên tục đẩy lùi ranh giới, kết nối phong tục, dòng dõi văn hóa và các hình thức biểu đạt nghệ thuật.",
+            "Bằng cách thoát khỏi các giới hạn thể loại thông thường, chúng tôi hy vọng xây dựng một trải nghiệm võ hiệp thế giới mở rộng lớn và đa dạng hơn."
+          ]
+        },
+        {
+          "title": "Challenge Beyond: Con đường rẽ nhánh, Dũng cảm đối mặt lưới âm mưu",
+          "items": [
+            "Một bước đột phá thực sự trong thiết kế thử thách và màn chơi có ý nghĩa lớn hơn là quy mô đơn thuần, đòi hỏi sự đại tu về cấu trúc tường thuật, bố cục không gian và cơ chế trò chơi.",
+            "Giang Nam giới thiệu một cốt truyện phân nhánh dạng lưới mở với nhiều kết thúc, cùng các nhân vật mang trong mình quá khứ và lòng trung thành riêng, câu chuyện của họ đan xen để thúc đẩy thế giới tiến lên.",
+            "Mọi lựa chọn bạn đưa ra sẽ để lại dấu ấn trên kết quả cuối cùng.",
+            "Trong phần [Campaign], chúng tôi muốn thoát khỏi lối chơi tuyến tính truyền thống, đan xen khám phá, suy luận, săn bắn và sinh tồn thành một cuộc phiêu lưu thống nhất.",
+            "Chiến dịch hoàn toàn mới [Blood and Silk] đứng vững là bản đồ thử thách lớn nhất của chúng tôi cho đến nay, trải dài trên sáu khu vực kết nối với nhau và mang lại khoảng 15 giờ chơi game đắm chìm.",
+            "Trong vai chàng trai trẻ Trần Tử Hi, bạn sẽ đào sâu vào vụ thảm sát cách đây hai mươi năm, lần theo manh mối từng bước một hoặc vạch ra con đường của riêng mình, chắp vá sự thật bị chôn vùi giữa những ngọn núi sâu nơi cây xanh tươi tốt đan xen với mục nát.",
+            "[Into the Green] theo chân cuộc săn đuổi hiểm nghèo qua biển tre, với các chủ đề trực quan kết hợp thẩm mỹ tre mang tính biểu tượng của Tim Yip, biến cuộc đấu tay đôi huyền thoại từ Ngoạ Hổ Tàng Long thành một thử thách tương tác cho các lữ khách.",
+            "Nhảy giữa các thân tre, bước nhẹ nhàng qua ngọn cây, và tham gia vào cuộc rượt đuổi nghẹt thở giữa bóng râm và sương mù thay đổi.",
+            "[Shore A-crowded] mở rộng xung đột vượt ra ngoài các đối thủ phàm trần thành một trận chiến chống lại chính thiên nhiên, nơi các lữ khách sẽ sử dụng kỹ năng võ thuật của mình để sinh tồn trước những đợt triều cường bạo lực và đối mặt trực diện với sóng dữ, tìm kiếm sự sinh tồn và giải pháp với một môi trường thay đổi liên tục."
+          ]
+        },
+        {
+          "title": "Gameplay Beyond: Ngàn gương mặt, Định nghĩa lại sự tự do",
+          "items": [
+            "Xuyên suốt lịch sử, một trong những sức hút quyến rũ nhất của giang hồ nằm ở khả năng vô tận và sự tự do không bị định nghĩa.",
+            "Với [Beyond], chúng tôi muốn mở rộng sự tự do này cho cả thể hình lẫn danh tính, cho phép mọi lữ khách tự vạch ra lối sống riêng cho mình.",
+            "Đầu tiên là tự do về [Physique], với hệ thống tùy chỉnh thể hình mở rộng sắp ra mắt.",
+            "Dựa trên nền tảng cơ bản của một võ sư, các lữ khách có thể định hình ngoại hình qua các nguyên mẫu như Săn chắc, Vững chãi, Cơ bắp và Nhanh nhẹn, cùng với các điều chỉnh chi tiết về kết cấu da, cấu trúc xương và độ nét cơ bắp.",
+            "Thể hình của bạn cũng sẽ thích ứng linh hoạt với các hành động của bạn khắp thế giới mở, để hành trình giang hồ cá nhân của bạn để lại dấu ấn ngay trên hình hài của chính bạn.",
+            "Hơn nữa, sự thay đổi về thể hình sẽ dần tích hợp vào các trải nghiệm chiến đấu rộng lớn hơn, mở khóa những khả năng mới mẻ cho võ thuật của bạn.",
+            "Danh tính và lối chơi sẽ chứng kiến những khả năng lớn hơn nữa.",
+            "Vào ngày 25 tháng 12, [Game of Fates] giới thiệu một cuộc thi lớn về nhập vai và suy luận chiến thuật, nơi các lữ khách sẽ được phân ngẫu nhiên một trong 23 danh tính độc đáo thuộc ba phe phái lớn, theo đuổi mục tiêu riêng trong một vụ án chưa được giải quyết từ mười lăm năm trước.",
+            "Thông qua quan sát, suy luận và tranh luận công khai, bạn phải phân biệt bạn thù để khám phá sự thật, với chế độ hỗ trợ ghép nối nhiều người chơi, chơi đơn và phòng tùy chỉnh.",
+            "Vào năm 2027, chúng tôi sẽ giới thiệu cách chơi thứ ba bên cạnh chế độ chơi đơn và nhiều người chơi: [Saga Mode], nơi các lữ khách có thể bước vào các danh tính giang hồ khác nhau hoặc thậm chí nắm quyền chỉ huy với tư cách là lãnh đạo phe phái, lao vào tâm điểm của các cuộc tranh chấp hỗn loạn và thay đổi hướng đi của giang hồ thông qua lựa chọn của chính họ."
+          ]
+        },
+        {
+          "title": "Combat Beyond: Truyền thể hình vào hình thái, Tấn công có sức nặng",
+          "items": [
+            "Sự tự do về thể hình giờ đây mở rộng trực tiếp vào sức nóng của chiến trận, với [Panlong Staff] đánh dấu một bước đột phá chưa từng có khi trở thành vũ khí đầu tiên mở khóa các chiêu thức riêng biệt dựa trên thể hình được chọn của lữ khách.",
+            "Được liên kết bằng một sợi xích nối giữa gậy dài và gậy ngắn, vũ khí tập trung vào các đòn đánh tích tụ và biến đổi năng động, cho phép bạn chuyển đổi linh hoạt giữa hình thái gậy cứng và xích tiêu để chi phối nhịp độ công thủ.",
+            "Với cùng một [Panlong Staff], các thể hình khác nhau sẽ tung ra các kỹ thuật võ thuật khác nhau.",
+            "Thể hình vững chãi tận dụng trọng lượng cơ thể và đà để tung ra các đòn tấn công quét diện rộng kiểu cuồng phong, trong khi thể hình săn chắc nhào lộn và len lỏi xung quanh cây gậy với bước chân linh hoạt.",
+            "Một khi được mở khóa, những phong cách này có thể được hoán đổi tự do, đảm bảo rằng thể hình ưa thích của bạn không bao giờ giới hạn tiềm năng võ thuật của bạn.",
+            "Chỉ đạo hành động cho [Panlong Staff] một lần nữa được định hướng bởi Cố vấn hành động toàn cầu của chúng tôi, Đạo diễn Yuen Woo-ping.",
+            "Từ tư thế mở đầu đến các đợt bùng nổ và chuyển đổi tuần tự, chúng tôi nỗ lực nắm bắt sự cân bằng chính xác về sức mạnh, nhịp điệu và sự điềm tĩnh được thấy trong các màn trình diễn điện ảnh của võ hiệp.",
+            "Thông qua các đòn đánh tích tụ, chuyển đổi tư thế và phản công, các lữ khách sẽ tham gia vào những màn đấu tay đôi phấn khích xứng tầm màn bạc."
+          ]
+        },
+        {
+          "title": "Thử Thách Đỉnh Cao",
+          "items": [
+            "Những thủ lĩnh mới đầy uy hiếp, bao gồm Trần Tử Hi và Thanh Bình Ẩn Sĩ, sẽ thử thách sự thành thạo của bạn.",
+            "Trần Tử Hi sử dụng Thương Lãng Phiến để triệu hồi các rào cản bão tố và điều khiển chim lặn trong một đợt tấn công chớp nhoáng, uyển chuyển.",
+            "Trong khi đó, Thanh Bình Ẩn Sĩ bao phủ chiến trường trong những làn sương ảo giác từ một hồ lô bằng ngọc, buộc các Lãng Khách phải điều hướng qua những ảo ảnh biến đổi và cơn điên loạn giữa dòng thủy triều chiến đấu luôn thay đổi."
+          ]
+        },
+        {
+          "title": "Đắm Chìm Vượt Trội: Bước Nhảy Vọt Về Hình Ảnh, Hiệu Năng Nâng Cao",
+          "items": [
+            "Để mang lại một giang hồ chân thực và tinh tế hơn nữa, chúng tôi tiếp tục đẩy mạnh các ranh giới công nghệ về độ trung thực đồ họa và hiệu năng đa nền tảng.",
+            "Trên PC, chúng tôi đang mở rộng tích hợp Ray Tracing toàn diện với sự hỗ trợ đồng thời cho NVIDIA DLSS 5, tiếp tục tinh chỉnh ánh sáng môi trường, độ phản chiếu và kết cấu bề mặt.",
+            "Trên thiết bị di động, chúng tôi đang giới thiệu các công nghệ kết xuất cấp độ cao hơn và tiên phong với [Ultra Client Package].",
+            "Các thiết bị được chọn sẽ có quyền truy cập sớm thông qua các bản xem xét kỹ thuật, với kế hoạch triển khai toàn diện hơn xuyên suốt năm 2027.",
+            "Bên cạnh những tiến bộ trực quan này là một cách thức mới để ghi chép lại hành trình của bạn.",
+            "Hệ thống camera [Portrait Mode] đa nền tảng giới thiệu những sự tinh chỉnh chuyên dụng cho bóng vi mô trên khuôn mặt và điểm sáng trong mắt, cung cấp các điều khiển bố cục rộng hơn để các Lãng Khách có thể lưu giữ mãi mãi phong cảnh và tâm hồn của thế giới này với chi tiết tinh tế.",
+            "Đồng thời, chúng tôi đang thúc đẩy việc giảm kích thước gói cài đặt, tính mô-đun của tài sản và tối ưu hóa bộ nhớ để giảm bớt gánh nặng tải xuống và lưu trữ.",
+            "Mục tiêu của chúng tôi là nâng cao chất lượng hình ảnh liên tục đồng thời mang lại trải nghiệm giang hồ trôi chảy, dễ tiếp cận trên mọi thiết bị."
+          ]
+        },
+        {
+          "title": "Giang Hồ Vượt Xa: Vượt Non Sông Biển Cả, Tinh Hoa Chia Sẻ",
+          "items": [
+            "Sự hợp tác đứng vững như một trụ cột quan trọng trong hành trình phá vỡ ranh giới này.",
+            "Chúng tôi sẽ hợp tác với Detroit: Become Human, Kingdom Come: Deliverance II và The Blood of Dawnwalker, mang các câu chuyện và nghệ thuật của những thế giới khác biệt hòa quyện lại với nhau trong giang hồ này.",
+            "Bằng cách vượt qua ranh giới của các nền văn hóa và tác phẩm sáng tạo, chúng tôi hy vọng mang đến nguồn cảm hứng tươi mới và những trải nghiệm mới cho tất cả các Lãng Khách.",
+            "Các sự kiện crossover này sẽ diễn ra liên tục bắt đầu từ năm 2027. Hãy đón chờ nhé!",
+            "Sáu trụ cột [Beyond] này mang theo khát vọng của chúng tôi về những gì một thế giới võ hiệp có thể đạt tới, đánh dấu những nét phác thảo mới cho Where Winds Meet.",
+            "Bắt đầu từ Giang Nam, chúng tôi sẽ tiếp tục mở rộng ranh giới của giang hồ, nuôi dưỡng những trải nghiệm và tiếng nói đa dạng trong vương miện này để tinh thần võ hiệp có thể cưỡi gió vươn lên những tầm cao hơn nữa.",
+            "Từ những dòng nước nên thơ trước mắt chúng ta đến những vùng đất vô tận phía trước, vô số phong cảnh và câu chuyện đang chờ đợi trong hành trình chung của chúng ta.",
+            "Cuộc chinh phục phá vỡ các ranh giới không bao giờ dừng lại; giang hồ không có giới hạn.",
+            "Vào ngày 25 tháng 12, hãy hành trình đến Giang Nam và cùng nhau mạo hiểm vươn xa!"
+          ]
+        }
+      ],
+      "isRolling": false,
+      "ocrPending": false
+    },
+    {
+      "id": "blossomsinbloom",
+      "category": "overview",
+      "version": "2.5",
+      "publishedDate": "2026-12-09",
+      "effectiveDate": "2026-12-10",
+      "originalTitle": "[Blossoms in Bloom] Version 2.5 Update Overview - December 10",
+      "coverImage": "https://r.res.easebar.com/pic/20261209/bb9213bf-0d07-426e-8ec5-30bf2b9fd714.jpg",
+      "images": [
+        "https://r.res.easebar.com/pic/20261209/a5ecaa01-362b-47b7-b151-8ee591488c68.png",
+        "https://r.res.easebar.com/pic/20261209/74e63373-7fb5-4b45-a23b-0a22298f9a06.png"
+      ],
+      "source": {
+        "title": "[Blossoms in Bloom] Version 2.5 Update Overview - December 10",
+        "url": "https://www.wherewindsmeetgame.com/news/official/BlossomsinBloom.html"
+      },
+      "contentHash": "df0395c3cd20115f",
+      "title": "Cập Nhật Phiên Bản 2.5 - Tổng Quan Bản Cập Nhật Ngày 10 Tháng 12",
+      "summary": "Bản cập nhật phiên bản 2.5 mang đến nhiều nội dung phong phú bao gồm chế độ chơi mới [Sheathbound], phụ bản Thần Công [Spiritbond], Trùm Thế Giới [Tiger of Fury], chuỗi nhiệm vụ và các hoạt động bang hội đặc sắc.",
+      "sections": [
+        {
+          "title": "Thông Báo Cập Nhật Đông Phong Các",
+          "items": [
+            "Đông Phong Các sẽ tiến hành cập nhật trực tiếp vào ngày 10 tháng 12 năm 2026, từ 13:00 đến 18:00 (UTC+8).",
+            "Người chơi vẫn có thể đăng nhập và tiếp tục chơi bình thường, mặc dù một số tính năng và chế độ chơi có thể tạm thời không khả dụng.",
+            "Thời gian bảo trì có thể kết thúc sớm hơn hoặc kéo dài tùy theo tình trạng máy chủ."
+          ]
+        },
+        {
+          "title": "Cập Nhật Lớn - Hợp Kiếm (Sheathbound)",
+          "items": [
+            "Thời gian sự kiện: Sau khi cập nhật phiên bản ngày 10 tháng 12 năm 2026 đến ngày 14 tháng 1 năm 2027, 04:59:59.",
+            "Yêu cầu tham gia: Đạt cấp 10 và hoàn thành Chương Chính Tuyến Thanh Hè: [Cánh Chim Mới Khác].",
+            "Giới thiệu: Người chơi có thể truy cập [Hợp Kiếm] qua màn hình [Sự Kiện], đi một mình hoặc theo nhóm ba người để mở sách kinh và thách đấu những kẻ địch đáng gờm!",
+            "Sách Anh Hùng: Bao gồm 6 tập cho cả độ khó Thường và Thách Đấu, nơi các trùm chương cuối đặc biệt đang chờ đón.",
+            "[Khắc Ấn]: Hơn 100 [Khắc Ấn] có sẵn để thu thập. Lên kế hoạch đi qua cuốn sách, nâng cấp Võ Học, kết hợp [Khắc Ấn] và đạt được sự cộng hưởng tối thượng của võ đạo.",
+            "Mài Giũa Cạnh: Hệ thống phát triển độc quyền cho [Hợp Kiếm]. Mài giũa vũ khí và độ thành thạo Phù Văn để chuẩn bị đầy đủ cho các thử thách phía trước!",
+            "Chi tiết chế độ: Người chơi có thể chọn một Võ Học duy nhất để tham gia và phát triển xây dựng nhân vật trong [Hợp Kiếm]. Hỗ trợ 1-3 người chơi, với chỉ số kẻ địch tự động điều chỉnh theo quy mô đội.",
+            "Mô tả phần thưởng: Tham gia từ bản cập nhật ngày 10 tháng 12 năm 2026 đến ngày 14 tháng 1 năm 2027 lúc 04:59:59 để nhận [Đồng Gặp Gỡ].",
+            "Trong [Tiệm Kỷ Niệm], người chơi có thể đổi [Đồng Gặp Gỡ] lấy [Giai Điệu Vấn Vương] và [Giai Điệu Cộng Hưởng], cùng với các trang phục tinh xảo mới về, bao gồm Gói Trang Phục: [Phán Quyết Phàm Trần], Nón: [Phán Quyết Phàm Trần], Phụ Kiện: [Một Muỗng Duy Nhất], và các phần thưởng phong phú khác."
+          ]
+        },
+        {
+          "title": "Phụ Bản Thần Công Mới - Thanh Châu: Phụ Bản Thần Công - Linh Khế",
+          "items": [
+            "Giới thiệu: Bên bờ biển Thanh Châu, giữa nhữngh thảm thực vật tươi tốt và những vách đá nửa rẽ, có một hang động ẩn mình. Bước vào để cảm nhận vẻ đẹp thanh bình, hoang sơ của nơi đây.",
+            "Tại đây, những lùm cây xanh tươi phát triển mạnh mẽ, suối trong rửa sạch đá, và những sinh vật linh thiêng lang thang như thể được hướng dẫn bởi thần giao cách cảm.",
+            "Người chơi có thể kết bạn và đồng hành cùng chúng để cùng nhau khám phá thiên đường tĩnh lặng này.",
+            "Hoàn thành [Phụ Bản Thần Công] này lần đầu tiên để nhận [Truyền Thuyết Y Dược], [Ngọc Vang], và các phần thưởng khác."
+          ]
+        },
+        {
+          "title": "Trùm Thế Giới - Thanh Châu: Hổ Cuồng Nộ",
+          "items": [
+            "Yêu cầu tham gia: Mở khóa khu vực [Thanh Châu] và đánh bại các Trùm Thế Giới [Người Canh Thủy Triều], [Người Chèo Bè Cũ], và [Vô Địch Cầu Lông].",
+            "Người chơi sau đó có thể đến [Bồng Lai - Chốn Nghỉ Sĩ Tử] và nhận nhiệm vụ Khám Phá [Hổ Cuồng Nộ: Nhà Vô Địch Xưa Và Nay] để bước vào chiến đấu.",
+            "Thông tin trùm: Hội Liên Kết Mực từ lâu đã duy trì truyền thống Đấu Đài Sân Thượng—bất kể xuất thân hay môn phái, bất kỳ ai khao khát chiến đấu đều có thể lên sàn đấu.",
+            "Người chiến thắng đến phút cuối cùng giành được danh hiệu Võ Vô Địch.",
+            "Trùm Thế Giới này được ghi chép lại trong [Nhật Ký]. Đánh bại nó lần đầu tiên mang lại phần thưởng phong phú, bao gồm Phụ Kiện: [Nanh Sườn Rừng], [Truyền Thuyết Y Dược] ×3, [Ghi Chép Đạo Tâm: Rương Tùy Chỉnh] ×5, và [Ngọc Vang] ×20.",
+            "Người chơi cũng có thể đến màn hình [Thử Thách] để thực hiện các [Thử Thách Rèn Kiếm]. Hoàn thành các mục tiêu thử thách để nhận Biểu Tượng: [Võ Sĩ Hổ], Huy Hiệu: [Thử Thách: Nắm Đấm Hung Tợn], [Ngọc Vang], và các phần thưởng hào phóng khác."
+          ]
+        },
+        {
+          "title": "Nhiệm Vụ Phụ Thanh Hè - Phản Chiếu Nhân Quả",
+          "items": [
+            "Yêu cầu tham gia: Hoàn thành tất cả các Chương Chính Tuyến Thanh Hè.",
+            "Giới thiệu: Tôi cần gặp chủ nhân của Tiêu Dao Cư!",
+            "Một người phụ nữ bí ẩn xuất hiện, và một bông hoa có khuôn mặt người kỳ lạ mở ra một mạng lưới oán hận định mệnh kéo dài hơn một thập kỷ.",
+            "Bắt đầu từ bản cập nhật ngày 10 tháng 12 năm 2026, người chơi có thể đến [Thanh Hè - Tiêu Dao Cư] để nói chuyện với Lão Kim, người đang lo lắng vì Bông Hoa Mặt Người mọc lên một cách kỳ lạ, và gỡ rối bí ẩn.",
+            "Hoàn thành nhiệm vụ tương ứng để nhận Trang Trí: [Phản Chiếu Nhân Quả], [Giai Điệu Cộng Hưởng], [Ngọc Vang], và các phần thưởng hào phóng khác."
+          ]
+        },
+        {
+          "title": "Cuộc Gặp Gỡ Hồ Đà - Những Gì Chúng Ta Gánh Chịu",
+          "items": [
+            "Yêu cầu tham gia: Có thể được kích hoạt sau khi hoàn thành Chiến Dịch Núi Ẩn: [Sông Hồ Đà].",
+            "Giới thiệu: Kiếm để bán... một thanh bảo kiếm thực sự của anh hùng... với giá hời!",
+            "Mọi người đều nói một anh hùng sử dụng một thanh bảo kiếm quý giá, và một thanh bảo kiếm quý giá xứng đáng với một anh hùng.",
+            "Tuy nhiên, tại sao thanh kiếm huyền thoại này, có khả năng chém sắt như bùn, lại rơi vào tay một kẻ vô loại...?",
+            "Tiếng trống trận bên bờ sông Hồ Đà đã chấm dứt. Nếu bạn gặp một kẻ buôn kiếm ở Hồ Đà, tại sao không bước tới và hỏi hắn: thanh kiếm này giá bao nhiêu?"
+          ]
+        },
+        {
+          "title": "Cuộc Gặp Gỡ Thanh Châu Mới",
+          "items": [
+            "Đã thêm các Cuộc Gặp Gỡ Thanh Châu mới: [Một Ngày Làm Thầy], [Giấc Mơ Dưới Bóng Tùng], [Người Đọc Thú Vị], [Kỳ Lạ Núi Non], và [Mưu Mẹo Nghề Nghiệp].",
+            "Người chơi có thể tự do khám phá thế giới mở để khám phá vô số khía cạnh của cuộc sống phàm trần."
+          ]
+        },
+        {
+          "title": "Cập Nhật Lối Chơi Bang Hội - Tán Lá Mạ Vàng: Bản Sơ Bộ",
+          "items": [
+            "Thời gian: Sau khi cập nhật phiên bản ngày 10 tháng 12 năm 2026 đến ngày 7 tháng 1 năm 2027, 04:59:59.",
+            "Tán lá mạ vàng: Mặc dù con đường võ học trải dài rộng lớn, hãy cùng nhau nuôi dưỡng Cây Mạ Vàng cạnh nhau.",
+            "Gần đây, một cái cây kỳ diệu đã bén rễ trong các bang hội. Được neo giữ bởi tinh thần đoàn kết của các thành viên và được nuôi dưỡng bởi các nỗ lực chung của bang hội, nó phát triển thông qua việc chăm sóc chung liên tục.",
+            "Người chơi đạt cấp 30 có thể mạo hiểm đến gần Thôn Thu Hoạch ở Thanh Hè để hoàn thành Nhiệm Vụ Khám Phá mới: [Tán Lá Mạ Vàng] và khám phá những bí ẩn của nó.",
+            "Tu luyện Cây May Mắn: Sự Thịnh Vượng Bang Hội đã được nâng cấp hoàn toàn thành hệ thống Tu Luyện Cây May Mắn.",
+            "Bang hội có thể thu được Giá Trị Tăng Trưởng Cây May Mắn bằng cách chuyển đổi Hoạt Động hàng tuần và tham gia các sự kiện mới như [Nuôi Dưỡng Vàng], [Chiến Tranh Bang Hội], và [Liên Kết Trên Trời] để nâng cấp Cây May Mắn của họ.",
+            "Khi Cây May Mắn lên cấp, các thành viên bang hội tham gia [Sự Thịnh Vượng Phân Cành] sẽ kiếm được [Lá Bạc], trong khi bang hội sẽ nhận được [Lá Vàng], có thể đổi lấy nhiều phần thưởng khác nhau trong các cửa hàng tương ứng.",
+            "Khi mùa giải kết thúc, nếu Cây May Mắn đạt đến cấp độ chỉ định, tất cả các thành viên bang hội sẽ nhận được phần thưởng kết thúc mùa giải hiện tại.",
+            "Khi một mùa giải mới bắt đầu, cấp độ Cây May Mắn sẽ được thiết lập lại, và người chơi sẽ cần phải tu luyện lại từ đầu.",
+            "Thông báo đặc biệt: Chế độ Cây May Mắn trong mùa giải này là phiên bản Sơ Bộ, diễn ra từ sau bản cập nhật phiên bản ngày 10 tháng 12 năm 2026, đến ngày 7 tháng 1 năm 2027, lúc 04:59:59.",
+            "Sự Thịnh Vượng Bang Hội sẽ không còn được tạo ra sau bản cập nhật ngày 10 tháng 12 năm 2026, và thời gian kết thúc cho Bảng Xếp Hạng Thịnh Vượng M5 sẽ được chuyển lên ngày 10 tháng 12 năm 2026, lúc 04:59:59.",
+            "Sau bản cập nhật ngày 10 tháng 12, hệ thống sẽ chuyển đổi Thịnh Vượng trước đó mà mỗi bang hội kiếm được trong M5: Ngọn Lửa Vĩnh Cửu thành Giá Trị Tăng Trưởng Cây May Mắn theo tỷ lệ cố định, giúp người chơi trải nghiệm tốt hơn tính năng Sơ Bộ này.",
+            "Xin lưu ý rằng tỷ lệ chuyển đổi này hoàn toàn nhằm mục đích đảm bảo trải nghiệm chơi game của người chơi trong giai đoạn Sơ Bộ.",
+            "Nhóm phát triển sẽ theo dõi chặt chẽ dữ liệu trên tất cả các bang hội trong giai đoạn này làm cơ sở để đánh giá và tinh chỉnh các thông số cuối cùng cho Mùa Giải 6."
+          ]
+        },
+        {
+          "title": "Hệ thống Cây Phát Tài và Bảng xếp hạng",
+          "items": [
+            "Khi Mùa 6 mới bắt đầu vào ngày 7 tháng 1 năm 2027, Bảng xếp hạng Độ Thịnh Vượng sẽ chính thức được thay thế bằng Bảng xếp hạng Giá trị Trưởng thành Cây Phát Tài.",
+            "Dữ liệu Bảng xếp hạng Độ Thịnh Vượng lịch sử từ các mùa trước sẽ được bảo tồn và việc xem lại các hồ sơ theo mùa cũ sẽ được hỗ trợ trong mùa mới.",
+            "Khi chuyển sang mùa mới, Hoạt động hằng tuần tích lũy bởi bang hội trong tuần đó sẽ tự động được chuyển đổi thành Giá trị Trưởng thành Cây Phát Tài của mùa mới."
+          ]
+        },
+        {
+          "title": "Hồ Phân Phối Thưởng Cây Mạ Vàng",
+          "items": [
+            "Khi Cây Phát Tài lên cấp, các [Hồ Phân Phối Thưởng Cây Mạ Vàng] tương ứng sẽ được mở khóa dựa trên cấp độ của nó.",
+            "Hồ phần thưởng bao gồm Hoạt cảnh Chiến thắng Nhóm đầu tiên: [Tán Lá Sao Rơi], Màn hình Hồ sơ: [Sân Đình Mạ Vàng], Tư thế Nhàn rỗi Nhóm: [Đồng Lòng Tiến Bước], và [Danh hiệu Anh hùng Bang hội] mới, tất cả đều có thể được phân phối bởi bang hội theo ý muốn.",
+            "Tư thế Nhàn rỗi Nhóm: [Đồng Lòng Tiến Bước] và [Danh hiệu Anh hùng Bang hội] cũng sẽ nhận được các nâng cấp trực quan khi cấp độ Cây Phát Tài tăng lên.",
+            "Tất cả phần thưởng đạt được có hiệu lực trong một tuần và sẽ tự động hết hạn vào lúc 05:00 thứ Hai tuần sau.",
+            "Thời gian phân phối: Vào lúc 05:00 mỗi thứ Hai, một phần của hồ phần thưởng sẽ được tự động phân phối cho Quản trị viên và các thành viên xếp hạng cao dựa trên Hoạt động của tuần trước, trong khi phần thưởng còn lại có thể được phân bổ bởi Quản trị viên Bang hội.",
+            "Thời hạn phân phối là 24:00 mỗi thứ Hai và bất kỳ phần thưởng nào chưa được phân bổ sẽ tự động được phân phối theo bảng xếp hạng Hoạt động của tuần trước.",
+            "Tích lũy theo mùa: Bắt đầu từ Mùa 6 (không bao gồm Mùa 5), khi Cây Phát Tài đạt cấp độ được chỉ định sau khi tổng kết mùa, một phần phần thưởng có thể được giữ lại và tích lũy vào [Hồ Phân Phối Thưởng Cây Mạ Vàng] cho hai mùa tiếp theo."
+          ]
+        },
+        {
+          "title": "Bức Tường Vinh Quang",
+          "items": [
+            "Sau bản cập nhật, các bang hội sẽ nhận được một thành phần đặc biệt mới: [Bức Tường Vinh Quang].",
+            "Khi một bang hội đáp ứng các yêu cầu trong Liên minh Chiến tranh Bang hội tuần trước, [Liên Kết Chạm Trời] và Hoạt động hằng tuần, [Bức Tường Vinh Quang] tương ứng sẽ được kích hoạt và tự động đặt trong Căn cứ Bang hội.",
+            "Mỗi [Wall of Glory] có thể vinh danh tối đa 5 thành viên, được chọn dựa trên thành tích của họ trong Chiến tranh Bang hội tuần trước, [Liên Kết Chạm Trời] và Hoạt động hằng tuần.",
+            "Quản trị viên Bang hội và các thành viên được vinh danh có thể tùy chỉnh và chỉnh sửa [Bức Tường Vinh Quang].",
+            "Lữ khách cũng có thể tải lên và áp dụng các thiết lập sẵn thông qua [Phòng Trưng Bày] - [Kịch Bản Đội] - [Bức Tường Vinh Quang]."
+          ]
+        },
+        {
+          "title": "Cập Nhật Cửa Hàng Bang Hội",
+          "items": [
+            "Sau bản cập nhật, [Cửa Hàng Lá Vàng] và [Cửa Hàng Lá Bạc] sẽ được thêm vào mục [Bang Hội - Cửa Hàng Đỏ Vàng].",
+            "Cửa hàng Đỏ Vàng: Bộ trang phục: [Hành Trình Danh Dự] và [Hộp Quà Bất Ngờ Bang Hội] nay đã có sẵn trong Cửa hàng Đỏ Vàng.",
+            "Cửa hàng Lá Vàng: Quản trị viên Bang hội có thể đổi lấy các vật phẩm trang trí bang hội tùy chỉnh mới, bao gồm Trang trí: [Hồ Sơ Bang Hội], Trang trí: [Cờ Bang Hội] và các thành phần trang trí Căn cứ Bang hội khác.",
+            "Cửa hàng Lá Bạc: Thành viên bang hội có thể đổi lấy Tóc: [Hành Trình Danh Dự], Phụ kiện: [Giao Thương Tôi Luyện] và các phần thưởng khác.",
+            "Nhiều vật phẩm có thể đổi hơn sẽ được thêm vào các cửa hàng này trong các phiên bản tương lai, hãy chú ý theo dõi!",
+            "Sau bản cập nhật ngày 10 tháng 12 năm 2026, [Uy Tín Bang Hội] sẽ được hợp nhất với [Lá Bạc] và [Uy Tín Bang Hội] sẽ không còn được tạo ra nữa.",
+            "Các nguồn cung cấp [Uy Tín Bang Hội] trước đây giờ đây sẽ cấp [Lá Bạc] thay thế.",
+            "Lữ khách vẫn có thể đổi vật phẩm trong [Cửa Hàng Uy Tín Bang Hội].",
+            "Sau bản cập nhật ngày 7 tháng 1 năm 2027, các vật phẩm trong [Cửa Hàng Uy Tín Bang Hội] sẽ chính thức được hợp nhất vào [Cửa Hàng Lá Bạc] và Lữ khách cũng có thể chuyển đổi [Uy Tín Bang Hội] của họ thành [Lá Bạc]."
+          ]
+        },
+        {
+          "title": "Các Tối Ưu Hóa Khác",
+          "items": [
+            "Quản Gia Bang Hội: Đã thêm chức năng quản lý mới [Quản Gia Bang Hội], người có chung quyền quản lý với [Phó Bang Chủ].",
+            "Tham Gia Nhanh: Đã thêm [Tham Gia Nhanh] vào giao diện bang hội, cho phép Lữ khách ngay lập tức gia nhập các bang hội đã bật chế độ tự động phê duyệt.",
+            "Bảo Vệ Người Mới: Nếu một Lữ khách gia nhập bang hội mới, không tạo ra Hoạt động nào và rời đi trong vòng 1 ngày, họ có thể ngay lập tức nộp đơn gia nhập bang hội khác mà không cần thời gian chờ.",
+            "Vòng Quanh Cây Chiến Tranh Bang Hội: Trong giai đoạn chuẩn bị Chiến tranh Bang hội, Lữ khách có thể đi vòng quanh Cây Phát Tài để nhận bùa lợi [Phúc Lộ Cây Phát Tài], kéo dài đến phút thứ 3 sau khi trận chiến bắt đầu.",
+            "Ghép Trận Chiến Tranh Bang Hội: Nếu không có thành viên nào xuất hiện vào cuối giai đoạn chuẩn bị, trận đấu sẽ bị xử thua và sẽ không có Giá trị Trưởng thành Cây Phát Tài hoặc phần thưởng ghép trận nào được trao.",
+            "Phòng Tùy Chỉnh Bang Hội: Đã mở rộng phạm vi mời cho [Bang Hội - Phòng Tùy Chỉnh]. Ngoài các huynh đệ kết nghĩa và thành viên bang hội, Lữ khách giờ đây có thể mời bạn bè thông thường tham gia trận đấu."
+          ]
+        },
+        {
+          "title": "Sự Kiện Mới: Âm Vang Truyền Thuyết Của Bạn",
+          "items": [
+            "Thời gian sự kiện: Từ ngày 11 tháng 12 năm 2026 lúc 12:00:00 đến ngày 29 tháng 1 năm 2027 lúc 04:59:59.",
+            "Giai đoạn 1 sự kiện [Âm Vang Truyền Thuyết Của Bạn]: Từ ngày 11 tháng 12 năm 2026 lúc 12:00:00 đến ngày 25 tháng 12 năm 2026 lúc 04:59:59.",
+            "Yêu cầu tham gia: Đạt cấp 10 và hoàn thành Chương chính tuyến Thanh Khê: Một Chiếc Cánh Mới Khác.",
+            "Mô tả sự kiện: Từ khắp bốn biển, chúng ta cùng ca khúc hoan ca. Khi kiếm gươm va chạm và múa lượn, truyền thuyết của bạn vang dội!",
+            "Tham gia sự kiện để nhận [Hòa Âm Võ Thuật], ghi lại cuộc đụng độ vũ khí từ các Trùm đã chiến đấu với các anh hùng khắp cõi.",
+            "Trong khi nhận Hòa Âm Võ Thuật, bạn sẽ tự động đóng góp Âm Hưởng vào [Điểm Số Cộng Hưởng] toàn cầu, thúc đẩy các giai đoạn của [Điểm Số Cộng Hưởng].",
+            "Khi [Điểm Số Cộng Hưởng] đạt [Hương Sắc Hòa Âm], [Giai Điệu Khúc Hoan Ca] sẽ được mở khóa ở Giai đoạn 2 của sự kiện.",
+            "[Hòa Âm Võ Thuật] thu được có thể được đổi tại [Góc Hợp Xướng] lấy vô số phần thưởng phong phú, bao gồm Khuyên Tai: [Cọc Tiêu Xa Hoa], Chữ Khắc: [Chôn Vùi Kiếm Sắc], Khung Ảnh Đại Diện: [Cộng Hưởng Trăm Tay], Trang Trí: [Nỗi Nhớ Vô Tận], [Giai Điệu Vấn Vương] và nhiều hơn nữa."
+          ]
+        },
+        {
+          "title": "Sự Kiện Chào Ngỗng",
+          "items": [
+            "Thời gian sự kiện: Sau bản cập nhật phiên bản ngày 10 tháng 12 năm 2026 đến ngày 7 tháng 1 năm 2027 lúc 04:59:59.",
+            "Sự kiện 1: Đăng nhập hằng ngày. Bắt đầu từ mỗi thứ Bảy, đạt các mốc đăng nhập tích lũy để nhận phần thưởng, bao gồm [Năng Lượng], [Đạo Nội Tâm] và [Trang Bị Huyền Thoại].",
+            "Sự kiện 2: Kho Tràn Đầy. Từ thứ Hai đến thứ Sáu, Năng Lượng và Thể Lực tràn đầy sẽ được chuyển đổi toàn bộ giá trị thành [Viên Tĩnh Lặng] và [Viên Sôi Nổi]. Những vật phẩm này được làm mới vào mỗi chủ nhật, vì vậy hãy nhớ nhận chúng kịp thời.",
+            "[Viên Tĩnh Lặng] và [Viên Sôi Nổi] là các vật phẩm giới hạn thời gian sẽ hết hạn vào ngày 7 tháng 1 năm 2027 lúc 05:00.",
+            "Sự kiện 3: Quét Sạch Ngỗng. Hoàn thành nhiệm vụ sự kiện để kiếm [Bùa Quét Sạch] (tối đa 60 cái mỗi tuần). Tiêu hao [Bùa Quét Sạch] để bỏ qua các trận chiến và trực tiếp tiêu thụ Năng Lượng để nhận phần thưởng.",
+            "[Bùa Quét Sạch] là vật phẩm giới hạn thời gian sẽ hết hạn vào ngày 7 tháng 1 năm 2027 lúc 05:00."
+          ]
+        },
+        {
+          "title": "Sự Kiện Thuyền Nhỏ Đến Giang Nam",
+          "items": [
+            "Thời gian sự kiện: Từ ngày 18 tháng 12 năm 2026 lúc 05:00:00 đến ngày 1 tháng 1 năm 2027 lúc 04:59:59.",
+            "Mô tả sự kiện: Mùa xuân Giang Nam tươi đẹp, nơi chúng ta gặp nhau dưới những cánh hoa rơi.",
+            "Đăng nhập trong 7 ngày để thu thập các di vật theo mùa và nhận [Giai Điệu Vấn Vương], [Giai Điệu Cộng Hưởng] và Chữ Khắc: [Sóc Nhỏ Giữa Hoa]!"
+          ]
+        },
+        {
+          "title": "Thư Từ Người Gửi Không Xác Định",
+          "items": [
+            "Từ ngày 23 tháng 12 năm 2026 đến ngày 24 tháng 12 năm 2026, Lữ khách sẽ nhận được một lá thư hằng ngày chứa [Giai Điệu Vấn Vương] ×1 và [Giai Điệu Cộng Hưởng] ×1.",
+            "Mô tả sự kiện: Sau bản cập nhật ngày 25 tháng 12, Lữ khách cũng có thể nhận [Vải Bạt Huy Hiệu Động]: [Cá Giữa Đầm Sen], [Giai Điệu Vấn Vương] ×4 và [Giai Điệu Cộng Hưởng] ×1 thông qua [Thư]!"
+          ]
+        },
+        {
+          "title": "Lịch Trình Bảo Trì Trực Tiếp",
+          "items": [
+            "Sau 13:01:00, quá trình bảo trì trực tiếp sẽ bắt đầu.",
+            "Hầu hết các tính năng và chế độ sẽ vẫn khả dụng, nhưng một số sẽ tạm thời không khả dụng và được khôi phục dần dần khi quá trình bảo trì tiến triển.",
+            "Các tính năng này bao gồm, nhưng không giới hạn ở: Hồ sơ; trò chuyện riêng tư và nhóm; thêm và xóa bạn bè; gửi và nhận quà; kiếm Điểm Thân Mật; xem chi tiết tác phẩm trong Phòng Trưng Bày, áp dụng cùng một thiết kế và xem hồ sơ nhà thiết kế; tạo Quan Hệ Đối Tác; tuyển mộ Đồ Tôn và Huynh Đệ Kết Nghĩa; xuất bản, nhận và hoàn thành Tiền Thưởng; tạo, nâng cấp và giải tán Bang hội; chỉnh sửa thông tin Bang hội; xử lý đơn đăng ký Bang hội; thay đổi vai trò thành viên Bang hội; nâng cấp Công Nghiệp Bang Hội và Kỹ Thuật Bang Hội; sử dụng Hộp Hỗ Trợ Quỹ Bang Hội; Tiệc Bang Hội; Đấu Trí; Phá Quân."
+          ]
+        },
+        {
+          "title": "Ngoại Trang Mới",
+          "items": [
+            "Rùa May Mắn: Tìm Kiếm Niềm Vui",
+            "Thời gian sự kiện: Sau bản cập nhật phiên bản ngày 10 tháng 12 năm 2026 đến ngày 4 tháng 1 năm 2027, 04:59:59.",
+            "Mô tả sự kiện: Chi nhánh Cửa hàng Búp bê Đất sét ra mắt đợt đại hạ giá theo mùa: khách mời được trân trọng mời gọi đi tìm rùa và tìm kiếm niềm vui! Tạo [Cặp Đôi Rùa May Mắn] để nhận quà bất ngờ; càng kích hoạt nhiều cặp đôi, phần thưởng càng phong phú.",
+            "Bảng lưới 3x3 ban đầu cấp 8 [Rùa May Mắn] riêng biệt. Trong thời gian sự kiện, tiêu hao [Hạt Ngọc Âm Vang] để mua [Túi Hoan Hỉ Hoàng Kim]. Mở 1 [Túi Hoan Hỉ Hoàng Kim] nhận được 1 [Rùa May Mắn] hoặc phần thưởng khác.",
+            "Khi nhận được [Rùa May Mắn], chúng sẽ va chạm trên bảng lưới 3x3. Kích hoạt [Ghép Cặp], [Ba Ô Liền Nhau], hoặc [Xóa Sạch] sẽ thưởng thẻ quy đổi [Thẻ Bảng Mạ Vàng] và hoàn trả một số lượng [Túi Hoan Hỉ Hoàng Kim] nhất định.",
+            "Các [Túi Hoan Hỉ Hoàng Kim] được hoàn trả sẽ mở ngay lập tức và không đi vào [Túi]. Khi [Túi Hoan Hỉ Hoàng Kim] cấp phần thưởng vật phẩm, nó sẽ không còn cấp [Rùa May Mắn].",
+            "Có giới hạn mua áp dụng cho [Túi Hoan Hỉ Hoàng Kim], không bao gồm các túi bổ sung nhận được thông qua cơ chế hoàn trả.",
+            "Phần thưởng: Thẻ quy đổi [Thẻ Bảng Mạ Vàng] có thể được sử dụng trong [Cửa Hàng Sự Kiện] để đổi lấy các ngoại trang giới hạn và phần thưởng hào phóng, bao gồm Mũ: [Tro Bụi và Khúc Ca], Phụ Kiện: [Tình Cảm Sắc Son], Phụ Kiện: [Băng Sương Đỏ Thẫm], Phụ Kiện: [Ước Muốn Dệt Lụa], Phụ Kiện: [Nước Mắt Màn Sương], Bông Tai: [Cô Hạnh Xanh Lam], Đồ Trân Sức Tóc: [Hoa Ngọc Trai], Đồ Trân Sức Tóc: [Vương Miện Lửa Trời], Hộp Đồ Trân Sức Tóc: [Chùm Lông Ép], Hộp Đồ Chơi: [Hộp Bờm Mây], Bình Phong: [Diệt Trừ Yêu Tà], Nền Cảnh: [Xuyên Suốt Các Vì Sao], Tư Thế Cảnh: [Vũ Trụ Trong Ly], Tư Thế Cảnh: [Kiên Định Với Giáo], Trang Trí: [Bệ Sen Xanh Lam], Trang Trí: [Bình Phong Sáng Băng], Chữ Khắc Động Lực: [Ngục Tù Vết Sẹo], Chữ Khắc Động Lực: [Kiếm Rơi Ngàn Lần], [Giai Điệu Vấn Vương], và nhiều hơn nữa.",
+            "Thực hiện tích lũy 2 điều ước để nhận Phụ Kiện: [Tóc Đến Muôn Triệu]. Sau khi sự kiện kết thúc, các [Túi Hoan Hỉ Hoàng Kim] đã mua sẽ được tái chế thành [Giai Điệu Vấn Vương] theo tỷ lệ 16:1; số túi còn lại ít hơn 16 sẽ được quy đổi thành [Ngọc Âm Vang] theo tỷ lệ 1:10."
+          ]
+        },
+        {
+          "title": "Hạnh Phúc Quả Hồng",
+          "items": [
+            "Tích lũy EXP Chiến Lệnh để nhận phần thưởng phong phú.",
+            "Thời gian Mùa: Sau bản cập nhật phiên bản ngày 10 tháng 12 năm 2026 đến ngày 7 tháng 1 năm 2027, 04:59:59.",
+            "Quy tắc Mùa: Sau bản cập nhật phiên bản ngày 10 tháng 12 năm 2026, các cập nhật sau sẽ được thực hiện: Mua [Chiến Lệnh Tinh Anh] để mở khóa Bộ Trang Phục: [Hạnh Phúc Quả Hồng], Trang Trí: [Không U Sầu], Tư Thế Nhàn Rỗi: [Đến Cùng], Chữ Khắc: [Đồng Lòng], [Giai Điệu Vấn Vương], [Ngọc Âm Vang], và các phần thưởng thưởng khác, cũng như các đặc quyền Tinh Anh.",
+            "Mua [Chiến Lệnh Cao Cấp] để ngay lập tức tăng 10 cấp Chiến Lệnh và nhận Trang Trí thưởng: [Môi Đỏ], Bảng Tên: [Hy Vọng Quả Hồng], và [Giai Điệu Vấn Vương], đồng thời mở khóa tất cả phần thưởng thưởng [Chiến Lệnh Tinh Anh] và tận hưởng các đặc quyền Cao Cấp độc quyền."
+          ]
+        },
+        {
+          "title": "Ngoại Trang Chiến Lệnh Quay Lại",
+          "items": [
+            "Thời gian sự kiện: Sau bản cập nhật phiên bản ngày 10 tháng 12 năm 2026 đến ngày 18 tháng 2 năm 2027, 04:59:59.",
+            "Mô tả sự kiện: Trong thời gian sự kiện, Gói Ngoại Trang Chiến Lệnh: [Hồi Ức Nghiên Mực] sẽ quay lại trong thời gian giới hạn.",
+            "Sau khi mở khóa [Chiến Lệnh Tinh Anh] hoặc [Chiến Lệnh Cao Cấp] của mùa này, Lãng Khách có thể đến màn hình [Chiến Lệnh: Cửa Hàng Giới Hạn Thời Gian] để mua trực tiếp với giá đặc biệt quay lại lần đầu là $9.99.",
+            "Khi mua, bạn sẽ nhận được Gói Ngoại Trang: [Hồi Ức Nghiên Mực], Mũ: [Khăn Xanh Mực], Đồ Trân Sức Tóc: [Gà Vĩnh Cửu], Hộp Ngoại Trang: [Đỏ Rực Rỡ], Hộp Ngoại Trang: [Hiệp Sĩ], và Hộp Ngoại Trang: [Ghế Dựa Lót Đệm]. Trong các sự kiện quay lại tương lai, giá sẽ trở lại mức giá gốc là $14.99.",
+            "Trong số đó, Hộp Ngoại Trang: [Ghế Dựa Lót Đệm] yêu cầu đạt Cấp Chiến Lệnh 40 trong mùa này để mở, cấp Trang Trí: [Ghế Dựa Lót Đệm]; Hộp Ngoại Trang: [Hiệp Sĩ] yêu cầu đạt Cấp Chiến Lệnh 35 trong mùa này để mở, cấp Chữ Khắc: [Hiệp Sĩ]; Hộp Ngoại Trang: [Đỏ Rực Rỡ] yêu cầu đạt Cấp Chiến Lệnh 25 trong mùa này để mở, cấp Nền Cảnh: [Đỏ Rực Rỡ].",
+            "Nếu Lãng Khách đã sở hữu bất kỳ ngoại trang nào trong số này, chúng sẽ được quy đổi thành [Ngọc Âm Vang] theo tỷ lệ cố định khi mua."
+          ]
+        },
+        {
+          "title": "Giới Hạn Thời Gian: Bộ Trang Phục Lan Mạ Vàng",
+          "items": [
+            "Thời gian niêm yết: Sau bản cập nhật phiên bản ngày 10 tháng 12 năm 2026 đến ngày 11 tháng 1 năm 2027, 04:59:59.",
+            "Ngoại trang mới: Đến [Cửa Hàng] để mua Bộ Kỷ Niệm Giang Nam: [Lan Mạ Vàng] với giá 2,580 [Hạt Ngọc Âm Vang], đi kèm Ảnh Đại Diện Nhân Vật: [Lan Mạ Vàng].",
+            "Để mang lại cho Lãng Khách sự tự do tạo kiểu hơn, Bộ Trang Phục: [Lan Mạ Vàng] hỗ trợ tách rời áo và quần cũng như nhuộm màu."
+          ]
+        },
+        {
+          "title": "Giới Hạn Thời Gian: Tóc Thác Trăng Băng",
+          "items": [
+            "Thời gian: Sau bản cập nhật phiên bản ngày 10 tháng 12 năm 2026 đến ngày 11 tháng 3 năm 2027.",
+            "Đến [Cửa Hàng Rút Thưởng] để đổi 1 [Lõi Hòa Hợp] lấy Kiểu Tóc mới: [Thác Trăng Băng]. Ngoại trang này hỗ trợ nhuộm màu và đi kèm Ảnh Đại Diện Động Nhân Vật: [Tiếng Động Xanh Lá]."
+          ]
+        },
+        {
+          "title": "Giới Hạn Thời Gian: Giao Diện Đao Hằng Gầm Thét Xé Trời",
+          "items": [
+            "Thời gian niêm yết: Sau bản cập nhật phiên bản ngày 10 tháng 12 năm 2026.",
+            "Ngoại trang mới: Ngoại trang vũ khí Đao Hằng: [Tiếng Nói Lặng Thầm: Gầm Thét Xé Trời] có sẵn trong thời gian giới hạn 360 ngày. Dạng mặc định của nó có thể được đổi tại [Cửa Hàng Rút Thưởng] lấy 1 [Lõi Hòa Hợp].",
+            "[Tiếng Nói Lặng Thầm: Gầm Thét Xé Trời] có thể tiêu hao [Đá Thái Ất] để [Đúc Lại Vũ Khí], cung cấp năm phong cách bộ: Bộ Xanh Lam: [Nanh Trắng], Bộ Tím: [Thì Thầm Băng] và [Cắn Lưỡi Liềm], và Bộ Vàng: [Đuôi Lửa] và [Gầm Trời].",
+            "Các màu nhuộm tùy chỉnh bổ sung cũng có sẵn, cho phép Lãng Khách chế tác các tổ hợp ngoại trang vũ khí đa dạng độc đáo thông qua [Xưởng - Đúc Lại Vũ Khí], hoặc ghé thăm [Phòng Trưng Bày - Phòng Trưng Bày Tiếng Nói Lặng Thầm] để chia sẻ và chiêm ngưỡng các màn trưng bày ngoại trang Tiếng Nói Lặng Thầm."
+          ]
+        },
+        {
+          "title": "Thời Gian Ra Mắt",
+          "items": [
+            "Sau khi cập nhật phiên bản vào ngày 10 tháng 12 năm 2026"
+          ]
+        },
+        {
+          "title": "Ngoại Hình Mới",
+          "items": [
+            "Thêm Hiệu Ứng Kỹ Năng [Thằng Tiêu Thừng]: [Thanh Thúy Anh Hót]. Hiệu Ứng Kỹ Năng này có thể đổi tại [Cửa Hàng Rút Thưởng] với giá 1 [Lõi Hài Hòa].",
+            "Giao diện Thương & Kiếm Mới: Phá Băng & Ngọc Toái",
+            "Đến [Cửa Hàng] để mua Giao Diện Vũ Khí Thương mới: [Muôn Âm: Phá Băng] và Giao Diện Vũ Khí Kiếm mới: [Muôn Âm: Ngọc Toái] với giá 1.280 [Hạt Vọng Âm] cho mỗi món.",
+            "Bộ Khuôn Mặt Mới: Hiệp Sĩ Chính Nghĩa & Ân Huệ Hiệp Sĩ",
+            "Đến [Cửa Hàng] để mua Bộ: [Khuôn Mặt: Hiệp Sĩ Chính Nghĩa] và Bộ: [Khuôn Mặt: Ân Huệ Hiệp Sĩ] với giá 60 [Hạt Vọng Âm] cho mỗi bộ. Khoác lên mình một Khuôn Mặt sẽ mang lại những hình dáng đổi thay khôn lường: khi trang bị, các đặc điểm khuôn mặt, trang điểm và dáng người sẽ biến đổi tương ứng. Không bị ràng buộc bởi giới tính hay hình dáng cố định, vẻ ngoài của bạn phản ánh trọn vẹn nhân vật Khuôn Mặt được chỉ định."
+          ]
+        }
+      ],
+      "isRolling": false,
+      "ocrPending": false
+    },
+    {
+      "id": "1210appearance",
+      "category": "appearances",
+      "version": "2.5",
+      "publishedDate": "2026-12-08",
+      "effectiveDate": "2026-12-10",
+      "originalTitle": "Version 2.5 New Appearances Overview - December 10",
+      "coverImage": "https://r.res.easebar.com/pic/20261208/bba760ce-3fe0-4068-bd66-80f440bd0f5c.jpg",
+      "images": [
+        "https://r.res.easebar.com/pic/20261208/a02be53d-aa71-4004-8290-121c828bd3c8.png",
+        "https://r.res.easebar.com/pic/20261208/dd795756-3b75-4c25-a386-e71b3efeda30.png",
+        "https://r.res.easebar.com/pic/20261208/8e4c9b2b-8527-437d-9567-e8cb13cc009c.png",
+        "https://r.res.easebar.com/pic/20261208/66268c51-feb7-487c-ac3c-9f55d74219dd.png",
+        "https://r.res.easebar.com/pic/20261208/203d9817-ca30-4d24-a82b-cfbeaac387a5.png",
+        "https://r.res.easebar.com/pic/20261208/6b0e5052-cf8e-42f0-b1b3-786beab9102f.png",
+        "https://r.res.easebar.com/pic/20261208/17b347bf-f818-4d3c-b122-bcd6fb79c21f.png",
+        "https://r.res.easebar.com/pic/20261208/74cf3eeb-0d95-454a-bf62-d3991f74c125.png",
+        "https://r.res.easebar.com/pic/20261208/8b4149dc-ffe7-4dd7-9cf9-91d9721e9e6f.png",
+        "https://r.res.easebar.com/pic/20261208/a716c1d7-cfda-4d5d-9102-8a4769b5881f.png",
+        "https://r.res.easebar.com/pic/20261208/bd361083-70be-4b44-a030-34011e343b54.png",
+        "https://r.res.easebar.com/pic/20261208/a5439a22-731b-4b99-8294-f82fc633e9a4.png",
+        "https://r.res.easebar.com/pic/20261208/d3b268c8-8b92-4fd9-a020-9196c2ef7f42.png",
+        "https://r.res.easebar.com/pic/20261208/84aafae2-a9d2-4698-a273-86223b4d73db.png",
+        "https://r.res.easebar.com/pic/20261208/d105e67b-6fe5-4ae4-a8ca-bca9c11d60ae.png",
+        "https://r.res.easebar.com/pic/20261208/be438e89-c0ea-4c0d-8c98-ca1c0ec23a5b.png",
+        "https://r.res.easebar.com/pic/20261208/eb59d152-d6be-4a04-896a-a889d43f1e0d.png",
+        "https://r.res.easebar.com/pic/20261208/d8be72c3-263f-4d14-a6e1-12b6b550deb6.png",
+        "https://r.res.easebar.com/pic/20261208/692e6fc9-0873-4d62-8435-b3b601f2aae6.png",
+        "https://r.res.easebar.com/pic/20261208/248da414-a911-41b1-bb18-fe00c55457ae.png",
+        "https://r.res.easebar.com/pic/20261208/2712b1a7-0593-4db6-a957-3379933c4e25.png",
+        "https://r.res.easebar.com/pic/20261208/1938eb79-f6bd-4487-91f6-27aee9db26f7.png",
+        "https://r.res.easebar.com/pic/20261208/d683f95b-bc77-4f02-a4e3-79b88996c3de.jpg",
+        "https://r.res.easebar.com/pic/20261208/55e41ff6-2c20-4019-8214-2c29c43f7d22.jpg"
+      ],
+      "source": {
+        "title": "Version 2.5 New Appearances Overview - December 10",
+        "url": "https://www.wherewindsmeetgame.com/news/official/1210appearance.html"
+      },
+      "contentHash": "a10f3a49bee6c3cf",
+      "title": "Tổng quan Ngoại trang Phiên bản 2.5 - Ngày 10 tháng 12",
+      "summary": "Bài viết cung cấp thông tin chi tiết về các bộ ngoại trang, hiệu ứng võ học, kiểu tóc, ngoại hình vũ khí và sự kiện giới hạn mới sẽ ra mắt trong bản cập nhật phiên bản 2.5 vào ngày 10 tháng 12.",
+      "sections": [
+        {
+          "title": "Persimmon Bliss",
+          "items": [
+            "May peace and fortune guide your way, And sweet fulfillment crown each day.",
+            "Bộ Battle Pass mới [Persimmon Bliss] sẽ có sẵn sau bản cập nhật phiên bản ngày 10 tháng 1 cho đến ngày 7 tháng 1 năm 2027!"
+          ]
+        },
+        {
+          "title": "Inkstone Reverie",
+          "items": [
+            "Ngoại trang Battle Pass quay lại [Inkstone Reverie] cũng sẽ có mặt trong thời gian giới hạn sau bản cập nhật phiên bản ngày 10 tháng 12!"
+          ]
+        },
+        {
+          "title": "Verdant Warble",
+          "items": [
+            "On painted walls the shadows gleam, As songbirds wake the morning dream.",
+            "Hiệu ứng võ học mới [Verdant Warble] dành cho [Unfettered Rope Dart] sẽ có sẵn sau bản cập nhật phiên bản ngày 10 tháng 12!"
+          ]
+        },
+        {
+          "title": "Gilded Orchid và Frostmoon Cascade",
+          "items": [
+            "Gold-woven orchids softly gleam, In moonlit rain of Jiangnan's dream.",
+            "Bộ kỷ niệm Giang Nam mới [Gilded Orchid] sẽ có sẵn sau bản cập nhật phiên bản ngày 10 tháng 12 cho đến ngày 11 tháng 1 năm 2027!",
+            "Pure frost weaves a veil of white, A lunar hairpin crowns the night.",
+            "Kiểu tóc mới [Frostmoon Cascade] sẽ có sẵn sau bản cập nhật phiên bản ngày 10 tháng 12 cho đến ngày 11 tháng 3 năm 2027!"
+          ]
+        },
+        {
+          "title": "Righteous Champion và Chivalric Grace",
+          "items": [
+            "Across ten thousand leagues of war, an empire rises grand, In raging winds and rolling thunder, heroes claim the land. Though trials test the steadfast heart, their noble spirit gleams, A soul of chivalry awakens the capital's golden dreams.",
+            "Bộ diện mạo mới [Righteous Champion] và [Chivalric Grace] sẽ có sẵn sau bản cập nhật phiên bản ngày 10 tháng 12!",
+            "Những bộ này mang đến trải nghiệm biến hình hoàn toàn mới! Khi được trang bị, khuôn mặt, lớp trang điểm và vóc dáng của bạn sẽ biến đổi một cách mượt mà bất kể giới tính ban đầu của nhân vật, cho phép bạn hóa thân thành một nhân vật hoàn toàn mới trong Giang Hồ!"
+          ]
+        },
+        {
+          "title": "Silent Voice: Skyrending Roar",
+          "items": [
+            "Through azure skies where thunders roar, A single cry cleaves heaven's core.",
+            "Ngoại hình vũ khí Heng Blade mới [Silent Voice: Skyrending Roar] sẽ có sẵn sau bản cập nhật phiên bản ngày 10 tháng 12 trong thời gian giới hạn!"
+          ]
+        },
+        {
+          "title": "Myriad Sounds: Icebreaker và Myriad Sounds: Jadebreaker",
+          "items": [
+            "Though bitter frost and winter winds may never fade, Keen steel pierces the ice and carves the purest jade.",
+            "Ngoại hình vũ khí Thương mới [Myriad Sounds: Icebreaker] và Ngoại hình vũ khí Kiếm mới [Myriad Sounds: Jadebreaker] sẽ có sẵn sau bản cập nhật phiên bản ngày 10 tháng 12!"
+          ]
+        },
+        {
+          "title": "Lucky Turtle: Joy Seek",
+          "items": [
+            "Seek the turtles, double the cheer, Joy and fortune await you here!",
+            "Chi nhánh Cửa hàng Búp bê Đất sét khai trương đợt đại hạ giá theo mùa!",
+            "Sự kiện thời gian giới hạn [Lucky Turtle: Joy Seek] sẽ có sẵn sau bản cập nhật phiên bản ngày 10 tháng 12 cho đến ngày 4 tháng 1 năm 2027!",
+            "Mở [Golden Revel Pouch] để tìm Rùa May Mắn. Kích hoạt [Match], [Three-in-a-Row], hoặc [All Clear] để nhận [Gilded Board Tokens], có thể đổi lấy các vật phẩm độc quyền bao gồm phụ kiện [Scarlet Affinity], trâm cài tóc [Pearlescent Blossom], phụ kiện [Tears of Mist], Rương Trâm Cải Tóc [Swallow Tufts], và vô vàn phần thưởng phong phú!"
+          ]
+        }
+      ],
+      "isRolling": false,
+      "ocrPending": false
+    },
+    {
+      "id": "gildedfoliage",
+      "category": "gameplay",
+      "version": "2.5",
+      "publishedDate": "2026-12-06",
+      "effectiveDate": "2026-12-06",
+      "originalTitle": "[Guild Gameplay Update] Gilded Foliage: Preliminary",
+      "coverImage": "https://r.res.easebar.com/pic/20261204/1d0ee5ce-bfcc-4fc8-bae6-ad8bd5ebdd89.png",
+      "images": [],
+      "source": {
+        "title": "[Guild Gameplay Update] Gilded Foliage: Preliminary",
+        "url": "https://www.wherewindsmeetgame.com/news/official/GildedFoliage.html"
+      },
+      "contentHash": "5a6a895276aa6676",
+      "title": "Cập nhật lối chơi bang hội: Cành Vàng Lá Ngọc - Bản sơ bộ",
+      "summary": "Bản cập nhật giới thiệu hệ thống Nuôi dưỡng cây tài lộc cho bang hội, bao gồm các tính năng bồi dưỡng, phần thưởng cây vàng, Bức tường vinh quang và cập nhật cửa hàng bang hội từ ngày 10 tháng 12 năm 2026 đến ngày 7 tháng 1 năm 2027.",
+      "sections": [
+        {
+          "title": "[Cập nhật lối chơi bang hội] Cành Vàng Lá Ngọc: Bản sơ bộ",
+          "items": [
+            "Thời gian: Từ sau bản cập nhật ngày 10 tháng 12 năm 2026 đến 04:59:59 ngày 7 tháng 1 năm 2027."
+          ]
+        },
+        {
+          "title": "Cành Vàng Lá Ngọc",
+          "items": [
+            "Mặc dù con đường võ học kéo dài vô tận, nhưng hãy cùng nhau vun trồng Cây Vàng.",
+            "Gần đây, một cái cây kỳ diệu đã bén rễ trong các bang hội. Dựa trên tinh thần đoàn kết của các thành viên và được nuôi dưỡng bởi các nỗ lực chung của bang hội, nó phát triển thông qua việc chăm sóc chung liên tục. Theo thời gian, các cành của nó sẽ vươn rộng và mang một tán lá vàng, ban tặng danh tiếng và tài sản vô tận cho tất cả mọi người. Các lãng khách được trân trọng kính mời cùng nhau vun trồng cây thần này và chia sẻ phần thưởng thịnh vượng của nó.",
+            "Lãng khách đạt cấp 30 có thể mạo hiểm đến gần Làng Thu Hoạch ở Thanh Khê để hoàn thành Nhiệm vụ Khám phá mới: [Cành Vàng Lá Ngọc] và khám phá những bí ẩn của nó."
+          ]
+        },
+        {
+          "title": "Nuôi dưỡng Cây Tài Lộc",
+          "items": [
+            "Độ Thịnh Vượng của Bang hội đã được nâng cấp hoàn toàn thành hệ thống Nuôi dưỡng Cây Tài Lộc. Các bang hội có thể nhận Giá trị Tăng trưởng Cây Tài Lộc bằng cách chuyển đổi Hoạt động hàng tuần và tham gia các sự kiện mới như [Nuôi Dưỡng Vàng], [Chiến Tranh Bang Hội] và [Gắn Kết Trời Mây] để nâng cấp Cây Tài Lộc của họ.",
+            "Khi Cây Tài Lộc lên cấp, các thành viên bang hội tham gia [Sự Thịnh Vượng Phân Cành] sẽ kiếm được [Lá Bạc], trong khi bang hội sẽ nhận được [Lá Vàng], có thể đổi lấy nhiều phần thưởng khác nhau trong các cửa hàng tương ứng.",
+            "Khi kết thúc mùa giải, nếu Cây Tài Lộc đạt đến cấp độ được chỉ định, tất cả thành viên bang hội sẽ nhận được phần thưởng kết thúc mùa giải hiện tại. Khi một mùa giải mới bắt đầu, cấp độ Cây Tài Lộc sẽ được đặt lại và lãng khách sẽ cần phải vun trồng lại từ đầu.",
+            "Thông báo đặc biệt: Chế độ Cây Tài Lộc trong mùa giải này là phiên bản Sơ bộ, diễn ra từ sau bản cập nhật phiên bản vào ngày 10 tháng 12 năm 2026 đến 04:59:59 ngày 7 tháng 1 năm 2027. Độ Thịnh Vượng của Bang hội sẽ không còn được tạo ra sau bản cập nhật ngày 10 tháng 12 năm 2026 và thời gian tổng kết cho Bảng xếp hạng Thịnh Vượng S5 sẽ được chuyển lên 04:59:59 ngày 10 tháng 12 năm 2026. Sau bản cập nhật ngày 10 tháng 12, hệ thống sẽ chuyển đổi Độ Thịnh Vượng trước đó mà mỗi bang hội kiếm được trong S5: Ngọn Lửa Vĩnh Cửu thành Giá trị Tăng trưởng Cây Tài Lộc theo tỷ lệ cố định, giúp lãng khách trải nghiệm tính năng Sơ bộ này tốt hơn.",
+            "Xin lưu ý rằng tỷ lệ chuyển đổi này chỉ nhằm mục đích đảm bảo trải nghiệm chơi game của lãng khách trong giai đoạn Sơ bộ. Đội ngũ phát triển sẽ theo dõi chặt chẽ dữ liệu trên tất cả các bang hội trong giai đoạn này làm cơ sở để đánh giá và tinh chỉnh các thông số cuối cùng cho Mùa giải 6.",
+            "Ngay khi Mùa giải 6 mới bắt đầu vào ngày 7 tháng 1 năm 2027, Bảng xếp hạng Thịnh Vượng sẽ chính thức được thay thế bằng Bảng xếp hạng Giá trị Tăng trưởng Cây Tài Lộc. Dữ liệu Bảng xếp hạng Thịnh Vượng lịch sử từ các mùa trước sẽ được lưu giữ và việc xem lại các hồ sơ theo mùa trước sẽ được hỗ trợ trong mùa giải mới. Khi chuyển sang mùa giải mới, Hoạt động hàng tuần tích lũy bởi bang hội trong tuần đó sẽ tự động được chuyển đổi thành Giá trị Tăng trưởng Cây Tài Lộc của mùa giải mới."
+          ]
+        },
+        {
+          "title": "Phần Thưởng Cây Vàng",
+          "items": [
+            "Khi Cây Tài Lộc lên cấp, [Phần Thưởng Cây Vàng] tương ứng sẽ được mở khóa dựa trên cấp độ của nó. Hồ bơ phần thưởng bao gồm Hoạt cảnh Chiến thắng Chế độ nhiều người chơi đầu tiên: [Lá Rơi Sao Sa], Hoạt cảnh Màn che: [Sân Khấu Vàng], Tư thế Chờ Nhiều người chơi: [Đồng Lòng Tiến Bước] và [Danh hiệu Anh hùng Bang hội] mới, tất cả đều có thể được phân phối bởi bang hội theo ý muốn. Tư thế Chờ Nhiều người chơi: [Đồng Lòng Tiến Bước] và [Danh hiệu Anh hùng Bang hội] cũng sẽ nhận được nâng cấp hình ảnh khi cấp độ Cây Tài Lộc tăng lên. Tất cả phần thưởng đã thu thập có hiệu lực trong một tuần và sẽ tự động hết hạn vào lúc 05:00 thứ Hai tuần sau.",
+            "Cửa sổ phân phối: Vào lúc 05:00 mỗi thứ Hai, một phần của hồ bơ phần thưởng sẽ được tự động phân phối cho Quản trị viên và các thành viên xếp hạng hàng đầu dựa trên Hoạt động của tuần trước, trong khi phần thưởng còn lại có thể được phân bổ bởi Quản trị viên Bang hội. Thời hạn phân phối là 24:00 mỗi thứ Hai. Bất kỳ phần thưởng nào chưa được phân bổ sẽ tự động được phân phối theo bảng xếp hạng Hoạt động của tuần trước.",
+            "Tích lũy theo mùa: Bắt đầu từ Mùa giải 6 (không bao gồm Mùa giải 5), khi Cây Tài Lộc đạt đến cấp độ được chỉ định khi kết thúc mùa giải, một phần phần thưởng có thể được giữ lại và tích lũy vào [Phần Thưởng Cây Vàng] cho hai mùa giải tiếp theo."
+          ]
+        },
+        {
+          "title": "Bức Tường Vinh Quang",
+          "items": [
+            "Sau bản cập nhật, các bang hội sẽ nhận được một thành phần đặc biệt mới: [Bức Tường Vinh Quang]. Khi bang hội đáp ứng các yêu cầu trong Liên minh Chiến tranh Bang hội, [Gắn Kết Trời Mây] và Hoạt động hàng tuần của tuần trước, [Bức Tường Vinh Quang] tương ứng sẽ được kích hoạt và tự động đặt trong Căn cứ Bang hội.",
+            "Mỗi [Bức Tường Vinh Quang] có thể có tối đa 5 thành viên, được chọn dựa trên thành tích của họ trong Chiến tranh Bang hội, [Gắn Kết Trời Mây] và Hoạt động hàng tuần của tuần trước. Quản trị viên Bang hội và các thành viên nổi bật có thể tùy chỉnh và chỉnh sửa [Bức Tường Vinh Quang]. Lãng khách cũng có thể tải lên và áp dụng các cài đặt trước thông qua [Bộ sưu tập] - [Kịch bản Đội] - [Bức Tường Vinh Quang]."
+          ]
+        },
+        {
+          "title": "Cập Nhật Cửa Hàng Bang Hội",
+          "items": [
+            "Sau bản cập nhật, [Cửa Hàng Lá Vàng] và [Cửa Hàng Lá Bạc] sẽ được thêm vào mục [Bang hội - Cửa hàng Vàng Đỏ].",
+            "Cửa hàng Vàng Đỏ: Bộ trang phục: [Trở Về Trong Danh Dự] và [Hộp Quà Bất Ngờ Bang Hội] hiện đã có sẵn trong Cửa hàng Vàng Đỏ.",
+            "Cửa hàng Lá Vàng: Quản trị viên Bang hội có thể đổi lấy các vật trang trí bang hội tùy chỉnh mới, bao gồm Trang trí: [Hồ Sơ Bang Hội], Trang trí: [Biểu Ngữ Bang Hội] và các thành phần trang trí Căn cứ Bang hội khác.",
+            "Cửa hàng Lá Bạc: Thành viên bang hội có thể đổi lấy Tóc: [Trở Về Trong Danh Dự], Phụ kiện: [Giao Thương Rèn Luyện] và các phần thưởng khác.",
+            "Nhiều vật phẩm có thể đổi hơn sẽ được thêm vào các cửa hàng này trong các phiên bản sau, vì vậy hãy chú ý theo dõi!",
+            "Sau bản cập nhật ngày 10 tháng 12 năm 2026, [Danh Vọng Bang Hội] sẽ được hợp nhất với [Lá Bạc] và [Danh Vọng Bang Hội] sẽ không còn được tạo ra nữa. Các nguồn [Danh Vọng Bang Hội] trước đây giờ đây sẽ cấp [Lá Bạc] thay thế. Lãng khách vẫn có thể đổi vật phẩm trong [Cửa Hàng Danh Vọng Bang Hội]. Sau bản cập nhật ngày 7 tháng 1 năm 2027, các vật phẩm trong [Cửa Hàng Danh Vọng Bang Hội] sẽ chính thức được hợp nhất vào [Cửa Hàng Lá Bạc] và lãng khách cũng có thể chuyển đổi [Danh Vọng Bang Hội] của họ thành [Lá Bạc]."
+          ]
+        }
+      ],
+      "isRolling": false,
+      "ocrPending": false
+    }
+  ]
 }
