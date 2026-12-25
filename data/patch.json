@@ -2,8 +2,8 @@
   "schema_version": 1,
   "health": {
     "status": "ok",
-    "last_attempt_at": "2026-12-25T16:44:03Z",
-    "last_success_at": "2026-12-25T16:44:03Z",
+    "last_attempt_at": "2026-12-25T23:23:43Z",
+    "last_success_at": "2026-12-25T23:23:43Z",
     "sources": [
       {
         "name": "wherewindsmeetgame.com",
@@ -34,60 +34,6 @@
         "tier": "ocr",
         "result": "ok",
         "message": "https://www.wherewindsmeetgame.com/news/official/BlossomsinBloom.html: 24823 chars"
-      },
-      {
-        "name": "gemini",
-        "tier": "translate",
-        "result": "ok",
-        "message": "jiangnan1225 (overview)"
-      },
-      {
-        "name": "gemini",
-        "tier": "translate",
-        "result": "ok",
-        "message": "blossomsinbloompatchnotes (fixes)"
-      },
-      {
-        "name": "gemini",
-        "tier": "translate",
-        "result": "ok",
-        "message": "1225appearance (appearances)"
-      },
-      {
-        "name": "gemini",
-        "tier": "translate",
-        "result": "ok",
-        "message": "1218update (overview)"
-      },
-      {
-        "name": "gemini",
-        "tier": "translate",
-        "result": "ok",
-        "message": "1218appearance (appearances)"
-      },
-      {
-        "name": "gemini",
-        "tier": "translate",
-        "result": "ok",
-        "message": "1216devletter (dev_letter)"
-      },
-      {
-        "name": "gemini",
-        "tier": "translate",
-        "result": "ok",
-        "message": "blossomsinbloom (overview)"
-      },
-      {
-        "name": "gemini",
-        "tier": "translate",
-        "result": "ok",
-        "message": "1210appearance (appearances)"
-      },
-      {
-        "name": "gemini",
-        "tier": "translate",
-        "result": "ok",
-        "message": "gildedfoliage (gameplay)"
       }
     ]
   },
