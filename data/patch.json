@@ -2,14 +2,14 @@
   "schema_version": 1,
   "health": {
     "status": "ok",
-    "last_attempt_at": "2026-12-29T02:19:09Z",
-    "last_success_at": "2026-12-29T02:19:09Z",
+    "last_attempt_at": "2026-12-30T00:21:49Z",
+    "last_success_at": "2026-12-30T00:21:49Z",
     "sources": [
       {
         "name": "wherewindsmeetgame.com",
         "tier": "html",
         "result": "ok",
-        "message": "9 current-patch articles"
+        "message": "10 current-patch articles"
       },
       {
         "name": "store.steampowered.com",
@@ -34,6 +34,12 @@
         "tier": "ocr",
         "result": "ok",
         "message": "https://www.wherewindsmeetgame.com/news/official/BlossomsinBloom.html: 24823 chars"
+      },
+      {
+        "name": "gemini",
+        "tier": "translate",
+        "result": "ok",
+        "message": "1229devletter (announcement)"
       }
     ]
   },
@@ -41,14 +47,14 @@
   "campaignTitle": "Blossoms in Bloom",
   "patch": {
     "version": "2.5.2",
-    "releaseDate": "2026-12-25",
+    "releaseDate": "2026-12-29",
     "title": "Bản cập nhật Phiên bản 2.5: Blossoms in Bloom",
     "summary": "Bản cập nhật lớn phiên bản 2.5.2 ra mắt bản đồ mới Giang Nam cùng thành phố Hàng Châu, đi kèm cốt truyện chính tuyến, nhiệm vụ giang hồ, chiến dịch, kỳ ngộ và nhiều phần thưởng hấp dẫn.",
     "highlights": [
+      "Quá trình tạo nên [Blood and Silk]: Tham vọng không thể chối từ",
       "Tổng quan Cập nhật Phiên bản 2.5.2 - Ngày 25 tháng 12",
       "Thông báo Tối ưu hóa và Sửa lỗi Phiên bản 2.5 (25 tháng 12)",
-      "Tổng quan ngoại trang mới phiên bản 2.5 - 25 tháng 12",
-      "Tổng quan Cập nhật Phiên bản 2.5 - 18 tháng 12"
+      "Tổng quan ngoại trang mới phiên bản 2.5 - 25 tháng 12"
     ],
     "sections": [
       {
@@ -329,20 +335,121 @@
     ],
     "sources": [
       {
+        "title": "The Making of [Blood and Silk]: An Ambition We Couldn't Walk Away From",
+        "url": "https://www.wherewindsmeetgame.com/news/official/1229devletter.html"
+      },
+      {
         "title": "[Blossoms in Bloom] Version 2.5.2 Update Overview - December 25",
         "url": "https://www.wherewindsmeetgame.com/news/official/Jiangnan1225.html"
       },
       {
         "title": "Version 2.5 Optimization and Fixes Announcement (December 25)",
         "url": "https://www.wherewindsmeetgame.com/news/official/BlossomsinBloomPatchNotes.html"
-      },
-      {
-        "title": "Version 2.5 New Appearances Overview - December 25",
-        "url": "https://www.wherewindsmeetgame.com/news/official/1225appearance.html"
       }
     ]
   },
   "articles": [
+    {
+      "id": "1229devletter",
+      "category": "announcement",
+      "version": "2.5",
+      "publishedDate": "2026-12-29",
+      "effectiveDate": "2026-12-29",
+      "originalTitle": "The Making of [Blood and Silk]: An Ambition We Couldn't Walk Away From",
+      "coverImage": "https://r.res.easebar.com/pic/20261229/d2c3a03b-f770-4f9b-ac32-29ff47fe1571.png",
+      "images": [
+        "https://r.res.easebar.com/pic/20261229/25902053-33f9-4e53-bb73-e7fd643518c3.png",
+        "https://r.res.easebar.com/pic/20261229/4b0bb97b-a48b-4665-a726-41375309f1a1.png",
+        "https://r.res.easebar.com/pic/20261229/dc9fb8b0-5c49-43d8-8c11-d4c72959ea50.png",
+        "https://r.res.easebar.com/pic/20261229/ca63a1f0-7633-48a0-8ab2-1fbd792868bd.png",
+        "https://r.res.easebar.com/pic/20261229/76d84d6d-a710-46f1-a429-5741c953a851.png",
+        "https://r.res.easebar.com/pic/20261229/9247db78-c2eb-4e4e-b337-4e7a7f3a6a5d.png",
+        "https://r.res.easebar.com/pic/20261229/683c12d8-c1aa-489b-b1c9-f034e36cbfc7.png",
+        "https://r.res.easebar.com/pic/20261229/f3b2a6d0-2f4d-474e-bd57-eca14b1be8fc.png",
+        "https://r.res.easebar.com/pic/20261229/90a8a7a0-49f6-4621-8c68-d94387783294.png",
+        "https://r.res.easebar.com/pic/20261229/a7a59ae8-d1cf-4ae9-89ad-4bcf7a109d1c.png",
+        "https://r.res.easebar.com/pic/20261229/767f3dfb-dc8c-446c-90c7-80a39f31d3a9.png",
+        "https://r.res.easebar.com/pic/20261229/15b8f2a4-bf3c-499e-815d-069b0f8bef7d.png",
+        "https://r.res.easebar.com/pic/20261229/6e31f0d0-e0ba-4f83-b9cf-9b149ffa5c0c.png",
+        "https://r.res.easebar.com/pic/20261229/cbee0009-2586-43cd-b3f3-62ad3ee61b0b.png",
+        "https://r.res.easebar.com/pic/20261229/93cf6ff0-ced4-433c-9851-3fcf26612ef0.png",
+        "https://r.res.easebar.com/pic/20261229/616f8f43-34b0-4265-98e1-c5c55e55d1d5.png",
+        "https://r.res.easebar.com/pic/20261229/47df80b9-a155-4b4b-a2f1-a921b298cc91.png",
+        "https://r.res.easebar.com/pic/20261208/55e41ff6-2c20-4019-8214-2c29c43f7d22.jpg"
+      ],
+      "source": {
+        "title": "The Making of [Blood and Silk]: An Ambition We Couldn't Walk Away From",
+        "url": "https://www.wherewindsmeetgame.com/news/official/1229devletter.html"
+      },
+      "contentHash": "de3701c58f0cd8ad",
+      "title": "Quá trình tạo nên [Blood and Silk]: Tham vọng không thể chối từ",
+      "summary": "Bài viết chia sẻ hành trình phát triển chương [Jiangnan] và chiến dịch [Blood and Silk], hé lộ cách đội ngũ Where Winds Meet mở rộng ranh giới thế giới võ hiệp với quy mô chưa từng có, cốt truyện chiều sâu và cơ chế khám phá mới.",
+      "sections": [
+        {
+          "title": "Mầm mống của sự ám ảnh",
+          "items": [
+            "Vào ngày 25 tháng 12, cùng với việc ra mắt chương mở rộng lớn nhất từ trước đến nay là [Jiangnan], Where Winds Meet chính thức bước vào kỷ nguyên mới của [Beyond] cùng với các Lữ Khách trên toàn cầu.",
+            "Trong các thư nhà phát triển trước đây, chúng tôi đã chia sẻ triết lý sáng tạo cốt lõi thúc đẩy chương mới đầy táo bạo này, từ việc vạch ra các vùng lãnh thổ hoang sơ cho đến tiên phong cấu trúc tường thuật động.",
+            "Chiến dịch [Jiangnan] đầu tiên, [Blood and Silk], đứng vững là nỗ lực táo bạo nhất của chúng tôi từ trước đến nay với diện tích lớn nhất, mang lại gần 15 giờ đắm chìm sâu sắc.",
+            "Y tưởng ban đầu bắt nguồn từ một câu duy nhất: Sâu thẳm dưới đáy Tây Hồ ở Hàng Châu là một nhà tù ngầm giam giữ một bậc thầy võ thuật vô song.",
+            "Ý tưởng điên rồ nợ mái tóc của đội ngũ là xây dựng toàn bộ Tây Hồ cùng với mọi mốc địa danh truyền thống thành một Chiến dịch liền mạch duy nhất.",
+            "Bản thiết kế cho [Blood and Silk] nhanh chóng định hình rõ ràng: chúng tôi sẽ xây dựng một hành trình võ hiệp hoành tráng qua Tây Hồ, nơi sinh tồn, khám phá và chiến đấu thưởng cho mọi bước đi.",
+            "Sáu lãnh thổ nổi bật, liên kết với nhau bao quanh hồ, tạo thành một chiến trường lớn gấp 2,5 lần [Buried Cities] trong suốt hành trình 15 giờ."
+          ]
+        },
+        {
+          "title": "Dệt nên câu chuyện",
+          "items": [
+            "Là Chiến dịch ra mắt của Jiangnan, [Blood and Silk] mang trọng trách tường thuật then chốt: đưa Lữ Khách đối mặt trực diện với một trong những nhân vật sâu sắc nhất của Jiangnan là Trần Tử Hi.",
+            "Chúng tôi tự hỏi Trần Tử Hi cách đây 20 năm thời trẻ tuổi bướng bỉnh ra sao và hai tâm hồn có tính cách trái ngược đã rèn giũa tình huynh đệ không thể phá vỡ thế nào.",
+            "Móc nối cốt lõi xuất hiện: Học giả trẻ tài năng Trần Tử Hi làm sáng tỏ một âm mưu kỳ quái đang mưng mủ bên dưới Tây Hồ.",
+            "Chúng tôi tìm thấy biểu tượng của mình là con tằm, vừa mang thần thoại cổ xưa vừa có sự kỳ lạ kép: tự dệt nhà tù lụa cho chính mình hay phá vỡ kén để tái sinh.",
+            "Nếu một người phàm có thể lột bỏ lớp da già cỗi như con tằm để giành lấy một thân xác trẻ trung nhằm xóa bỏ những hối tiếc cay đắng, họ sẽ phạm phải những kinh hoàng nào?",
+            "Thông qua thử thách grim này, chúng tôi cũng muốn vạch ra sự trưởng thành của Trần Tử Hi, khám phá cách anh vượt qua nỗi mất mát cá nhân và chuyển hóa tinh thần sau bi kịch."
+          ]
+        },
+        {
+          "title": "Thổi hồn vào thế giới",
+          "items": [
+            "Ngay khi chọn tường thuật hướng khám phá, mọi cành cây, hòn đá và bóng râm trên bản đồ đều phải kể một câu chuyện thông qua góc nhìn thị giác và thính giác.",
+            "Trong các bảng concept đầu tiên, ba từ nắm bắt tâm trạng là ẩm ướt, mốc meo và cỏ dại um tùm, càng rực rỡ thì sự mục rữa bên dưới càng đáng sợ.",
+            "Về mặt cấu trúc, mọi lối mòn trên núi và đường tắt ẩn đều nhân đôi như cách kể chuyện bằng môi trường với hai con đường đi xuống vực thẳm.",
+            "Cơ chế trùm tuân thủ chính xác tinh thần này, khi Lữ Khách cắt đứt ba mối dây nghi thức, chiếc kén khổng lồ lơ lửng ở trung tâm thung lũng sẽ sụp đổ.",
+            "Chúng tôi đổ dồn tâm huyết vào việc tinh chỉnh nhịp độ, đảm bảo mọi rương ẩn, cuộc giao tranh lang thang và góc nhìn yên tĩnh đều mang lại sự thỏa mãn tức thì.",
+            "Cuối cùng, việc cân bằng giữa [Guided Mode] và [Trailblazing Mode] đã chứng minh là một ngọn núi thiết kế đáng gờm cần phải chinh phục."
+          ]
+        },
+        {
+          "title": "Thiết kế chế độ chơi và sự đắm chìm",
+          "items": [
+            "Trong phiên bản thử nghiệm sớm của [Guided Mode], lãng khách có thể dựa vào một kỹ năng tương tự [Wind Sense], tạo ra các dấu chân phát sáng đánh dấu chính xác tuyến đường phía trước.",
+            "Tuy nhiên, các đợt chơi thử đã chứng minh rằng việc mù quáng đuổi theo một vết hằn vàng rực sẽ tước đi cảm giác hồi hộp của sự khám phá và phá vỡ sự đắm chìm vào môi trường xung quanh.",
+            "Trong phiên bản cuối cùng của chúng tôi, chúng tôi đã tìm thấy sự cân bằng tự nhiên hơn rất nhiều.",
+            "[Guided Mode] cung cấp các cột mốc định hướng rõ ràng và những trận chiến dễ thở hơn, đảm bảo người chơi tập trung vào cốt truyện có thể tiếp thu mọi nhịp điệu kịch tính mà không bị lạc đường.",
+            "Trong khi đó, bất cứ khi nào hứng khởi trỗi dậy, bạn có thể rời bỏ con đường chính để săn lùng những mảnh cốt truyện phụ rời rạc và nhận các phần thưởng ẩn theo tốc độ của riêng mình.",
+            "Một chuyến hành trình đáng nhớ băng qua giang hồ chưa bao giờ chỉ được tạo nên từ các bối cảnh đơn lẻ.",
+            "Chính những lựa chọn tinh tế và có chủ đích này là thứ thổi hồn cho thế giới."
+          ]
+        },
+        {
+          "title": "Hướng tới tương lai",
+          "items": [
+            "Trong suốt quá trình thực hiện [Blood and Silk], ước mơ của chúng tôi rất đơn giản: ngay cả khi đi theo cùng một mạch truyện, mỗi một lãng khách đều sẽ tự tạo ra những khám phá của riêng họ.",
+            "Cảm giác tự tay chắp nối sự thật chính là định nghĩa của việc vươn [Beyond].",
+            "Đối với đội ngũ của chúng tôi, [Blood and Silk] vừa là một cột mốc sinh ra từ nhiều năm lặp lại cải tiến, vừa là lò luyện cho những sáng tạo trong tương lai.",
+            "Nhiều khái niệm thử nghiệm không được đưa vào phiên bản cuối cùng, chẳng hạn như một nguyên mẫu ban đầu có đầm lầy độc ngầm ngột ngạt, rất có thể sẽ xuất hiện trở lại trong các bản mở rộng tương lai.",
+            "Chúng tôi vô cùng biết ơn sự nhiệt huyết và hỗ trợ của các bạn khi chúng tôi thám hiểm những vùng đất chưa từng được biết đến này.",
+            "Chúng tôi sẽ tiếp tục đẩy xa ranh giới những gì các Chiến dịch của mình có thể đạt được, và chúng tôi rất mong được sớm chia sẻ thêm nhiều cái nhìn hậu trường với các bạn.",
+            "Chúng tôi rất muốn nghe những câu chuyện của các bạn từ trên núi.",
+            "Những căn phòng ẩn nào đã khiến bạn bất ngờ?",
+            "Trận chiến nào khiến bạn phải nín thở?",
+            "Hãy chia sẻ suy nghĩ của bạn với chúng tôi, hành trình của các bạn rất có thể sẽ châm ngòi cho cuộc phiêu lưu tiếp theo của chúng tôi!"
+          ]
+        }
+      ],
+      "isRolling": false,
+      "ocrPending": false
+    },
     {
       "id": "jiangnan1225",
       "category": "overview",
