@@ -1,9 +1,9 @@
 """Centralized constants for the self-healing crawler."""
 
-YAR_API_URLS = [
-    "https://codes.yar.gg/api/codes",
-    "https://codes-backend-prod.wwmcodes.workers.dev/v1/codes",
-]
+YAR_API_URL = "https://codes.yar.gg/api/codes"
+YAR_API_ATTEMPTS = 2
+YAR_RETRY_SECONDS = 1
+YAR_CARD_SELECTOR = "article.code-card[data-code]"
 YAR_HOME_URL = "https://codes.yar.gg/"
 
 OFFICIAL_NEWS_URL = "https://www.wherewindsmeetgame.com/news/"

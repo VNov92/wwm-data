@@ -1,46 +1,138 @@
 {
   "schema_version": 1,
   "health": {
-    "status": "failing",
-    "last_attempt_at": "2026-12-30T00:21:49Z",
-    "last_success_at": "2026-12-27T22:50:43Z",
+    "status": "ok",
+    "last_attempt_at": "2026-12-30T16:28:30Z",
+    "last_success_at": "2026-12-30T16:28:30Z",
     "sources": [
       {
         "name": "codes.yar.gg",
         "tier": "api",
-        "result": "error",
-        "message": "HTTP 404 from https://codes-backend-prod.wwmcodes.workers.dev/v1/codes"
-      },
-      {
-        "name": "codes.yar.gg",
-        "tier": "html",
-        "result": "blocked",
-        "message": "Blocked on html tier (HTTP 200)"
-      },
-      {
-        "name": "codes.yar.gg",
-        "tier": "dynamic",
-        "result": "blocked",
-        "message": "Blocked on dynamic tier (HTTP 200)"
-      },
-      {
-        "name": "codes.yar.gg",
-        "tier": "text",
-        "result": "blocked",
-        "message": "Blocked on text tier (HTTP 200)"
+        "result": "ok",
+        "message": "ok"
       }
     ]
   },
   "items": [
     {
-      "code": "RSHXPWTNW6C",
+      "code": "JTW8MRWJHK",
       "reward_text": null,
-      "added_at": "2026-12-27T18:51:35.951Z"
+      "added_at": "2026-12-30T08:24:05.810Z"
     },
     {
-      "code": "RSHX8JMPJRN",
+      "code": "TDYPY8EH7J",
       "reward_text": null,
-      "added_at": "2026-12-27T18:51:33.920Z"
+      "added_at": "2026-12-29T17:30:09.050Z"
+    },
+    {
+      "code": "AWR4A3KT6M",
+      "reward_text": null,
+      "added_at": "2026-12-29T11:46:04.598Z"
+    },
+    {
+      "code": "SCJP4PKCKF",
+      "reward_text": null,
+      "added_at": "2026-12-29T11:46:04.598Z"
+    },
+    {
+      "code": "FAP3KE37MW",
+      "reward_text": null,
+      "added_at": "2026-12-29T11:46:04.598Z"
+    },
+    {
+      "code": "YCKQNX8CNY",
+      "reward_text": null,
+      "added_at": "2026-12-29T11:46:04.598Z"
+    },
+    {
+      "code": "EH6EC3DQ6Y",
+      "reward_text": null,
+      "added_at": "2026-12-29T11:46:04.598Z"
+    },
+    {
+      "code": "DYDXD33M48",
+      "reward_text": null,
+      "added_at": "2026-12-29T11:46:04.578Z"
+    },
+    {
+      "code": "TKPXWQECK8",
+      "reward_text": null,
+      "added_at": "2026-12-28T15:29:45.167Z"
+    },
+    {
+      "code": "NJP6TPMM4J",
+      "reward_text": null,
+      "added_at": "2026-12-28T15:29:37.955Z"
+    },
+    {
+      "code": "WYQC6QMWWY",
+      "reward_text": null,
+      "added_at": "2026-12-28T15:29:27.018Z"
+    },
+    {
+      "code": "WJ6ADDE837",
+      "reward_text": null,
+      "added_at": "2026-12-28T15:29:17.228Z"
+    },
+    {
+      "code": "JFMHH67DY3",
+      "reward_text": null,
+      "added_at": "2026-12-28T15:29:10.270Z"
+    },
+    {
+      "code": "FWWJHCRMX6",
+      "reward_text": null,
+      "added_at": "2026-12-28T15:29:04.074Z"
+    },
+    {
+      "code": "TCTJY6YHHT",
+      "reward_text": null,
+      "added_at": "2026-12-28T15:28:57.409Z"
+    },
+    {
+      "code": "QA6PMPPRP7",
+      "reward_text": null,
+      "added_at": "2026-12-28T15:28:50.895Z"
+    },
+    {
+      "code": "WQWWQH6TYP",
+      "reward_text": null,
+      "added_at": "2026-12-28T06:49:13.116Z"
+    },
+    {
+      "code": "WF4FKDPNC3",
+      "reward_text": null,
+      "added_at": "2026-12-28T05:34:19.928Z"
+    },
+    {
+      "code": "HJA8F83CJ6",
+      "reward_text": null,
+      "added_at": "2026-12-28T05:34:19.928Z"
+    },
+    {
+      "code": "XEA8RPWDYM",
+      "reward_text": null,
+      "added_at": "2026-12-28T05:34:19.920Z"
+    },
+    {
+      "code": "KQKJ3K3MHN",
+      "reward_text": null,
+      "added_at": "2026-12-28T00:51:03.545Z"
+    },
+    {
+      "code": "JKJPH4JKMT",
+      "reward_text": null,
+      "added_at": "2026-12-28T00:51:03.545Z"
+    },
+    {
+      "code": "MP6JKJEE6E",
+      "reward_text": null,
+      "added_at": "2026-12-28T00:51:03.545Z"
+    },
+    {
+      "code": "KEAWY74YDN",
+      "reward_text": null,
+      "added_at": "2026-12-28T00:51:03.526Z"
     },
     {
       "code": "PXPF4JRHHW",
@@ -639,6 +731,11 @@
     }
   ],
   "expired": [
+    "RSHFCDM43QM",
+    "RSH4JARXKC8",
+    "RSHQYRJYNMJ",
+    "RSHX8JMPJRN",
+    "RSHXPWTNW6C",
     "RSHMDEKW344",
     "RSHFJD686J7",
     "RSHHPJRMTHD",

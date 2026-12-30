@@ -52,6 +52,9 @@ def _process_codes(prev_doc: dict | None, now: datetime, codes_source, api_key: 
         cand_expired = codes_data.get("expired") if isinstance(codes_data.get("expired"), list) else []
         ok, reason = validate_codes(cand_items, prev_items, cand_expired)
         if ok:
+            if not cand_expired:
+                active = {item["code"] for item in cand_items}
+                cand_expired = [code for code in prev_expired if code not in active]
             items, expired, success = cand_items, cand_expired, True
         else:
             results.append(TierResult("codes.yar.gg", "validate", "error", reason))

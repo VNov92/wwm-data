@@ -2,11 +2,13 @@
 
 from pathlib import Path
 import re
+import time
 
 import requests
 from scrapling.fetchers import Fetcher, StealthyFetcher
 
-from crawler.constants import ADAPTIVE_DB_PATH, YAR_API_URLS, YAR_HOME_URL
+from crawler.constants import (ADAPTIVE_DB_PATH, YAR_API_ATTEMPTS, YAR_API_URL,
+                               YAR_CARD_SELECTOR, YAR_HOME_URL, YAR_RETRY_SECONDS)
 from crawler.models import TierResult
 from crawler.tiers import BlockedError, detect_block, run_tiers
 from crawler.validate import validate_codes
@@ -19,18 +21,15 @@ _HTTP_TIMEOUT = 15
 
 
 def _normalize_code(raw: object) -> str | None:
-    """Return normalized uppercase giftcode if valid, else None."""
     code = raw.strip().upper() if isinstance(raw, str) else ""
     return code if _CODE_RE.fullmatch(code) else None
 
 
 def _make_item(code: str, reward_text: str | None = None, added_at: str | None = None) -> dict:
-    """Build a canonical giftcode dict matching schema_version=1."""
     return {"code": code, "reward_text": reward_text, "added_at": added_at}
 
 
 def parse_codes_json(obj: dict) -> tuple[list[dict], list[str]]:
-    """Parse active giftcode items and expired codes from yar.gg API JSON."""
     if not isinstance(obj, dict):
         return [], []
     items, seen_active = [], set()
@@ -53,7 +52,6 @@ def parse_codes_json(obj: dict) -> tuple[list[dict], list[str]]:
 
 
 def _is_archived_or_expired(el) -> bool:
-    """Return True when a code card belongs to archived or expired entries."""
     if "is-expired" in (el.attrib.get("class") or "").split():
         return True
     iter_anc = getattr(el, "iterancestors", None)
@@ -61,7 +59,6 @@ def _is_archived_or_expired(el) -> bool:
 
 
 def _extract_el_code(el) -> str | None:
-    """Extract and validate a giftcode from a matched DOM card element."""
     if code := _normalize_code(el.attrib.get("data-code")):
         return code
     for field in el.css("input.code-field"):
@@ -71,7 +68,6 @@ def _extract_el_code(el) -> str | None:
 
 
 def parse_codes_html(page, *, auto_save: bool = False) -> list[dict]:
-    """Parse active giftcodes from HTML selector using [data-code]."""
     items, seen = [], set()
     for el in page.css("[data-code]", adaptive=True):
         if not _is_archived_or_expired(el) and (code := _extract_el_code(el)) and code not in seen:
@@ -84,7 +80,6 @@ def parse_codes_html(page, *, auto_save: bool = False) -> list[dict]:
 
 
 def extract_codes_from_text(text: str) -> list[str]:
-    """Extract uppercase alphanumeric giftcodes near 'code' keywords in text."""
     if not isinstance(text, str) or not text:
         return []
     found, seen = [], set()
@@ -98,13 +93,11 @@ def extract_codes_from_text(text: str) -> list[str]:
 
 
 def _selector_config() -> dict:
-    """Return Scrapling adaptive selector config backed by ADAPTIVE_DB_PATH."""
     Path(ADAPTIVE_DB_PATH).parent.mkdir(parents=True, exist_ok=True)
     return {"adaptive": True, "storage_args": {"storage_file": ADAPTIVE_DB_PATH, "url": YAR_HOME_URL}}
 
 
 def _resp_body(resp) -> str:
-    """Return decoded HTML/body string from a Scrapling response."""
     if isinstance(html := getattr(resp, "html_content", None), str) and html:
         return html
     raw = getattr(resp, "body", b"")
@@ -112,19 +105,16 @@ def _resp_body(resp) -> str:
 
 
 def _raise_if_blocked(status: int, body: str, tier: str) -> None:
-    """Raise BlockedError when HTTP status or body matches a challenge/block."""
     if detect_block(status, body):
         raise BlockedError(f"Blocked on {tier} tier (HTTP {status})")
 
 
 def _visible_text(resp) -> str:
-    """Extract visible text excluding script/style tags when supported."""
     getter = getattr(resp, "get_all_text", None)
     return str(getter()) if callable(getter) else _resp_body(resp)
 
 
 def _extract_with_ai(text: str, api_key: str) -> list[str]:
-    """Lazy-import Gemini extractor when available without requiring crawler.ai."""
     if not api_key or not text.strip():
         return []
     try:
@@ -135,9 +125,17 @@ def _extract_with_ai(text: str, api_key: str) -> list[str]:
 
 
 def _parse_dom_tier(resp, tier: str) -> dict | None:
-    """Check block status and parse giftcodes from an HTML/browser response."""
-    _raise_if_blocked(resp.status, _resp_body(resp), tier)
-    items = parse_codes_html(resp, auto_save=True)
+    body = _resp_body(resp)
+    if resp.status == 200 and detect_block(resp.status, body):
+        # A passive challenge script can accompany the complete server-rendered list.
+        cards = resp.css(YAR_CARD_SELECTOR)
+        codes = dict.fromkeys(_extract_el_code(el) for el in cards if not _is_archived_or_expired(el))
+        items = [_make_item(code) for code in codes if code]
+        if not items:
+            raise BlockedError(f"Blocked on {tier} tier (HTTP 200)")
+    else:
+        _raise_if_blocked(resp.status, body, tier)
+        items = parse_codes_html(resp, auto_save=True)
     return {"items": items, "expired": []} if items else None
 
 
@@ -145,27 +143,26 @@ def collect(
     prev_items: list[dict] | None = None,
     api_key: str | None = None,
 ) -> tuple[dict | None, list[TierResult]]:
-    """Collect active and expired giftcodes from codes.yar.gg using 4 tiers."""
     dynamic_text: str | None = None
 
     def tier_api() -> dict | None:
-        last_err = None
-        for url in YAR_API_URLS:
+        errors = []
+        for attempt in range(YAR_API_ATTEMPTS):
+            if attempt:
+                time.sleep(YAR_RETRY_SECONDS)
             try:
-                resp = requests.get(url, timeout=_HTTP_TIMEOUT)
+                resp = requests.get(YAR_API_URL, timeout=_HTTP_TIMEOUT)
                 _raise_if_blocked(resp.status_code, resp.text, "api")
                 if resp.status_code >= 400:
-                    raise RuntimeError(f"HTTP {resp.status_code} from {url}")
+                    raise RuntimeError(f"HTTP {resp.status_code} from {YAR_API_URL}")
                 items, expired = parse_codes_json(resp.json())
                 valid, reason = validate_codes(items, prev_items or [], expired)
                 if valid:
                     return {"items": items, "expired": expired}
-                last_err = ValueError(f"{url}: {reason}")
+                errors.append(reason)
             except Exception as exc:
-                last_err = exc
-        if last_err is not None:
-            raise last_err
-        return None
+                errors.append(str(exc) or type(exc).__name__)
+        raise RuntimeError(" | ".join(errors))
 
     def tier_html() -> dict | None:
         resp = Fetcher.get(YAR_HOME_URL, impersonate="chrome", selector_config=_selector_config())
